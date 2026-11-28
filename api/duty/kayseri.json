@@ -2,30 +2,19 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-11-28",
- "updatedAt": "2026-11-28T17:30:17.657Z",
+ "updatedAt": "2026-11-28T20:56:49.829Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
   {
-   "district": "Kocasinan",
-   "name": "Göktürk Eczanesi",
-   "address": "Gevher nesibe mah. Gür sokak 8/J Kocasinan Kayseri",
-   "phone": "03522202280",
-   "dutyStart": "2026-11-28T08:30:00+03:00",
-   "dutyEnd": "2026-11-29T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.723273,
-   "lng": 35.48221
-  },
-  {
    "district": "Melikgazi",
-   "name": "Uludağ Eczanesi",
-   "address": "MİMARSİNAN DEMOKRASİ MAH. ADNAN MENDERES 1. CAD. TOKİ TİCARET İŞ MERKEZİ NO:7/4",
-   "phone": "03522481868",
+   "name": "Kılıç Eczanesi",
+   "address": "Yeşilyurt mah. 3220. Cd. No: 8/2C Melikgazi/Kayseri",
+   "phone": "03525025015",
    "dutyStart": "2026-11-28T08:30:00+03:00",
    "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.766531,
-   "lng": 35.60012
+   "lat": 38.792776,
+   "lng": 35.621136
   },
   {
    "district": "Kocasinan",
@@ -40,25 +29,14 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Aysun Eczanesi",
-   "address": "BAHÇELİEVLER MAH. GESİ CAD. 1.SK NO:90/B",
-   "phone": "03522713535",
+   "name": "Uludağ Eczanesi",
+   "address": "MİMARSİNAN DEMOKRASİ MAH. ADNAN MENDERES 1. CAD. TOKİ TİCARET İŞ MERKEZİ NO:7/4",
+   "phone": "03522481868",
    "dutyStart": "2026-11-28T08:30:00+03:00",
    "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.779408,
-   "lng": 35.592554
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Türkyar Eczanesi",
-   "address": "Yanıkoğlu Mah. Ahmet Yesevi Cad. 22/B",
-   "phone": "03523363636",
-   "dutyStart": "2026-11-28T08:30:00+03:00",
-   "dutyEnd": "2026-11-29T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.720869,
-   "lng": 35.496757
+   "lat": 38.766531,
+   "lng": 35.60012
   },
   {
    "district": "Kocasinan",
@@ -73,69 +51,36 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Kılıç Eczanesi",
-   "address": "Yeşilyurt mah. 3220. Cd. No: 8/2C Melikgazi/Kayseri",
-   "phone": "03525025015",
+   "name": "Türkyar Eczanesi",
+   "address": "Yanıkoğlu Mah. Ahmet Yesevi Cad. 22/B",
+   "phone": "03523363636",
    "dutyStart": "2026-11-28T08:30:00+03:00",
    "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.792776,
-   "lng": 35.621136
+   "lat": 38.720869,
+   "lng": 35.496757
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Aysun Eczanesi",
+   "address": "BAHÇELİEVLER MAH. GESİ CAD. 1.SK NO:90/B",
+   "phone": "03522713535",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.779408,
+   "lng": 35.592554
   },
   {
    "district": "Kocasinan",
-   "name": "Fevziçakmak Eczanesi",
-   "address": "MIMARSINAN MH.BILLUR CD.N0:73/C-D",
-   "phone": "03522356992",
+   "name": "Göktürk Eczanesi",
+   "address": "Gevher nesibe mah. Gür sokak 8/J Kocasinan Kayseri",
+   "phone": "03522202280",
    "dutyStart": "2026-11-28T08:30:00+03:00",
-   "dutyEnd": "2026-11-29T01:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.733622,
-   "lng": 35.510346
-  },
-  {
-   "district": "Talas",
-   "name": "Yenidoğan Eczanesi",
-   "address": "YENIDOGAN MH.TIMUÇINLER CAD.17/A",
-   "phone": "03524373388",
-   "dutyStart": "2026-11-28T08:30:00+03:00",
-   "dutyEnd": "2026-11-29T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.697445,
-   "lng": 35.544254
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Sude Eczanesi",
-   "address": "Esenyurt Mahallesi, Sakarya Caddesi, No:47/C",
-   "phone": "03522257700",
-   "dutyStart": "2026-11-28T08:30:00+03:00",
-   "dutyEnd": "2026-11-29T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.69919,
-   "lng": 35.492951
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Tuğba Eczanesi",
-   "address": "OSMANLI MAH. EDIP GEÇIDI N0:5",
-   "phone": "03523474030",
-   "dutyStart": "2026-11-28T08:30:00+03:00",
-   "dutyEnd": "2026-11-29T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.689621,
-   "lng": 35.475615
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Lavanta Eczanesi",
-   "address": "Alpaslan Mah. Kızılırmak Cad. 79/A",
-   "phone": "03522351010",
-   "dutyStart": "2026-11-28T08:30:00+03:00",
-   "dutyEnd": "2026-11-29T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.726703,
-   "lng": 35.515224
+   "lat": 38.723273,
+   "lng": 35.48221
   },
   {
    "district": "Talas",
@@ -150,6 +95,50 @@
   },
   {
    "district": "Melikgazi",
+   "name": "Ulutaş Eczanesi",
+   "address": "KAZIM KARABEKİR MAH. ESKİBAĞ CAD. NO: 33 / B",
+   "phone": "03522227643",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.720587,
+   "lng": 35.448422
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Lavanta Eczanesi",
+   "address": "Alpaslan Mah. Kızılırmak Cad. 79/A",
+   "phone": "03522351010",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.726703,
+   "lng": 35.515224
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Sude Eczanesi",
+   "address": "Esenyurt Mahallesi, Sakarya Caddesi, No:47/C",
+   "phone": "03522257700",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.69919,
+   "lng": 35.492951
+  },
+  {
+   "district": "Talas",
+   "name": "Yenidoğan Eczanesi",
+   "address": "YENIDOGAN MH.TIMUÇINLER CAD.17/A",
+   "phone": "03524373388",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.697445,
+   "lng": 35.544254
+  },
+  {
+   "district": "Melikgazi",
    "name": "Çavuşoğlu Eczanesi",
    "address": "ALTINOLUK MAH. FATİH SULTAN MEHMET BULV. NO:20/B",
    "phone": "03523200226",
@@ -161,14 +150,25 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Ulutaş Eczanesi",
-   "address": "KAZIM KARABEKİR MAH. ESKİBAĞ CAD. NO: 33 / B",
-   "phone": "03522227643",
+   "name": "Tuğba Eczanesi",
+   "address": "OSMANLI MAH. EDIP GEÇIDI N0:5",
+   "phone": "03523474030",
    "dutyStart": "2026-11-28T08:30:00+03:00",
    "dutyEnd": "2026-11-29T01:00:00+03:00",
    "approved": true,
-   "lat": 38.720587,
-   "lng": 35.448422
+   "lat": 38.689621,
+   "lng": 35.475615
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Fevziçakmak Eczanesi",
+   "address": "MIMARSINAN MH.BILLUR CD.N0:73/C-D",
+   "phone": "03522356992",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.733622,
+   "lng": 35.510346
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
