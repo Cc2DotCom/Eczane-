@@ -1,75 +1,97 @@
 {
  "city": "Yalova",
  "code": 77,
- "dutyDay": "2026-11-27",
- "updatedAt": "2026-11-27T16:38:27.829Z",
+ "dutyDay": "2026-11-28",
+ "updatedAt": "2026-11-28T15:30:42.628Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Altınova",
-   "name": "Defne Eczanesi",
-   "address": "MERKEZ MAH. DEVLET KARAYOLU CAD. NO:134/C",
-   "phone": "0226 462 9230",
-   "dutyStart": "2026-11-27T19:00:00+03:00",
-   "dutyEnd": "2026-11-28T09:00:00+03:00",
+   "name": "Esra Gül Eczanesi",
+   "address": "HÜRRİYET MAH. BURSA CAD. NO:42/3",
+   "phone": "0226 461 2608",
+   "dutyStart": "2026-11-28T09:00:00+03:00",
+   "dutyEnd": "2026-11-29T09:00:00+03:00",
    "approved": true,
-   "lat": 40.696075,
-   "lng": 29.527868
+   "lat": 40.694393,
+   "lng": 29.508457
   },
   {
    "district": "Armutlu",
    "name": "Arda Eczanesi",
    "address": "KARŞIYAKA MAH. OKUL CAD. NO:3/A",
    "phone": "0226 531 2896",
-   "dutyStart": "2026-11-27T19:00:00+03:00",
-   "dutyEnd": "2026-11-28T09:00:00+03:00",
+   "dutyStart": "2026-11-28T09:00:00+03:00",
+   "dutyEnd": "2026-11-29T09:00:00+03:00",
    "approved": true,
    "lat": 40.519695,
    "lng": 28.827698
   },
   {
    "district": "Çınarcık",
-   "name": "İrem Naz Eczanesi",
-   "address": "TAŞLİMAN MAH. AHMET SUGÜN CAD. NO:38B/14",
-   "phone": "0535 293 7038",
-   "dutyStart": "2026-11-27T19:00:00+03:00",
-   "dutyEnd": "2026-11-28T09:00:00+03:00",
+   "name": "Eylül Eczanesi",
+   "address": "TAŞLİMAN MAH. VALİ AKI CAD. AK 1 APT. NO:2/A",
+   "phone": "0226 245 7140",
+   "dutyStart": "2026-11-28T09:00:00+03:00",
+   "dutyEnd": "2026-11-29T09:00:00+03:00",
    "approved": true,
-   "lat": 40.646198,
-   "lng": 29.126251
+   "lat": 40.645329,
+   "lng": 29.119385
+  },
+  {
+   "district": "Çınarcık",
+   "name": "Kerem Eczanesi",
+   "address": "HARMANLAR MAH.BELEDİYE SOK.NO:6/A/13",
+   "phone": "0226 245 0090",
+   "dutyStart": "2026-11-28T19:00:00+03:00",
+   "dutyEnd": "2026-11-29T09:00:00+03:00",
+   "approved": true,
+   "lat": 40.643513,
+   "lng": 29.119488
   },
   {
    "district": "Çiftlikköy",
-   "name": "Çakıl Eczanesi",
-   "address": "Sahil Mah. Şehit Polis Memuru Abdülhamit Kaya Cad. No:21/B",
-   "phone": "0226 352 4272",
-   "dutyStart": "2026-11-27T19:00:00+03:00",
-   "dutyEnd": "2026-11-28T09:00:00+03:00",
+   "name": "Selin Eczanesi",
+   "address": "ÇİFTLİK MAH. GONCA SOK. NO:10/5",
+   "phone": "0226 352 0552",
+   "dutyStart": "2026-11-28T09:00:00+03:00",
+   "dutyEnd": "2026-11-29T09:00:00+03:00",
    "approved": true,
-   "lat": 40.665768,
-   "lng": 29.315147
+   "lat": 40.663303,
+   "lng": 29.321621
   },
   {
    "district": "Merkez",
-   "name": "Merve Eczanesi",
-   "address": "KAZIM KARABEKİR MAH. DORUK CAD. NO:5/A",
-   "phone": "0226 814 4422",
-   "dutyStart": "2026-11-27T19:00:00+03:00",
-   "dutyEnd": "2026-11-28T09:00:00+03:00",
+   "name": "Anadolu Eczanesi",
+   "address": "ADNAN MENDERES MAH. ŞEHİT YAŞAR KUŞ CAD. NO:51/A",
+   "phone": "0226 811 2030",
+   "dutyStart": "2026-11-28T09:00:00+03:00",
+   "dutyEnd": "2026-11-29T09:00:00+03:00",
    "approved": true,
-   "lat": 40.652699,
-   "lng": 29.255564
+   "lat": 40.643101,
+   "lng": 29.257898
   },
   {
    "district": "Merkez",
-   "name": "Mervem Eczanesi",
-   "address": "İSMET PAŞA MAH. AZİZ SOK. NO:22/A",
-   "phone": "0226 813 7355",
-   "dutyStart": "2026-11-27T19:00:00+03:00",
-   "dutyEnd": "2026-11-28T09:00:00+03:00",
+   "name": "Atalay Eczanesi",
+   "address": "Adnan Menderes Mah. Rahmi Üstel Cad. No:42/B İç Kapı No:5",
+   "phone": "0538 541 8277",
+   "dutyStart": "2026-11-28T09:00:00+03:00",
+   "dutyEnd": "2026-11-29T09:00:00+03:00",
    "approved": true,
-   "lat": 40.657963,
-   "lng": 29.30241
+   "lat": 40.643764,
+   "lng": 29.25943
+  },
+  {
+   "district": "Merkez",
+   "name": "Arslan Eczanesi",
+   "address": "SÜLEYMANBEY MAH.ŞEHİT OSMAN ALTINKUYU CAD.NO:11/A",
+   "phone": "0226 814 2205",
+   "dutyStart": "2026-11-28T19:00:00+03:00",
+   "dutyEnd": "2026-11-29T09:00:00+03:00",
+   "approved": true,
+   "lat": 40.656494,
+   "lng": 29.275375
   }
  ]
 }

@@ -1,86 +1,97 @@
 {
  "city": "Osmaniye",
  "code": 80,
- "dutyDay": "2026-11-27",
- "updatedAt": "2026-11-27T16:38:40.185Z",
+ "dutyDay": "2026-11-28",
+ "updatedAt": "2026-11-28T15:30:55.852Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Bahçe",
-   "name": "Lokman Hekim Eczanesi",
-   "address": "Bahçelievler Mahallesi Dr. Devlet Bahçeli Bulvarı No:57/A",
-   "phone": "0328 861 2066",
-   "dutyStart": "2026-11-27T12:30:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Uğur Eczanesi",
+   "address": "Bahçelievler Mah. Devlet Bahçeli Bul. No: 11/A",
+   "phone": "0328 861 4147",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.197517,
-   "lng": 36.573917
+   "lat": 37.200577,
+   "lng": 36.577454
   },
   {
    "district": "Düziçi",
-   "name": "Büyükmert Eczanesi",
-   "address": "Uzunbanı Mahallesi Şehit Komiser Mustafa Sarı Caddesi No: 115/A",
-   "phone": "0328 876 8001",
-   "dutyStart": "2026-11-27T17:30:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Şen Eczanesi",
+   "address": "Boğaziçi Mahallesi hastane Sokak No: 4/B",
+   "phone": "0328 876 2482",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.240135,
-   "lng": 36.445038
+   "lat": 37.244869,
+   "lng": 36.461361
   },
   {
    "district": "Kadirli",
-   "name": "Durmuş Eczanesi",
-   "address": "Şehit Orhan Gök Mah. 931 Sokak No: 4/F",
-   "phone": "0539 666 6306",
-   "dutyStart": "2026-11-27T12:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:30:00+03:00",
+   "name": "Soylar Eczanesi",
+   "address": "Savrun Mahallesi Atatürk Caddesi No: 28/B",
+   "phone": "0506 826 6299",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 37.345997,
-   "lng": 36.09724
+   "lat": 37.370174,
+   "lng": 36.097946
+  },
+  {
+   "district": "Kadirli",
+   "name": "Yildirim Eczanesi",
+   "address": "Şehit Vedat Kocadallı Mahallesi 1284 Sokak No: 5, Kat: Z, Daire: 3",
+   "phone": "0328 718 8882",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
+   "approved": true,
+   "lat": 37.366707,
+   "lng": 36.095837
   },
   {
    "district": "Merkez",
-   "name": "Burcu Eczanesi",
-   "address": "ESENEVLER MAH. KAYALAR SK. NO: 8/B",
-   "phone": "0328 812 5678",
-   "dutyStart": "2026-11-27T18:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "İhlamur Eczanesi",
+   "address": "Hacı Osmanlı Mahallesi 4009 Sokak No: 15/C",
+   "phone": "0328 825 0500",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.076256,
-   "lng": 36.246189
+   "lat": 37.065407,
+   "lng": 36.257118
   },
   {
    "district": "Merkez",
-   "name": "Okumuş Eczanesi",
-   "address": "Rızaiye Mahallesi Hoca Ahmet Yesevi Caddesi No: 73/A",
-   "phone": "0328 813 2149",
-   "dutyStart": "2026-11-27T18:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Özge Eczanesi",
+   "address": "Adnan Menderes Mahallesi 19511 Sokak No: 3/B",
+   "phone": "0506 394 6783",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.08326,
-   "lng": 36.258057
+   "lat": 37.058704,
+   "lng": 36.233337
   },
   {
    "district": "Merkez",
-   "name": "Şaşmaz Eczanesi",
-   "address": "Hacı Osmanlı Mahallesi 4009 Sokak No: 15/B",
-   "phone": "0546 414 9076",
-   "dutyStart": "2026-11-27T18:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Sofuoğlu Eczanesi",
+   "address": "Mareşal Fevzi Çakmak Mahallesi Hoca Ahmet Yesevi Cad. No: 42/D",
+   "phone": "0328 812 4252",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.065411,
-   "lng": 36.257019
+   "lat": 37.082859,
+   "lng": 36.258518
   },
   {
    "district": "Toprakkale",
-   "name": "Nurten Eczanesi",
-   "address": "Fatih Sultan Mehmet Mahallesi Çamlıbel Sokak No: 11",
-   "phone": "0328 633 3196",
-   "dutyStart": "2026-11-27T18:30:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Toprakkale Eczanesi",
+   "address": "Fatih Sultan Mehmet Mah. Çamlıbel Sok. No:19/B",
+   "phone": "0328 633 2053",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.070889,
-   "lng": 36.143784
+   "lat": 37.070793,
+   "lng": 36.144039
   }
  ]
 }

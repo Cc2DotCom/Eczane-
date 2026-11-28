@@ -1,31 +1,31 @@
 {
  "city": "Tunceli",
  "code": 62,
- "dutyDay": "2026-11-27",
- "updatedAt": "2026-11-27T16:37:52.356Z",
+ "dutyDay": "2026-11-28",
+ "updatedAt": "2026-11-28T15:30:08.781Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Cihanser Eczanesi",
-   "address": "ATATÜRK MAH. 4.SOK NO:14/2 MAĞAZA 2 TUNCELİ",
-   "phone": "0428 212 2363",
-   "dutyStart": "2026-11-27T18:30:00+03:00",
-   "dutyEnd": "2026-11-28T08:30:00+03:00",
+   "name": "Boran Eczanesi",
+   "address": "MOĞULTAY MAHALLESİ CUMHURİYET CADDESİ NO:20/A/TUNCELİ",
+   "phone": "0428 212 4383",
+   "dutyStart": "2026-11-28T08:30:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 39.088535,
-   "lng": 39.537155
+   "lat": 39.105999,
+   "lng": 39.548332
   },
   {
    "district": "Pertek",
-   "name": "Güven Eczanesi",
-   "address": "İstiklal Mahallesi Uğur Mumcu Caddesi No:7/A Pertek/TUNCELİ",
-   "phone": "0428 651 3228",
-   "dutyStart": "2026-11-27T18:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:30:00+03:00",
+   "name": "Ekin Eczanesi",
+   "address": "İstiklal Mahallesi Uğur Mumcu Caddesi No:10-E Pertek/ TUNCELİ",
+   "phone": "0543 669 3699",
+   "dutyStart": "2026-11-28T13:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.867722,
-   "lng": 39.319466
+   "lat": 38.867825,
+   "lng": 39.322376
   }
  ]
 }

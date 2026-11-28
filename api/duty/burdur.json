@@ -1,75 +1,75 @@
 {
  "city": "Burdur",
  "code": 15,
- "dutyDay": "2026-11-27",
- "updatedAt": "2026-11-27T16:34:42.876Z",
+ "dutyDay": "2026-11-28",
+ "updatedAt": "2026-11-28T15:27:10.995Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Bucak",
-   "name": "Lavanta Eczanesi",
-   "address": "Mehmet Akif Mahallesi 23 Nisan Caddesi 42/A",
-   "phone": "0248 325 8384",
-   "dutyStart": "2026-11-27T18:30:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Özer Eczanesi",
+   "address": "YETMİŞEVLER MAHALLESİ ORHAN GAZİ CADDESİ NO:5/Z-9",
+   "phone": "0248 325 7050",
+   "dutyStart": "2026-11-28T18:30:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.459545,
-   "lng": 30.574865
+   "lat": 37.471451,
+   "lng": 30.5644
   },
   {
    "district": "Gölhisar",
-   "name": "Konak Eczanesi",
-   "address": "Konak Mahallesi Demokrasi Caddesi No:69/2",
-   "phone": "0248 411 3597",
-   "dutyStart": "2026-11-27T18:30:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Erçelik Eczanesi",
+   "address": "MERKEZ CAMİ MAHALLESİ CUMHURİYET CADDESİ NO:149/2",
+   "phone": "0248 411 6160",
+   "dutyStart": "2026-11-28T18:30:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.156288,
-   "lng": 29.514837
+   "lat": 37.14019,
+   "lng": 29.507517
   },
   {
    "district": "Karamanlı",
-   "name": "Pazar Eczanesi",
-   "address": "Pazar Mah. Yeşilova Caddesi No:2",
-   "phone": "0505 220 2568",
-   "dutyStart": "2026-11-27T18:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Deva Eczanesi",
+   "address": "BARBAROS MAHALLESİ HASTANE CADDESİ NO:21/A KARAMANLI/BURDUR",
+   "phone": "0248 531 2424",
+   "dutyStart": "2026-11-28T18:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.370262,
-   "lng": 29.82218
+   "lat": 37.368031,
+   "lng": 29.818331
   },
   {
    "district": "Merkez",
-   "name": "Gündüzalp Eczanesi",
-   "address": "Atatürk Mahallesi Zeynel Abidin Tonguç Caddesi No:13/5 Merkez/BURDUR",
-   "phone": "0248 242 9933",
-   "dutyStart": "2026-11-27T18:30:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Mutlu Eczanesi",
+   "address": "BURÇ MAHALLESİ NAMIK KEMAL CADDESİ NO:2/B",
+   "phone": "0248 212 3507",
+   "dutyStart": "2026-11-28T18:30:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.713249,
-   "lng": 30.231728
+   "lat": 37.719345,
+   "lng": 30.28178
   },
   {
    "district": "Tefenni",
-   "name": "Tefenni Eczanesi",
-   "address": "YOKUŞ MAHALLESİ BURDUR CADDESİ NO:4",
-   "phone": "0248 491 2036",
-   "dutyStart": "2026-11-27T18:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Demirol Eczanesi",
+   "address": "YOKUŞ MAHALLESİ BURDUR CADDESİ NO:18/A",
+   "phone": "0248 491 2135",
+   "dutyStart": "2026-11-28T18:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 37.308556,
-   "lng": 29.774557
+   "lat": 37.309364,
+   "lng": 29.774769
   },
   {
    "district": "Yeşilova",
-   "name": "Akdeniz Eczanesi",
-   "address": "MERKEZ MAHALLESİ HÜKÜMET CADDESİ NO:8/A",
-   "phone": "0248 618 2421",
-   "dutyStart": "2026-11-27T17:30:00+03:00",
-   "dutyEnd": "2026-11-28T08:30:00+03:00",
+   "name": "Şifa Eczanesi",
+   "address": "MERKEZ MAHALLESİ ATATÜRK CADDESİ NO:9/A",
+   "phone": "0248 618 1049",
+   "dutyStart": "2026-11-28T17:30:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 37.505978,
-   "lng": 29.752878
+   "lat": 37.506207,
+   "lng": 29.753452
   }
  ]
 }

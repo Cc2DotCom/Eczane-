@@ -1,8 +1,8 @@
 {
  "city": "Amasya",
  "code": 5,
- "dutyDay": "2026-11-27",
- "updatedAt": "2026-11-27T16:33:55.292Z",
+ "dutyDay": "2026-11-28",
+ "updatedAt": "2026-11-28T15:26:24.337Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,88 +10,88 @@
    "name": "Kılıç Eczanesi",
    "address": "YENİ MAH. YOZGAT CAD. NO:166",
    "phone": "0358 615 2601",
-   "dutyStart": "2026-11-27T08:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
    "lat": 40.396675,
    "lng": 35.524639
   },
   {
    "district": "Gümüşhacıköy",
-   "name": "Hayat Eczanesi",
-   "address": "CUMARA MAH. MEHMET PAŞA CAD. NO:1",
-   "phone": "0358 717 1861",
-   "dutyStart": "2026-11-27T08:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "ARTIKABAT MAH.KEMAL PAŞA CAD.NO:4/B",
+   "phone": "0358 717 5929",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 40.873634,
-   "lng": 35.216152
+   "lat": 40.874313,
+   "lng": 35.213634
   },
   {
    "district": "Hamamözü",
    "name": "Ömür Eczanesi",
    "address": "ARTUKBEY MAH. ÇORUM CAD. NO:9/1",
    "phone": "0358 787 6202",
-   "dutyStart": "2026-11-27T08:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
    "lat": 40.781593,
    "lng": 35.022079
   },
   {
    "district": "Merkez",
-   "name": "Gökçe Eczanesi",
-   "address": "YÜZEVLER MAHALLESİ MUSTAFA KEMAL PAŞA CADDESİ NO:72A",
-   "phone": "0358 218 4020",
-   "dutyStart": "2026-11-27T08:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Eczane Hilal Altekin Eczanesi",
+   "address": "HACIİLYAS MAH. M.K.P.CAD.114/A",
+   "phone": "0358 212 1055",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 40.650211,
-   "lng": 35.828972
+   "lat": 40.64983,
+   "lng": 35.824657
   },
   {
    "district": "Merkez",
-   "name": "Saraçoğlu Eczanesi",
-   "address": "KİRAZLIDERE MAH. KİRAZLIDERE CAD. NO:29/A",
-   "phone": "0358 212 0102",
-   "dutyStart": "2026-11-27T08:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Yaşam Eczanesi",
+   "address": "KİRAZLIDERE MAH. MEHMET VARİNLİ CAD. NO:79-81A",
+   "phone": "0358 218 3434",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 40.662327,
-   "lng": 35.846828
+   "lat": 40.661407,
+   "lng": 35.841236
   },
   {
    "district": "Merzifon",
-   "name": "Eczane Hakan Eczanesi",
-   "address": "BAHÇELİEVLER MAH. İBN-İ SİNA CAD. NO:17/A",
-   "phone": "0358 514 0041",
-   "dutyStart": "2026-11-27T08:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Gül Eczanesi",
+   "address": "BAHÇELİEVLER MAH. İBN-İ SİNA SOK. NO:13/B",
+   "phone": "0358 513 9313",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 40.867432,
-   "lng": 35.438755
+   "lat": 40.867523,
+   "lng": 35.438705
   },
   {
    "district": "Suluova",
-   "name": "Eczane Yildirim Eczanesi",
-   "address": "ŞEKER MAHALLESİ NAZLI SOKAK NO:14",
-   "phone": "0358 417 4545",
-   "dutyStart": "2026-11-27T08:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Kizikli Eczanesi",
+   "address": "MAARİF MAH. YUNUS EMRE SOK. NO:4",
+   "phone": "0358 417 0507",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 40.825577,
-   "lng": 35.644321
+   "lat": 40.827095,
+   "lng": 35.651325
   },
   {
    "district": "Taşova",
-   "name": "Sağlık Eczanesi",
-   "address": "CUMHURİYET MAH.KORKMAZ CAD. NO:9",
-   "phone": "0358 312 0011",
-   "dutyStart": "2026-11-27T08:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:00:00+03:00",
+   "name": "Eczane Alperen Bol Eczanesi",
+   "address": "CUMHURİYET MAH. KORKMAZ CAD. NO:7/B",
+   "phone": "0358 312 1020",
+   "dutyStart": "2026-11-28T08:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:00:00+03:00",
    "approved": true,
-   "lat": 40.758907,
-   "lng": 36.321075
+   "lat": 40.758965,
+   "lng": 36.32127
   }
  ]
 }

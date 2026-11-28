@@ -1,20 +1,31 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-11-27",
- "updatedAt": "2026-11-27T16:38:04.235Z",
+ "dutyDay": "2026-11-28",
+ "updatedAt": "2026-11-28T15:30:19.072Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Evin Eczanesi",
-   "address": "KIŞLA MAH. TURGUT ÖZAL BULVARI DIŞ KAPI NO:5A",
-   "phone": "0537 475 7119",
-   "dutyStart": "2026-11-27T18:00:00+03:00",
-   "dutyEnd": "2026-11-28T08:30:00+03:00",
+   "name": "Arslan Eczanesi",
+   "address": "Kışla Mahalle İnönü Cadde Kentsel Dönüşüm Dükkanları No:B-2 5",
+   "phone": "0432 351 9491",
+   "dutyStart": "2026-11-28T13:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
    "approved": true,
-   "lat": 39.027702,
-   "lng": 43.357185
+   "lat": 39.028507,
+   "lng": 43.359154
+  },
+  {
+   "district": "Erciş",
+   "name": "Hançer Eczanesi",
+   "address": "Kışla Mahallesi Şehitler Caddesi Dış Kapı No:77 İç Kapı No:26",
+   "phone": "0543 204 3932",
+   "dutyStart": "2026-11-28T13:00:00+03:00",
+   "dutyEnd": "2026-11-29T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.018478,
+   "lng": 43.352791
   }
  ]
 }
