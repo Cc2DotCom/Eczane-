@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:46:17.523Z",
+ "generatedAt": "2026-11-29T21:19:42.853Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:44:13.301Z",
+   "updatedAt": "2026-11-29T21:18:38.587Z",
    "count": 9
   },
   {
@@ -71,7 +71,7 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:44:18.637Z",
+   "updatedAt": "2026-11-29T21:18:43.898Z",
    "count": 33
   },
   {
@@ -175,15 +175,15 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:44:32.410Z",
-   "count": 11
+   "updatedAt": "2026-11-29T21:18:57.295Z",
+   "count": 10
   },
   {
    "city": "Elazığ",
    "slug": "elazig",
    "code": 23,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:44:35.781Z",
+   "updatedAt": "2026-11-29T21:19:03.041Z",
    "count": 9
   },
   {
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:44:40.950Z",
+   "updatedAt": "2026-11-29T21:19:07.946Z",
    "count": 16
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:44:46.153Z",
+   "updatedAt": "2026-11-29T21:19:13.128Z",
    "count": 4
   },
   {
@@ -303,7 +303,7 @@
    "slug": "kayseri",
    "code": 38,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:45:50.051Z",
+   "updatedAt": "2026-11-29T21:19:18.215Z",
    "count": 14
   },
   {
@@ -319,7 +319,7 @@
    "slug": "kirsehir",
    "code": 40,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:45:53.182Z",
+   "updatedAt": "2026-11-29T21:19:21.435Z",
    "count": 4
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:45:58.514Z",
+   "updatedAt": "2026-11-29T21:19:26.514Z",
    "count": 5
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:46:05.287Z",
+   "updatedAt": "2026-11-29T21:19:31.391Z",
    "count": 6
   },
   {
@@ -575,7 +575,7 @@
    "slug": "batman",
    "code": 72,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:46:11.654Z",
+   "updatedAt": "2026-11-29T21:19:36.036Z",
    "count": 8
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-11-29",
-   "updatedAt": "2026-11-29T17:46:15.448Z",
+   "updatedAt": "2026-11-29T21:19:39.765Z",
    "count": 2
   },
   {
