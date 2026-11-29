@@ -1,163 +1,163 @@
 {
  "city": "Aydın",
  "code": 9,
- "dutyDay": "2026-11-28",
- "updatedAt": "2026-11-28T22:30:19.618Z",
+ "dutyDay": "2026-11-29",
+ "updatedAt": "2026-11-29T15:28:28.801Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Metintaş Eczanesi",
-   "address": "HASAN EFENDI MAH.KAZIM KARABEKIR CAD.NO.1 ( GARANTİ VE ZİRAAT BANKASI MERKEZ ŞUBELERİ ARKASI )",
-   "phone": "02562259158",
+   "name": "Efeler Eczanesi",
+   "address": "ZAFER MAH. DOĞU GAZİ BULV. NO:183/A ( CADDE PLUS CAFE YANI )",
+   "phone": "02565022619",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.848978,
-   "lng": 27.84327
+   "lat": 37.848021,
+   "lng": 27.853408
   },
   {
    "district": "Merkez",
-   "name": "Özlem Eczanesi",
-   "address": "EFELER MAH. 2274 SOK NO:1-B ( ÖZEL MEDİNOVA HASTANESİ ARKASI BİM MARKET YANI )",
-   "phone": "02562150525",
+   "name": "Cinali Eczanesi",
+   "address": "MESRUTIYET MAH. ATATÜRK BULV. NO:46/A ( ADÜ DİŞ FAKÜLTESİ YANI - DEMİYOLU ÜSTÜ )",
+   "phone": "02562258357",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.844228,
-   "lng": 27.82911
+   "lat": 37.847674,
+   "lng": 27.833496
   },
   {
    "district": "Merkez",
-   "name": "Kemer Eczanesi",
-   "address": "MESRUTIYET MAH. GENÇLIK CAD. NO: 67 ( GENÇLİK PARKI KARŞI ÇAPRAZI )",
-   "phone": "02562131314",
+   "name": "Kaya Eczanesi",
+   "address": "EFELER MAH. MEVLANA CAD. NO:15B ( MEVLANA CADDESİ - BAŞDAŞ MARKET ÇAPRAZI )",
+   "phone": "02562269556",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.85148,
-   "lng": 27.830469
+   "lat": 37.838799,
+   "lng": 27.824249
   },
   {
    "district": "Merkez",
-   "name": "Pelin Eczanesi",
-   "address": "HASAN EFENDİ MAH. HASTANE CAD. NO:32 (AYDIN DEVLET HASTANESİ YANI TREN YOLU PARALELİ ADÜ DİŞ FAKÜLTESİ SIRASI)",
-   "phone": "02562121012",
+   "name": "Ülküm Eczanesi",
+   "address": "EFELER MAH. ALAÇAM CAD. NO:23/A ( KADIN DOĞUM HASTANESİ - MEDİNOVA HASTANESİ ARASI )",
+   "phone": "02562143000",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.847987,
-   "lng": 27.836277
+   "lat": 37.843085,
+   "lng": 27.83099
   },
   {
    "district": "Kuşadası",
-   "name": "Eslem Eczanesi",
-   "address": "DEĞİRMENDERE MAH. KİRAZLI YOLU CAD. NO:12/B ( KİRAZLI YOLU ÜZERİ - BİM / A101 YANI )",
-   "phone": "05356013561",
+   "name": "Yüce Eczanesi",
+   "address": "CAMIKEBIR MAH INÖNÜ CAD.NO.38/6 (DENİZBANK KAVŞAĞI)",
+   "phone": "02566124169",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.844835,
-   "lng": 27.263376
+   "lat": 37.860367,
+   "lng": 27.260557
   },
   {
    "district": "Kuşadası",
-   "name": "Birsu Eczanesi",
-   "address": "CAMİİKEBİR MAH.KEMAL ARIKAN CAD.NO:5/E",
-   "phone": "05522672220",
+   "name": "Lotus Eczanesi",
+   "address": "DEĞİRMENDERE MAH. GÖCEK KAVAĞI YOLU SOKAĞI NO:2AB ( KİRAZLI YOLUNDAKİ PTT KARGONUN İLERİSİNDE )",
+   "phone": "02565022326",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.861153,
-   "lng": 27.260162
+   "lat": 37.842865,
+   "lng": 27.265869
   },
   {
    "district": "Nazilli",
-   "name": "İlke Eczanesi",
-   "address": "YEŞİL MAH. 622/1 SOK. NO:9/A (DEVLET HASTANESİ KARŞISI)",
-   "phone": "02563154787",
+   "name": "Doğa Eczanesi",
+   "address": "YENİ MAH. SAĞLIK CAD. NO:23/A ( 1 NOLU ASM KARŞISI - ESKİ DEVLET HASTANESİ YOLU )",
+   "phone": "02563155526",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.920502,
-   "lng": 28.336822
+   "lat": 37.917357,
+   "lng": 28.319989
   },
   {
    "district": "Nazilli",
-   "name": "Özge Eczanesi",
-   "address": "ALTINTAŞ MH. ATATÜRK BLV. NO:6/A ( KOCA CAMİİ KARŞISI )",
-   "phone": "02563131300",
+   "name": "Bayrakdar Eczanesi",
+   "address": "DALLICA MAH. 4577 CAD. NO:137/A ( DALLICA YOLU ESKİ NOHUTÇU KAHVESİ YANI )",
+   "phone": "02563159290",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.917515,
-   "lng": 28.326186
+   "lat": 37.908908,
+   "lng": 28.300362
   },
   {
    "district": "Söke",
-   "name": "Özçelik Eczanesi",
-   "address": "YENİCAMİ MAH. YİĞİTLER SOK.NO:34/Z02 (EGEMED HASTANESİ ARKASI)",
-   "phone": "02565125444",
+   "name": "Yonca Eczanesi",
+   "address": "YENİ CAMİ MH. NİHAT AŞKIN CAD. NO:5/1Z1 (EGEMED HASTANESİ YANI)",
+   "phone": "02565123034",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.747838,
-   "lng": 27.414772
+   "lat": 37.74747,
+   "lng": 27.415654
   },
   {
    "district": "Söke",
-   "name": "Şifa Eczanesi",
-   "address": "ÇELTİKÇİ MAH. BAYINDIR CAD.NO:82/A ( ADLİYE CADDESİ - 100. YIL ORTAOKULU YANI )",
-   "phone": "02565185365",
+   "name": "Yeni Hayat Eczanesi",
+   "address": "ÇELTİKÇİ MAH. BAYINDIR SOK. NO:68/A ( 2 NOLU SAĞLIK OCAĞI YANI )",
+   "phone": "02565181981",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.742187,
-   "lng": 27.400903
+   "lat": 37.743041,
+   "lng": 27.401019
   },
   {
    "district": "Didim",
-   "name": "Ünlü Eczanesi",
-   "address": "YENI MAH. INÖNÜ BULV. NO: 159/A ( DİDİM DEVLET HASTANESİ KARŞISI )",
-   "phone": "02568112696",
+   "name": "Esen Eczanesi",
+   "address": "CUMHURİYETMAH. İNÖNÜ BULV. NO:192/A ( ÇARŞAMBA PAZARI KARŞISI )",
+   "phone": "02565030300",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.37187,
-   "lng": 27.273707
+   "lat": 37.379551,
+   "lng": 27.269264
   },
   {
    "district": "Acarlar",
-   "name": "Acarlar Eczanesi",
-   "address": "ACARLAR BELDESI CUMHURIYET MAH. ADNAN MENDERES BULV. NO: 204",
-   "phone": "02565957021",
+   "name": "Ada Eczanesi",
+   "address": "ACARLAR MAH. 1784 SOKAK NO:19/1 1 İNCİRLİOVA AYDIN ACARLAR ASM KARŞISI",
+   "phone": "02565957060",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.825629,
-   "lng": 27.746585
+   "lat": 37.825154,
+   "lng": 27.752588
   },
   {
    "district": "İncirliova",
-   "name": "Özdemır Eczanesi",
-   "address": "ISTIKLAL MAH.KENAN EVREN CAD.NO.55/A",
-   "phone": "02565851349",
+   "name": "Turan Eczanesi",
+   "address": "CUMHURIYET MAH.AYKUT OZAN CAD.434 SOK. NO:14/A",
+   "phone": "02565857701",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.853226,
-   "lng": 27.722114
+   "lat": 37.849633,
+   "lng": 27.727307
   },
   {
    "district": "Akbük",
-   "name": "Yildirim Eczanesi",
-   "address": "AKBÜK MAH.3004 CADDE NO 22/A",
-   "phone": "02568564912",
+   "name": "Akbük Eczanesi",
+   "address": "AKBÜK MAH. 5855 CAD. NO: 2 / 3A",
+   "phone": "02568564258",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.391081,
-   "lng": 27.437947
+   "lat": 37.388106,
+   "lng": 27.432841
   },
   {
    "district": "Akçaova",
@@ -183,14 +183,14 @@
   },
   {
    "district": "Bağarası",
-   "name": "Çağlayan Eczanesi",
-   "address": "BAĞARASI MAH. 29.SK. NO: 41/A",
-   "phone": "02565442565",
+   "name": "Gümüs Eczanesi",
+   "address": "BAĞARASI MAH. ÇALIŞLI CAD. 29. SOK. NO:39",
+   "phone": "02565441611",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.712216,
-   "lng": 27.554293
+   "lat": 37.713378,
+   "lng": 27.55227
   },
   {
    "district": "Bozdoğan",
@@ -216,14 +216,14 @@
   },
   {
    "district": "Çine",
-   "name": "Afacan Eczanesi",
-   "address": "YENİ MAH. 371 SOK. NO:46",
-   "phone": "02567114847",
+   "name": "İde Eczanesi",
+   "address": "SEVKETIYE MAH.MEHMET YAVAS CAD.TNI.20NO.201/A",
+   "phone": "02567110002",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.60582,
-   "lng": 28.057149
+   "lat": 37.60778,
+   "lng": 28.061409
   },
   {
    "district": "Davutlar",
@@ -238,14 +238,14 @@
   },
   {
    "district": "Germencik",
-   "name": "Meltem Eczanesi",
-   "address": "ISTASYON MAH. ZIYA GÖKALP CAD. NO:7/B",
-   "phone": "02565632819",
+   "name": "Zencirci Eczanesi",
+   "address": "CAMIKEBIR MAH.SEHITCAFER SOK.NO.19/A",
+   "phone": "02565632112",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.873607,
-   "lng": 27.594802
+   "lat": 37.870117,
+   "lng": 27.600046
   },
   {
    "district": "Güzelçamlı",
@@ -282,91 +282,91 @@
   },
   {
    "district": "Karpuzlu",
-   "name": "Zeytin Eczanesi",
-   "address": "YENİ MAH. BARBAROS CAD.36/B",
-   "phone": "02567412045",
+   "name": "Hekimoğlu Eczanesi",
+   "address": "YENİ MAH. BARBAROS CAD. NO:29/A KARPUZLU DEVLET HASTANESİ KARŞISI",
+   "phone": "02567411010",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.556036,
-   "lng": 27.835806
+   "lat": 37.556182,
+   "lng": 27.835884
   },
   {
    "district": "Köşk",
-   "name": "Şule Eczanesi",
-   "address": "ÇARŞI MAH. ESKİ NAZİLLİ CAD. NO:64/A",
-   "phone": "02564612858",
+   "name": "Büşra Eczanesi",
+   "address": "ÇARŞI MAH. OSMAN AKÇA SOK. NO:15/1 DAİ:1",
+   "phone": "02564611006",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.853744,
-   "lng": 28.052322
+   "lat": 37.855583,
+   "lng": 28.060922
   },
   {
    "district": "Kuyucak",
-   "name": "Ümit Eczanesi",
-   "address": "FATİH MAH. İNÖNÜ CAD. NO:10",
-   "phone": "02563711000",
+   "name": "Emel Eczanesi",
+   "address": "AYDINOGLU MAH. INÖNÜ CAD. NO: 88/A",
+   "phone": "02563713060",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.91375,
-   "lng": 28.461732
+   "lat": 37.914021,
+   "lng": 28.463525
   },
   {
    "district": "Ortaklar",
-   "name": "Korkmaz Eczanesi",
-   "address": "ORTAKLAR MAH. EVREN SOK. NO:3/1",
-   "phone": "02565773777",
+   "name": "Ünveren Eczanesi",
+   "address": "PAZARKURAN MAH.7 EYLÜL CAD.NO.27 ORTAKLAR GERMENCİK AYDIN",
+   "phone": "02565771184",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.888924,
-   "lng": 27.505711
+   "lat": 37.886795,
+   "lng": 27.504016
   },
   {
    "district": "Sultanhisar",
-   "name": "Eker Eczanesi",
-   "address": "ZAFER MAH. ATATÜRK CAD. NO:63/A",
-   "phone": "02563513863",
+   "name": "Maden Eczanesi",
+   "address": "ZAFER MAH. ATATÜRK CAD. NO:36",
+   "phone": "02563513308",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.888965,
-   "lng": 28.154374
+   "lat": 37.887788,
+   "lng": 28.154661
   },
   {
    "district": "Umurlu",
-   "name": "Burcum Eczanesi",
-   "address": "ÇARŞI MAH. 2028 SOK. NO:3",
-   "phone": "02562197841",
+   "name": "Yaman Eczanesi",
+   "address": "UMURLU MAH. 2024 SK. NO.2",
+   "phone": "02562513052",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.850217,
-   "lng": 27.960109
+   "lat": 37.849282,
+   "lng": 27.959248
   },
   {
    "district": "Yenipazar",
-   "name": "Özgün Eczanesi",
-   "address": "DOĞU MAH. LAVANTA SOK. NO:12/A",
-   "phone": "02563614323",
+   "name": "Yenipazar Eczanesi",
+   "address": "DOĞU MAH. LAVANTA SOK. NO:2",
+   "phone": "02563613053",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.824206,
-   "lng": 28.2054
+   "lat": 37.824119,
+   "lng": 28.20472
   },
   {
    "district": "Altinkum",
-   "name": "Yasemin Eczanesi",
-   "address": "ÇAMLIK MAH.ÜÇ MEVSIM CADDESI 36 /A ( ALTINKUM SAĞLIK OCAĞI KARŞISI )",
-   "phone": "02568138152",
+   "name": "Yağmur Eczanesi",
+   "address": "ÇAMLIK MAH.3 MEVSİM CAD. NO:38/A",
+   "phone": "02568137872",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.354539,
-   "lng": 27.268401
+   "lat": 37.354535,
+   "lng": 27.268225
   }
  ],
  "sourceUrl": "https://www.aydineczaciodasi.org.tr/mobil/"

@@ -1,42 +1,42 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-11-28",
- "updatedAt": "2026-11-28T22:30:45.449Z",
+ "dutyDay": "2026-11-29",
+ "updatedAt": "2026-11-29T15:30:02.831Z",
  "source": "e-Devlet TİTCK, Aksaray-Kırşehir Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Doğan Eczanesi",
-   "address": "MEDRESE MAH. ATATÜRK CAD.TÜCCARLAR İŞHANI NO:5",
-   "phone": "0386 212 9708",
-   "dutyStart": "2026-11-28T13:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
+   "name": "Beyaz Eczanesi",
+   "address": "MEDRESE MAH.DR.İBRAHİM YAĞIZ CAD. ÖZ KENT SİTESİ NO:2/5 MERKEZ / KIRŞEHİR",
+   "phone": "0386 212 1416",
+   "dutyStart": "2026-11-29T08:00:00+03:00",
+   "dutyEnd": "2026-11-30T08:00:00+03:00",
    "approved": true,
-   "lat": 39.144314,
-   "lng": 34.160786
+   "lat": 39.146481,
+   "lng": 34.162876
   },
   {
    "district": "Merkez",
-   "name": "Emek Eczanesi",
-   "address": "YENİCE MAH. ATATÜRK CAD. ZEVK APT. ALTI NO:3/A",
-   "phone": "0386 213 6026",
-   "dutyStart": "2026-11-28T13:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
+   "name": "Zeynep Eczanesi",
+   "address": "MEDRESE MAH. 58 SOKAK YEŞİLKENT APT.ALTI NO:2/4",
+   "phone": "0386 213 4949",
+   "dutyStart": "2026-11-29T08:00:00+03:00",
+   "dutyEnd": "2026-11-30T08:00:00+03:00",
    "approved": true,
-   "lat": 39.143764,
-   "lng": 34.160801
+   "lat": 39.145611,
+   "lng": 34.163944
   },
   {
    "district": "Kaman",
-   "name": "Akdeniz Eczanesi",
-   "address": "CUMHURIYET MEYDANI NO:18",
-   "phone": "3867122646",
+   "name": "Deva Eczanesi",
+   "address": "ORTA MAHALLE ISTIKLAL CAD. NO:92",
+   "phone": "3867122121",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.358501,
-   "lng": 33.724271
+   "lat": 39.357578,
+   "lng": 33.724427
   },
   {
    "district": "Mucur",

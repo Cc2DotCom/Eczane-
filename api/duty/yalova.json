@@ -1,97 +1,75 @@
 {
  "city": "Yalova",
  "code": 77,
- "dutyDay": "2026-11-28",
- "updatedAt": "2026-11-28T15:30:42.628Z",
+ "dutyDay": "2026-11-29",
+ "updatedAt": "2026-11-29T15:31:35.094Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Altınova",
-   "name": "Esra Gül Eczanesi",
-   "address": "HÜRRİYET MAH. BURSA CAD. NO:42/3",
-   "phone": "0226 461 2608",
-   "dutyStart": "2026-11-28T09:00:00+03:00",
-   "dutyEnd": "2026-11-29T09:00:00+03:00",
+   "name": "Simge Eczanesi",
+   "address": "DENİZGÖREN MAH. 85 SOK. NO:14/C-D",
+   "phone": "0226 463 1485",
+   "dutyStart": "2026-11-29T09:00:00+03:00",
+   "dutyEnd": "2026-11-30T09:00:00+03:00",
    "approved": true,
-   "lat": 40.694393,
-   "lng": 29.508457
+   "lat": 40.672409,
+   "lng": 29.483133
   },
   {
    "district": "Armutlu",
    "name": "Arda Eczanesi",
    "address": "KARŞIYAKA MAH. OKUL CAD. NO:3/A",
    "phone": "0226 531 2896",
-   "dutyStart": "2026-11-28T09:00:00+03:00",
-   "dutyEnd": "2026-11-29T09:00:00+03:00",
+   "dutyStart": "2026-11-29T09:00:00+03:00",
+   "dutyEnd": "2026-11-30T09:00:00+03:00",
    "approved": true,
    "lat": 40.519695,
    "lng": 28.827698
   },
   {
    "district": "Çınarcık",
-   "name": "Eylül Eczanesi",
-   "address": "TAŞLİMAN MAH. VALİ AKI CAD. AK 1 APT. NO:2/A",
-   "phone": "0226 245 7140",
-   "dutyStart": "2026-11-28T09:00:00+03:00",
-   "dutyEnd": "2026-11-29T09:00:00+03:00",
+   "name": "Tunç Eczanesi",
+   "address": "HARMANLAR MAH. 254. SOK. NO:2/8",
+   "phone": "0226 245 0700",
+   "dutyStart": "2026-11-29T09:00:00+03:00",
+   "dutyEnd": "2026-11-30T09:00:00+03:00",
    "approved": true,
-   "lat": 40.645329,
-   "lng": 29.119385
-  },
-  {
-   "district": "Çınarcık",
-   "name": "Kerem Eczanesi",
-   "address": "HARMANLAR MAH.BELEDİYE SOK.NO:6/A/13",
-   "phone": "0226 245 0090",
-   "dutyStart": "2026-11-28T19:00:00+03:00",
-   "dutyEnd": "2026-11-29T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.643513,
-   "lng": 29.119488
+   "lat": 40.642887,
+   "lng": 29.118397
   },
   {
    "district": "Çiftlikköy",
-   "name": "Selin Eczanesi",
-   "address": "ÇİFTLİK MAH. GONCA SOK. NO:10/5",
-   "phone": "0226 352 0552",
-   "dutyStart": "2026-11-28T09:00:00+03:00",
-   "dutyEnd": "2026-11-29T09:00:00+03:00",
+   "name": "Şifa Eczanesi",
+   "address": "SAHİL MAH. ŞEVKET YILMAZ CAD. NO:1/B",
+   "phone": "0226 352 9795",
+   "dutyStart": "2026-11-29T09:00:00+03:00",
+   "dutyEnd": "2026-11-30T09:00:00+03:00",
    "approved": true,
-   "lat": 40.663303,
-   "lng": 29.321621
+   "lat": 40.662647,
+   "lng": 29.309065
   },
   {
    "district": "Merkez",
-   "name": "Anadolu Eczanesi",
-   "address": "ADNAN MENDERES MAH. ŞEHİT YAŞAR KUŞ CAD. NO:51/A",
-   "phone": "0226 811 2030",
-   "dutyStart": "2026-11-28T09:00:00+03:00",
-   "dutyEnd": "2026-11-29T09:00:00+03:00",
+   "name": "Eylül Eczanesi",
+   "address": "İSMETPAŞA MAH. İSMET İNÖNÜ BULVARI(BAĞ SOK.) NO:8/9B",
+   "phone": "0505 175 9377",
+   "dutyStart": "2026-11-29T09:00:00+03:00",
+   "dutyEnd": "2026-11-30T09:00:00+03:00",
    "approved": true,
-   "lat": 40.643101,
-   "lng": 29.257898
+   "lat": 40.660538,
+   "lng": 29.306185
   },
   {
    "district": "Merkez",
-   "name": "Atalay Eczanesi",
-   "address": "Adnan Menderes Mah. Rahmi Üstel Cad. No:42/B İç Kapı No:5",
-   "phone": "0538 541 8277",
-   "dutyStart": "2026-11-28T09:00:00+03:00",
-   "dutyEnd": "2026-11-29T09:00:00+03:00",
+   "name": "Selin Akçın Eczanesi",
+   "address": "RÜSTEMPAŞA MAH. İSMET ACAR CAD. NO:37/A",
+   "phone": "0226 814 4286",
+   "dutyStart": "2026-11-29T09:00:00+03:00",
+   "dutyEnd": "2026-11-30T09:00:00+03:00",
    "approved": true,
-   "lat": 40.643764,
-   "lng": 29.25943
-  },
-  {
-   "district": "Merkez",
-   "name": "Arslan Eczanesi",
-   "address": "SÜLEYMANBEY MAH.ŞEHİT OSMAN ALTINKUYU CAD.NO:11/A",
-   "phone": "0226 814 2205",
-   "dutyStart": "2026-11-28T19:00:00+03:00",
-   "dutyEnd": "2026-11-29T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.656494,
-   "lng": 29.275375
+   "lat": 40.652126,
+   "lng": 29.270069
   }
  ]
 }

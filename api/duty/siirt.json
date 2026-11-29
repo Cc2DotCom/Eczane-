@@ -1,86 +1,75 @@
 {
  "city": "Siirt",
  "code": 56,
- "dutyDay": "2026-11-28",
- "updatedAt": "2026-11-28T15:29:51.641Z",
+ "dutyDay": "2026-11-29",
+ "updatedAt": "2026-11-29T15:30:47.135Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Eruh",
-   "name": "Şifa Eczanesi",
-   "address": "Fatih Mah. 105. Sok. 1/1",
-   "phone": "0544 569 4513",
-   "dutyStart": "2026-11-28T08:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
+   "name": "Çelik Eczanesi",
+   "address": "Fatih Mah. 105. Sokak. No: 9",
+   "phone": "0534 929 7416",
+   "dutyStart": "2026-11-29T08:00:00+03:00",
+   "dutyEnd": "2026-11-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.747818,
-   "lng": 42.179337
+   "lat": 37.747822,
+   "lng": 42.178753
   },
   {
    "district": "Kurtalan",
-   "name": "Sema Eczanesi",
-   "address": "Cumhuriyet Mah. 206. Sok. 1/C",
-   "phone": "0553 310 9239",
-   "dutyStart": "2026-11-28T08:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
+   "name": "Tabiat Eczanesi",
+   "address": "YENİDOĞAN MAH.BEYKENT CADDESİ NO:129/A",
+   "phone": "0546 290 2799",
+   "dutyStart": "2026-11-29T08:00:00+03:00",
+   "dutyEnd": "2026-11-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.927502,
-   "lng": 41.694302
+   "lat": 37.921913,
+   "lng": 41.701927
   },
   {
    "district": "Merkez",
-   "name": "Cezlan Eczanesi",
-   "address": "BAHÇELİEVLER MAH HZ. FAKİRULLAH CAD. NO: 79/B",
-   "phone": "0484 224 8585",
-   "dutyStart": "2026-11-28T08:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
+   "name": "Avaşin Eczanesi",
+   "address": "KOOPERATİF MAH. HZ. FAKİRULLAH CAD. 143/A SİİRT",
+   "phone": "0484 224 0033",
+   "dutyStart": "2026-11-29T08:00:00+03:00",
+   "dutyEnd": "2026-11-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.933311,
-   "lng": 41.940739
+   "lat": 37.94083,
+   "lng": 41.936203
   },
   {
    "district": "Merkez",
-   "name": "Derman Eczanesi",
-   "address": "Doğan Mah. Mithat Öktüren Cad. No: 43/A SİİRT",
-   "phone": "0544 223 4566",
-   "dutyStart": "2026-11-28T08:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
+   "name": "Şevin Eczanesi",
+   "address": "BAHÇELİEVLER HÜKÜMET BULVARI NO:30 SİİRT",
+   "phone": "0484 223 4590",
+   "dutyStart": "2026-11-29T08:00:00+03:00",
+   "dutyEnd": "2026-11-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.925507,
-   "lng": 41.940166
-  },
-  {
-   "district": "Merkez",
-   "name": "Hacettepe Eczanesi",
-   "address": "Kooperatif Mahallesi 1725. Sokak No: 1/7 Merkez/SİİRT",
-   "phone": "0484 224 8224",
-   "dutyStart": "2026-11-28T08:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.940067,
-   "lng": 41.926289
+   "lat": 37.927753,
+   "lng": 41.941948
   },
   {
    "district": "Pervari",
-   "name": "Emre Eczanesi",
-   "address": "Aydın Mahallesi Beyazıt Caddesi No:20/A",
-   "phone": "0545 402 4389",
-   "dutyStart": "2026-11-28T08:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
+   "name": "Doğu Eczanesi",
+   "address": "AYDIN MAH.BEYAZID CAD.NO:7",
+   "phone": "0484 361 3042",
+   "dutyStart": "2026-11-29T08:00:00+03:00",
+   "dutyEnd": "2026-11-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.933094,
-   "lng": 42.546547
+   "lat": 37.933105,
+   "lng": 42.547466
   },
   {
    "district": "Şirvan",
-   "name": "Sena Eczanesi",
-   "address": "Küfre Mahallesi PTT Caddesi No:8/B",
-   "phone": "0541 264 6298",
-   "dutyStart": "2026-11-28T08:00:00+03:00",
-   "dutyEnd": "2026-11-29T08:00:00+03:00",
+   "name": "Aykut Eczanesi",
+   "address": "Küfre Mahallesi Şehit Yüzbaşı Hakkı Akyüz Caddesi No:23/A",
+   "phone": "0543 545 7547",
+   "dutyStart": "2026-11-29T08:00:00+03:00",
+   "dutyEnd": "2026-11-30T08:00:00+03:00",
    "approved": true,
-   "lat": 38.060928,
-   "lng": 42.029327
+   "lat": 38.062256,
+   "lng": 42.029587
   }
  ]
 }

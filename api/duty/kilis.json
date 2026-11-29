@@ -1,26 +1,26 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-11-28",
- "updatedAt": "2026-11-28T22:31:00.157Z",
+ "dutyDay": "2026-11-29",
+ "updatedAt": "2026-11-29T15:31:41.124Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Özkaptan Eczanesi",
-   "address": "7 ARALIK MAHALLESI TOPALOGLU CADDESI NO:29/B",
-   "phone": "03488132040",
+   "name": "Sağıroğlu Eczanesi",
+   "address": "Nedim Ökmen Mahallesi Ali Metin Dirim Tekin Caddesi No:17/D",
+   "phone": "03488139100",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 36.7164397,
-   "lng": 37.112551
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Merkez",
-   "name": "Tevhide Eczanesi",
-   "address": "Şörhabil Mahallesi Yaşar Çakmak Sokak No:2/2 /KİLİS",
-   "phone": "03488136166",
+   "name": "Nur Eczanesi",
+   "address": "KAZIM KARABEKİR MAH. SENA SK NO 3/A (Çevre yolu Kilis il özel idare karşısı)",
+   "phone": "03488134271",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
