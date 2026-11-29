@@ -1,97 +1,97 @@
 {
  "city": "Edirne",
  "code": 22,
- "dutyDay": "2026-11-28",
- "updatedAt": "2026-11-28T20:56:31.961Z",
+ "dutyDay": "2026-11-29",
+ "updatedAt": "2026-11-29T17:44:32.410Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Sözer Eczanesi",
-   "address": "TALATPASA MAH.UZUN KALDIRIM CAD.KIRMIZIGÜL SOK. NO:3/5",
-   "phone": "02842138989",
+   "name": "Günaydın Eczanesi",
+   "address": "1. MURAT MAH. HAŞİM İŞCAN CAD.MAVİ ELİF SİT. C BLOK NO:1/A",
+   "phone": "02842362244",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.666305,
-   "lng": 26.563004
+   "lat": 41.660082,
+   "lng": 26.584427
   },
   {
    "district": "Merkez",
-   "name": "Uzun Eczanesi",
-   "address": "ŞÜKRÜPAŞA MAH. AHMET YALÇIN SARIGÖL CAD. ŞEHİT YAVUZ ZOGO APT. NO:16 D:12 ÖZGÜR ÇOCUKLAR PARKI KARŞISI PANORAMA EVLERİ YANI",
-   "phone": "02842360055",
+   "name": "Dınçer Eczanesi",
+   "address": "SÜKRÜPASA MAH. BAHRIYE ÜÇOK CAD. GELİBOLU SOK.NO.4 EDİRNE",
+   "phone": "02842137388",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.66515,
-   "lng": 26.598325
+   "lat": 41.669429,
+   "lng": 26.584898
   },
   {
    "district": "Merkez",
-   "name": "Sancakli Eczanesi",
-   "address": "DİLAVERBEY MAH. BALIKPAZARI CAD. NO:43/B (KALEİÇİ ÖZAR MARKET YANI)EDİRNE",
-   "phone": "02842120346",
+   "name": "Korkut Eczanesi",
+   "address": "EDİRNE ESKİ DEVLET HASTANESİ KARŞISI SARICAPAŞA MAH.ÇUKURÇEŞME SOK.NO:17",
+   "phone": "02842255999",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.674016,
-   "lng": 26.551373
+   "lat": 41.674858,
+   "lng": 26.561623
   },
   {
    "district": "Enez",
-   "name": "Saygin Eczanesi",
-   "address": "GAZI ÖMERBEY MAH. KALE CAD. NO:11",
-   "phone": "2848116147",
+   "name": "Hayat Eczanesi",
+   "address": "YENI MAH.MILLI EGEMENLIK CAD. NO:9/A",
+   "phone": "2848116564",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.724814,
-   "lng": 26.084344
+   "lat": 40.724876,
+   "lng": 26.086899
   },
   {
    "district": "Havsa",
-   "name": "Petek Eczanesi",
-   "address": "CUMHURİYET MAH. FATİH CAD. NO:95/F",
-   "phone": "02843361122",
+   "name": "Derman Eczanesi",
+   "address": "23 KASIM CAD.NO:4/D",
+   "phone": "2843361549",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.545963,
-   "lng": 26.829652
+   "lat": 41.549707,
+   "lng": 26.822156
   },
   {
    "district": "İpsala",
-   "name": "İpsala Taş Eczanesi",
-   "address": "bayrambey mah. dr sadık ahmet caddesı 75/b",
-   "phone": "02846162284",
+   "name": "Çınar Eczanesi",
+   "address": "BAYRAMBEY MAH. DR. SADIK AHMET CAD. İPSALA DEVLET HASTANESİ KARŞISI",
+   "phone": "02846163375",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.917259,
-   "lng": 26.380692
+   "lat": 40.917157,
+   "lng": 26.380669
   },
   {
    "district": "Keşan",
-   "name": "Merıç Eczanesi",
-   "address": "YUKARI ZAFERIYE MAH.DEMIRCILER CAD.AHMET ÖNER ISHANI NO:6",
-   "phone": "2847142556",
+   "name": "Erkan Eczanesi",
+   "address": "BÜYÜK CAMİ,GÜVEN SOK. NO:9",
+   "phone": "02847149790",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.852282,
-   "lng": 26.631329
+   "lat": 40.854408,
+   "lng": 26.63277
   },
   {
    "district": "Lalapaşa",
-   "name": "Sevil Eczanesi",
-   "address": "CUMHURIYET CAD.NO:36/B",
-   "phone": "2843214032",
+   "name": "Yaren Eczanesi",
+   "address": "MERKEZ MAH. ŞEHİT ER AHMET BİNGÖL SOK. NO:1/D LALAPAŞA",
+   "phone": "02843214082",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.839311,
-   "lng": 26.732826
+   "lat": 41.839159,
+   "lng": 26.735825
   },
   {
    "district": "Meriç",
@@ -106,14 +106,14 @@
   },
   {
    "district": "Uzunköprü",
-   "name": "Aytin Eczanesi",
-   "address": "MURADIYE MAH. 19 MAYIS CAD. NO:25",
-   "phone": "02845132428",
+   "name": "Yavuz Eczanesi",
+   "address": "MURADIYE MAH. GAZI CAD. NO:69/C",
+   "phone": "2845131828",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.265828,
-   "lng": 26.688793
+   "lat": 41.267922,
+   "lng": 26.686238
   },
   {
    "district": "Süloğlu",

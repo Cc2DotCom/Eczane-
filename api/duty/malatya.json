@@ -1,48 +1,48 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-11-28",
- "updatedAt": "2026-11-28T22:30:49.819Z",
+ "dutyDay": "2026-11-29",
+ "updatedAt": "2026-11-29T17:45:58.514Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Topgül Eczanesi",
-   "address": "AKPINAR MAH. BUHARA CAD. MATİM İŞ MERKEZİ KARŞISI ZiRAAT BANKASI YANI NO:123/C",
-   "phone": "05431220444",
+   "name": "Kernek Eczanesi",
+   "address": "FUZULİ CAD.FIRAT İLKÖĞRETİM OKULU YUKARISI no:82/A Battalgazi/Malatya",
+   "phone": "04223235099",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3532922,
-   "lng": 38.3212639
+   "lat": 38.343527,
+   "lng": 38.3229385
   },
   {
    "district": "Merkez",
-   "name": "Yaşam Eczanesi",
-   "address": "YEŞİLYURT CAD BAŞI EMEKSİZ SAAT KULESİ KARŞISI. NO:4",
-   "phone": "04223243872",
+   "name": "Derman Eczanesi",
+   "address": "SİVAS CAD. ZAFER BENZİNLİK YANI NO:40 BATTALGAZİ",
+   "phone": "05545334420",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": null,
-   "lng": null
+   "lat": 38.3523036,
+   "lng": 38.3278437
   },
   {
    "district": "Merkez",
-   "name": "Özalper Eczanesi",
-   "address": "ÖZALPER MAH. ÖZALPER SEMT KONAĞI KARŞISI, RABİA PARKI VE GELGÖR AVM AŞAĞISI",
-   "phone": "04222110202",
+   "name": "Emniyet Eczanesi",
+   "address": "İL EMNİYET MÜDÜRLÜĞÜ KARŞISI İNÖNÜ MAH.İSTASYON CAD. NO:15/B",
+   "phone": "04222124474",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3362305,
-   "lng": 38.2851244
+   "lat": 38.3501021,
+   "lng": 38.2846169
   },
   {
    "district": "Merkez",
-   "name": "Trend Park Eczanesi",
-   "address": "FAHRİ KAYAHAN NİKAH SARAYI GURMEHAN BALTA BURGER YANI",
-   "phone": "05377016634",
+   "name": "Can Eczanesi",
+   "address": "BOSTANBAŞI MAH. ÇİFTLİK CAD. PRESTİJ EYLÜL KONUTLARI KARŞISI",
+   "phone": "05077074655",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -51,14 +51,14 @@
   },
   {
    "district": "Battalgazi",
-   "name": "Betül Eczanesi",
-   "address": "Alacakapı mah kırkgöz caddesi hasırcılar yolu opet devamı",
-   "phone": "05343428444",
+   "name": "Ari Eczanesi",
+   "address": "Alacakapı Mahallesi Kırkgöz Caddesi Eskimalatya semt polikliniği Karşısı",
+   "phone": "05346863703",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4293454,
-   "lng": 38.3625665
+   "lat": 38.4251199,
+   "lng": 38.3668399
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
