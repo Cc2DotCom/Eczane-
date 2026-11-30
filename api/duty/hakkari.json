@@ -1,53 +1,64 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-11-29",
- "updatedAt": "2026-11-29T22:42:51.077Z",
+ "dutyDay": "2026-11-30",
+ "updatedAt": "2026-11-30T19:02:24.654Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Güven Eczanesi",
-   "address": "Pehlivan mah. Çölemerik cad. No:62/C Hakkari Merkez",
-   "phone": "04382112017",
+   "name": "Yagmur Ezcanesi Eczanesi",
+   "address": "BULAK MAH. BULVAR CAD.1013 SOKAK.NO1",
+   "phone": "04382117373",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.573289,
-   "lng": 43.7317
+   "lat": 37.577385,
+   "lng": 43.736287
   },
   {
    "district": "Yüksekova",
-   "name": "Şifa Eczanesi",
-   "address": "AKALAN MAH.AKALIN CAD.NO:334",
-   "phone": "04383511010",
+   "name": "Ali Eczanesi",
+   "address": "Cengiz Topel Cad No : 22/A",
+   "phone": "04383512555",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.56651,
-   "lng": 44.228018
+   "lat": 37.571757,
+   "lng": 44.28196
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Gül Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:309/A",
+   "phone": "05555412930",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.567986,
+   "lng": 44.229729
   },
   {
    "district": "Şemdinli",
-   "name": "Yaşam Eczanesi",
-   "address": "Yeni Mah.Cumhuriyet Cad.No:70/B",
-   "phone": "04384113357",
+   "name": "Derman Eczanesi",
+   "address": "KARŞIYAKA MAH. ÇEVREYOLU CAD. NO:60/4-E",
+   "phone": "04384113274",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.307227,
-   "lng": 44.572463
+   "lat": 37.3087,
+   "lng": 44.569983
   },
   {
    "district": "Şemdinli",
-   "name": "Bahar Eczanesi",
-   "address": "MERKEZ MAH. VATAN CAD.NO:17/A",
-   "phone": "04384613122",
+   "name": "Derecik Eczanesi",
+   "address": "MERKEZ MAH.VATAN CAD.NO:19/A",
+   "phone": "05380443717",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.306194,
-   "lng": 44.573294
+   "lat": 37.080721,
+   "lng": 44.310393
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"

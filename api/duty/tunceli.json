@@ -1,31 +1,42 @@
 {
  "city": "Tunceli",
  "code": 62,
- "dutyDay": "2026-11-29",
- "updatedAt": "2026-11-29T15:30:59.963Z",
+ "dutyDay": "2026-11-30",
+ "updatedAt": "2026-11-30T19:04:55.331Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Merkez",
-   "name": "Meltem Eczanesi",
-   "address": "Moğultay Mah. Nupelda Ayaz Güloğlu Cad. 12/A",
-   "phone": "0428 212 3476",
-   "dutyStart": "2026-11-29T08:30:00+03:00",
-   "dutyEnd": "2026-11-30T08:30:00+03:00",
+   "district": "Çemişgezek",
+   "name": "Çemişgezek Eczanesi",
+   "address": "Çukur mahallesi Sakarya caddesi No:8/A Çemişgezek/TUNCELİ",
+   "phone": "_ 505 079 2976",
+   "dutyStart": "2026-11-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
    "approved": true,
-   "lat": 39.107147,
-   "lng": 39.548561
+   "lat": 39.062889,
+   "lng": 38.910889
+  },
+  {
+   "district": "Merkez",
+   "name": "Ezgi Eczanesi",
+   "address": "CUMHURİYET MAH. GÜNEŞ SOK. NO:1/2",
+   "phone": "0545 204 9546",
+   "dutyStart": "2026-11-30T18:30:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.10318,
+   "lng": 39.538868
   },
   {
    "district": "Pertek",
-   "name": "Güven Eczanesi",
-   "address": "İstiklal Mahallesi Uğur Mumcu Caddesi No:7/A Pertek/TUNCELİ",
-   "phone": "0428 651 3228",
-   "dutyStart": "2026-11-29T08:30:00+03:00",
-   "dutyEnd": "2026-11-30T08:30:00+03:00",
+   "name": "Ekin Eczanesi",
+   "address": "İstiklal Mahallesi Uğur Mumcu Caddesi No:10-E Pertek/ TUNCELİ",
+   "phone": "0543 669 3699",
+   "dutyStart": "2026-11-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
    "approved": true,
-   "lat": 38.867722,
-   "lng": 39.319466
+   "lat": 38.867825,
+   "lng": 39.322376
   }
  ]
 }

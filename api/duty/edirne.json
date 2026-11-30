@@ -1,108 +1,119 @@
 {
  "city": "Edirne",
  "code": 22,
- "dutyDay": "2026-11-29",
- "updatedAt": "2026-11-29T22:42:40.549Z",
+ "dutyDay": "2026-11-30",
+ "updatedAt": "2026-11-30T19:01:58.090Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Dınçer Eczanesi",
-   "address": "SÜKRÜPASA MAH. BAHRIYE ÜÇOK CAD. GELİBOLU SOK.NO.4 EDİRNE",
-   "phone": "02842137388",
+   "name": "Edirne Eczanesi",
+   "address": "ABDURRAHMAN MAH. TARLAKAPI CAD. NO:36 EDİRNE",
+   "phone": "02843360022",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.669429,
-   "lng": 26.584898
+   "lat": 41.667848,
+   "lng": 26.563693
   },
   {
    "district": "Merkez",
-   "name": "Korkut Eczanesi",
-   "address": "EDİRNE ESKİ DEVLET HASTANESİ KARŞISI SARICAPAŞA MAH.ÇUKURÇEŞME SOK.NO:17",
-   "phone": "02842255999",
+   "name": "Altierler Eczanesi",
+   "address": "KOCASİNAN MAHALLESİ MUAMMER AKSOY CADDESİ KARABIÇAK AYÇA APT. NO:31 1 NOLU DÜKKAN MERKEZ EDİRNE",
+   "phone": "02842362209",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.674858,
-   "lng": 26.561623
+   "lat": 41.652833,
+   "lng": 26.595436
+  },
+  {
+   "district": "Merkez",
+   "name": "Serhat Eczanesi",
+   "address": "KIYIK CAD.NO:83/A",
+   "phone": "2842137849",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.678397,
+   "lng": 26.568084
   },
   {
    "district": "Enez",
-   "name": "Hayat Eczanesi",
-   "address": "YENI MAH.MILLI EGEMENLIK CAD. NO:9/A",
-   "phone": "2848116564",
+   "name": "Saglik Eczanesi",
+   "address": "KALE CAD. NO:9/A",
+   "phone": "2848116090",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.724876,
-   "lng": 26.086899
+   "lat": 40.724737,
+   "lng": 26.084178
   },
   {
    "district": "Havsa",
-   "name": "Derman Eczanesi",
-   "address": "23 KASIM CAD.NO:4/D",
-   "phone": "2843361549",
+   "name": "Yavuz Eczanesi",
+   "address": "UZUNKÖPRÜ CAD. NO:5/B",
+   "phone": "2843362473",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.549707,
-   "lng": 26.822156
+   "lat": 41.548864,
+   "lng": 26.821615
   },
   {
    "district": "İpsala",
-   "name": "Çınar Eczanesi",
-   "address": "BAYRAMBEY MAH. DR. SADIK AHMET CAD. İPSALA DEVLET HASTANESİ KARŞISI",
-   "phone": "02846163375",
+   "name": "Uysal Eczanesi",
+   "address": "BAYRAMBEY MAH.HASTANE CAD. NO:5",
+   "phone": "2846161604",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.917157,
-   "lng": 26.380669
+   "lat": 40.922008,
+   "lng": 26.38486
   },
   {
    "district": "Keşan",
-   "name": "Erkan Eczanesi",
-   "address": "BÜYÜK CAMİ,GÜVEN SOK. NO:9",
-   "phone": "02847149790",
+   "name": "Ebru Eczanesi",
+   "address": "ÖNDER CAD. NO:9/A",
+   "phone": "02847154004",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.854408,
-   "lng": 26.63277
+   "lat": 40.851525,
+   "lng": 26.632171
   },
   {
    "district": "Lalapaşa",
-   "name": "Yaren Eczanesi",
-   "address": "MERKEZ MAH. ŞEHİT ER AHMET BİNGÖL SOK. NO:1/D LALAPAŞA",
-   "phone": "02843214082",
+   "name": "Sevil Eczanesi",
+   "address": "CUMHURIYET CAD.NO:36/B",
+   "phone": "2843214032",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.839159,
-   "lng": 26.735825
+   "lat": 41.839311,
+   "lng": 26.732826
   },
   {
    "district": "Meriç",
-   "name": "Öden Eczanesi",
-   "address": "CUMHURIYET CAD. NO:6",
-   "phone": "2844151419",
+   "name": "Ceyda Yilmaz Eczanesi",
+   "address": "BÜYÜKDOĞANCA MAH. ARTEZYEN CAD. NO:1",
+   "phone": "02844151051",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.190576,
-   "lng": 26.418861
+   "lat": 41.189905,
+   "lng": 26.418703
   },
   {
    "district": "Uzunköprü",
-   "name": "Yavuz Eczanesi",
-   "address": "MURADIYE MAH. GAZI CAD. NO:69/C",
-   "phone": "2845131828",
+   "name": "Müge Eczanesi",
+   "address": "MURADIYE MAH.GAZİ TURHAN BEY CAD. ALTINKOZA SİT. NO:65 C BLOK KAT:1",
+   "phone": "02815132161",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.267922,
-   "lng": 26.686238
+   "lat": 41.26499,
+   "lng": 26.691048
   },
   {
    "district": "Süloğlu",

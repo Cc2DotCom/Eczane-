@@ -1,86 +1,86 @@
 {
  "city": "Aksaray",
  "code": 68,
- "dutyDay": "2026-11-29",
- "updatedAt": "2026-11-29T15:31:16.456Z",
+ "dutyDay": "2026-11-30",
+ "updatedAt": "2026-11-30T19:05:13.280Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Ağaçören",
-   "name": "Sağlık Eczanesi",
-   "address": "AĞAÇÖREN İLÇESİ ZAFER MAH. ANKARA CADDESİ NO:23 AKSARAY",
-   "phone": "0382 331 3165",
-   "dutyStart": "2026-11-29T18:00:00+03:00",
-   "dutyEnd": "2026-11-30T08:00:00+03:00",
+   "name": "Panli Eczanesi",
+   "address": "ZAFER MAH. ANKARA CAD. NO:8/2",
+   "phone": "0532 051 2298",
+   "dutyStart": "2026-11-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-01T08:00:00+03:00",
    "approved": true,
-   "lat": 38.870136,
-   "lng": 33.914715
+   "lat": 38.86953,
+   "lng": 33.915363
   },
   {
    "district": "Eskil",
-   "name": "Eskil Eczanesi",
-   "address": "Merkez Mah. Şehit Recep Bozdağ Cad. No:8/A",
-   "phone": "0553 334 4267",
-   "dutyStart": "2026-11-29T18:00:00+03:00",
-   "dutyEnd": "2026-11-30T08:00:00+03:00",
+   "name": "Nur Eczanesi",
+   "address": "MERKEZ MAH.ŞEHİT RECEP BOZDAĞ CAD.NO:14",
+   "phone": "0382 411 5133",
+   "dutyStart": "2026-11-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-01T08:00:00+03:00",
    "approved": true,
-   "lat": 38.401844,
-   "lng": 33.412067
+   "lat": 38.401833,
+   "lng": 33.411678
   },
   {
    "district": "Merkez",
-   "name": "Bozkurt Eczanesi",
-   "address": "HAMİDİYE MAH. 44/MEHMET ALTINSOY CAD. NO:24/D",
-   "phone": "0382 212 3476",
-   "dutyStart": "2026-11-29T08:00:00+03:00",
-   "dutyEnd": "2026-11-30T08:00:00+03:00",
+   "name": "Akel Eczanesi",
+   "address": "TAŞPAZAR MAH. 11/BEÜÜZZAMAN BULVARI PİRİ MEHMET PAŞA ÇARŞISI D BLOK NO:32/D",
+   "phone": "0382 213 7748",
+   "dutyStart": "2026-11-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-01T08:00:00+03:00",
    "approved": true,
-   "lat": 38.371754,
-   "lng": 34.027927
+   "lat": 38.368908,
+   "lng": 34.02887
   },
   {
    "district": "Merkez",
-   "name": "Duygu Eczanesi",
-   "address": "TACİN MAH. 92. CAD. NO:1/26/27",
-   "phone": "0382 213 5266",
-   "dutyStart": "2026-11-29T08:00:00+03:00",
-   "dutyEnd": "2026-11-30T08:00:00+03:00",
+   "name": "Elif Eczanesi",
+   "address": "HACI HASANLI MAH. 29/GÜNDOĞDU CAD. ÇAKMAK APT. NO:10/C",
+   "phone": "0382 212 1033",
+   "dutyStart": "2026-11-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-01T08:00:00+03:00",
    "approved": true,
-   "lat": 38.37101,
-   "lng": 33.981865
+   "lat": 38.374737,
+   "lng": 34.029186
   },
   {
    "district": "Merkez",
-   "name": "Yeni Koç Eczanesi",
-   "address": "TAŞPAZAR MAHALLESİ 838. SOKAK NO: 7/1",
-   "phone": "0382 213 2600",
-   "dutyStart": "2026-11-29T08:00:00+03:00",
-   "dutyEnd": "2026-11-30T08:00:00+03:00",
+   "name": "Turgut Eczanesi",
+   "address": "COĞLAKİ MAH. KURTULUŞ CAD. 1202 SOK. NO:2/B",
+   "phone": "0382 213 5265",
+   "dutyStart": "2026-11-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-01T08:00:00+03:00",
    "approved": true,
-   "lat": 38.366287,
-   "lng": 34.019314
+   "lat": 38.372139,
+   "lng": 34.035313
   },
   {
    "district": "Ortaköy",
    "name": "Murat Eczanesi",
    "address": "ZAFER MAH. İHSAN ÖZMEN BUL. KIRŞEHİR CAD. NO:223",
    "phone": "0382 351 5372",
-   "dutyStart": "2026-11-29T17:30:00+03:00",
-   "dutyEnd": "2026-11-30T08:00:00+03:00",
+   "dutyStart": "2026-11-30T17:30:00+03:00",
+   "dutyEnd": "2026-12-01T08:00:00+03:00",
    "approved": true,
    "lat": 38.737144,
    "lng": 34.039421
   },
   {
    "district": "Sultanhanı",
-   "name": "Eylül Eczanesi",
-   "address": "KOYUNCU MAH. HASTANE CAD. NO:3/1",
-   "phone": "0382 242 2051",
-   "dutyStart": "2026-11-29T18:00:00+03:00",
-   "dutyEnd": "2026-11-30T08:00:00+03:00",
+   "name": "Umut Eczanesi",
+   "address": "İSTİKAMET MAH. REİS FAHRİ SOLAK CAD. NO:61/A",
+   "phone": "0382 242 3343",
+   "dutyStart": "2026-11-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-01T08:00:00+03:00",
    "approved": true,
-   "lat": 38.247185,
-   "lng": 33.548737
+   "lat": 38.245155,
+   "lng": 33.542992
   }
  ]
 }
