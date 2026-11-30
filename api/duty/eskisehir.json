@@ -2,31 +2,9 @@
  "city": "Eskişehir",
  "code": 26,
  "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:02:09.653Z",
+ "updatedAt": "2026-11-30T22:27:23.584Z",
  "source": "Eskişehir Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Odunpazari",
-   "name": "Sila Eczanesi",
-   "address": "EMEK MAH.FAZILA SOK.53/A EMEK SAĞLIK OCAĞI KARŞISI",
-   "phone": "02222375077",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 39.749596,
-   "lng": 30.573488
-  },
-  {
-   "district": "Odunpazari",
-   "name": "Polen Eczanesi",
-   "address": "VİŞNELİK MAH. ATATÜRK BULVARI NO:88/B MAHMUD SAMİ RAMAZANOĞLU CAMİ YANI, STARBUCKS COFFEE KARŞISI",
-   "phone": "02222251848",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 39.76519,
-   "lng": 30.505726
-  },
   {
    "district": "Odunpazari",
    "name": "Alin Eczanesi",
@@ -50,6 +28,39 @@
    "lng": 30.51933
   },
   {
+   "district": "Odunpazari",
+   "name": "Sila Eczanesi",
+   "address": "EMEK MAH.FAZILA SOK.53/A EMEK SAĞLIK OCAĞI KARŞISI",
+   "phone": "02222375077",
+   "dutyStart": "2026-11-30T18:30:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.749596,
+   "lng": 30.573488
+  },
+  {
+   "district": "Odunpazari",
+   "name": "Polen Eczanesi",
+   "address": "VİŞNELİK MAH. ATATÜRK BULVARI NO:88/B MAHMUD SAMİ RAMAZANOĞLU CAMİ YANI, STARBUCKS COFFEE KARŞISI",
+   "phone": "02222251848",
+   "dutyStart": "2026-11-30T18:30:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.76519,
+   "lng": 30.505726
+  },
+  {
+   "district": "Tepebaşı",
+   "name": "Aydin Eczanesi",
+   "address": "ZAFER MAH. ESENYURT SOK. NO:20/B Çevre yolu TEI karşı çaprazı, SEÇ Oto Yıkama ara girişi, Hacı Ahmet Yavuzer Cami karşı çaprazı",
+   "phone": "05057805080",
+   "dutyStart": "2026-11-30T18:30:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.795404,
+   "lng": 30.527049
+  },
+  {
    "district": "Tepebaşı",
    "name": "Efe Eczanesi",
    "address": "HOŞNUDİYE MAH. İSKENDER SOK. NO:8/A Sempati Hayvan Hastanesi yanı",
@@ -68,19 +79,8 @@
    "dutyStart": "2026-11-30T18:30:00+03:00",
    "dutyEnd": "2026-12-01T08:30:00+03:00",
    "approved": true,
-   "lat": 39.792994,
-   "lng": 30.453911
-  },
-  {
-   "district": "Tepebaşı",
-   "name": "Aydin Eczanesi",
-   "address": "ZAFER MAH. ESENYURT SOK. NO:20/B Çevre yolu TEI karşı çaprazı, SEÇ Oto Yıkama ara girişi, Hacı Ahmet Yavuzer Cami karşı çaprazı",
-   "phone": "05057805080",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 39.795404,
-   "lng": 30.527049
+   "lat": 39.792897,
+   "lng": 30.453939
   },
   {
    "district": "Alpu",

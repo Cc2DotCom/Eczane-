@@ -2,20 +2,9 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:01:58.090Z",
+ "updatedAt": "2026-11-30T22:27:15.256Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Edirne Eczanesi",
-   "address": "ABDURRAHMAN MAH. TARLAKAPI CAD. NO:36 EDİRNE",
-   "phone": "02843360022",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.667848,
-   "lng": 26.563693
-  },
   {
    "district": "Merkez",
    "name": "Altierler Eczanesi",
