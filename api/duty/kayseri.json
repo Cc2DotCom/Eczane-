@@ -2,42 +2,9 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T22:27:33.070Z",
+ "updatedAt": "2026-12-01T03:54:11.448Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Melikgazi",
-   "name": "Muazzez Eczanesi",
-   "address": "SEYIT GAZI MAH. GAZILER SOK NO: 10",
-   "phone": "03522226686",
-   "dutyStart": "2026-11-30T08:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.717957,
-   "lng": 35.496029
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Deniz Eczanesi",
-   "address": "HACI SAKI MAH. KENARCIK SOK. ÖZAL SITESI. B/BLOK NO: 23",
-   "phone": "03523362160",
-   "dutyStart": "2026-11-30T08:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.722338,
-   "lng": 35.48027
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Selin Erdem Eczanesi",
-   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulv. No:72/F",
-   "phone": "03522227778",
-   "dutyStart": "2026-11-30T08:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.76979,
-   "lng": 35.413195
-  },
   {
    "district": "Kocasinan",
    "name": "Trabzonlu Eczanesi",
@@ -59,6 +26,39 @@
    "approved": true,
    "lat": 38.765785,
    "lng": 35.585725
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Deniz Eczanesi",
+   "address": "HACI SAKI MAH. KENARCIK SOK. ÖZAL SITESI. B/BLOK NO: 23",
+   "phone": "03523362160",
+   "dutyStart": "2026-11-30T08:30:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.722338,
+   "lng": 35.48027
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Muazzez Eczanesi",
+   "address": "SEYIT GAZI MAH. GAZILER SOK NO: 10",
+   "phone": "03522226686",
+   "dutyStart": "2026-11-30T08:30:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.717957,
+   "lng": 35.496029
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Selin Erdem Eczanesi",
+   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulv. No:72/F",
+   "phone": "03522227778",
+   "dutyStart": "2026-11-30T08:30:00+03:00",
+   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.76979,
+   "lng": 35.413195
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
