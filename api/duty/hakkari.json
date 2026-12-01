@@ -1,64 +1,64 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-12-01T03:54:06.866Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T06:58:25.716Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
-   "district": "Merkez",
-   "name": "Yagmur Ezcanesi Eczanesi",
-   "address": "BULAK MAH. BULVAR CAD.1013 SOKAK.NO1",
-   "phone": "04382117373",
+   "district": "Yüksekova",
+   "name": "Avaşin Eczanesi",
+   "address": "HOTEL GRAND YILMAZ KARŞISI CENGİZ TOPEL CAD.106 Sok. No:108",
+   "phone": "05431930730",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.577385,
-   "lng": 43.736287
+   "lat": 37.569368,
+   "lng": 44.284916
   },
   {
    "district": "Yüksekova",
-   "name": "Ali Eczanesi",
-   "address": "Cengiz Topel Cad No : 22/A",
-   "phone": "04383512555",
+   "name": "Hekimoğlu Eczanesi",
+   "address": "Yüksekova Devlet Hastanesi Karşısı No:315C",
+   "phone": "04383512998",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.571757,
-   "lng": 44.28196
+   "lat": 37.567616,
+   "lng": 44.229502
   },
   {
-   "district": "Yüksekova",
-   "name": "Gül Eczanesi",
-   "address": "İNANLI MAH.İNANLI CAD.NO:309/A",
-   "phone": "05555412930",
+   "district": "Çukurca",
+   "name": "Çukurca Eczanesi",
+   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
+   "phone": "4385112666",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.567986,
-   "lng": 44.229729
-  },
-  {
-   "district": "Şemdinli",
-   "name": "Derman Eczanesi",
-   "address": "KARŞIYAKA MAH. ÇEVREYOLU CAD. NO:60/4-E",
-   "phone": "04384113274",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.3087,
-   "lng": 44.569983
+   "lat": 37.247182,
+   "lng": 43.613637
   },
   {
    "district": "Şemdinli",
-   "name": "Derecik Eczanesi",
-   "address": "MERKEZ MAH.VATAN CAD.NO:19/A",
-   "phone": "05380443717",
+   "name": "Mavi Eczanesi",
+   "address": "BEŞEVLER MAH.CUMHURİYET CAD.NO:96/A",
+   "phone": "05312972080",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.080721,
-   "lng": 44.310393
+   "lat": 37.308802,
+   "lng": 44.570835
+  },
+  {
+   "district": "Şemdinli",
+   "name": "Aki Eczanesi",
+   "address": "MERKEZ MAH. VATAN CADDESİ NO:12/A",
+   "phone": "04384613320",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.080915,
+   "lng": 44.310193
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"

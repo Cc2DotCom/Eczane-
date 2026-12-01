@@ -1,97 +1,10 @@
 {
  "city": "Bitlis",
  "code": 13,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:01:20.787Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T06:57:28.032Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Adilcevaz",
-   "name": "Esen Eczanesi",
-   "address": "CEVİZLİ MAH. 801. SOK.NO:4A ADİLCEVAZ/BİTLİS",
-   "phone": "0434 311 2001",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.79884,
-   "lng": 42.764519
-  },
-  {
-   "district": "Ahlat",
-   "name": "Şeker Eczanesi",
-   "address": "SELÇUKLU MAH.ŞEHİT MESUT ARDIÇ CAD. NO:14/A",
-   "phone": "0507 084 8202",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.748917,
-   "lng": 42.477451
-  },
-  {
-   "district": "Güroymak",
-   "name": "Derman Eczanesi",
-   "address": "Şenova Mah.Muş Bulvarı 75/77 Güroymak/Bitlis",
-   "phone": "0531 781 9126",
-   "dutyStart": "2026-11-30T17:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.578117,
-   "lng": 42.016159
-  },
-  {
-   "district": "Hizan",
-   "name": "Halk Eczanesi",
-   "address": "KÜLTÜR MAH. FARUK BEKARLAR CAD. NO:2/B",
-   "phone": "0434 611 2384",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.225288,
-   "lng": 42.426411
-  },
-  {
-   "district": "Merkez",
-   "name": "Hayat Eczanesi",
-   "address": "GAZİ BEY MAH. BEDİÜZZAMAN SAİD-İ KÜRDİ CAD. SİT. NO:45 H",
-   "phone": "0434 226 0388",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.402466,
-   "lng": 42.108299
-  },
-  {
-   "district": "Mutki",
-   "name": "Deva Eczanesi",
-   "address": "Yeni Mahalle Kiler Caddesi No:12E",
-   "phone": "0545 371 5329",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.407749,
-   "lng": 41.925999
-  },
-  {
-   "district": "Tatvan",
-   "name": "Su Eczanesi",
-   "address": "Karşıyaka Mah. Hastane Cad. Sağlık No:20/F TATVAN/BİTLİS",
-   "phone": "0434 829 1385",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.491272,
-   "lng": 42.18634
-  },
-  {
-   "district": "Tatvan",
-   "name": "Ulusoy Eczanesi",
-   "address": "SAHİL MAH. CUM. CAD. NO:281/C",
-   "phone": "0434 827 5747",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.49773,
-   "lng": 42.284588
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

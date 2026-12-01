@@ -1,53 +1,53 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-12-01T03:54:13.969Z",
- "source": "e-Devlet TİTCK, Aksaray-Kırşehir Eczacı Odası",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T06:59:11.658Z",
+ "source": "Aksaray-Kırşehir Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Aydin Eczanesi",
-   "address": "MEDRESE MAH.METİN ÇOBANOĞLU CAD. AYDOĞAN APT.NO:7-2/6 MERKEZ / KIRŞEHİR",
-   "phone": "0386 214 4029",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Hatunoglu Eczanesi",
+   "address": "ankara cad musa gül hastanesi cıvarı ANKARA CAD. BAYHAN APT. NO:19",
+   "phone": "3862133541",
+   "dutyStart": null,
+   "dutyEnd": null,
    "approved": true,
-   "lat": 39.142635,
-   "lng": 34.163429
+   "lat": 39.148699,
+   "lng": 34.159922
   },
   {
    "district": "Merkez",
-   "name": "Tabiat Eczanesi",
-   "address": "Yenice Mah. Atatürk Cad. Metin Çobanoğlu Sk. No:4",
-   "phone": "0386 212 3243",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Dost Eczanesi",
+   "address": "ankara cad.emniyet binası karşısı MEHMET ALI YAPICI BUL. HACI HASAN ÖZDEMİR İŞHANI NO:4",
+   "phone": "03862144343",
+   "dutyStart": null,
+   "dutyEnd": null,
    "approved": true,
-   "lat": 39.142445,
-   "lng": 34.162811
+   "lat": 39.149045,
+   "lng": 34.160342
   },
   {
    "district": "Kaman",
-   "name": "Akdeniz Eczanesi",
-   "address": "CUMHURIYET MEYDANI NO:18",
-   "phone": "3867122646",
+   "name": "Emrah Eczanesi",
+   "address": "CUMHURIYET MEYDANI NO:17 KAMAN",
+   "phone": "03867126002",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.358501,
-   "lng": 33.724271
+   "lat": 39.35845,
+   "lng": 33.724499
   },
   {
    "district": "Mucur",
-   "name": "Sifa Eczanesi",
-   "address": "YENICE MAH. ENVERPASA CAD.NO:3/G",
-   "phone": "3868124065",
+   "name": "Kayis Eczanesi",
+   "address": "ENVERPASA CAD. NO:10",
+   "phone": "3868123770",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.063197,
-   "lng": 34.376033
+   "lat": 39.063202,
+   "lng": 34.376335
   }
  ],
  "sourceUrl": "https://www.aksarayeo.org.tr/nobetci-eczaneler"

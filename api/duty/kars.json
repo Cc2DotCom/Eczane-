@@ -1,86 +1,20 @@
 {
  "city": "Kars",
  "code": 36,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:03:20.020Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T06:58:59.035Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Digor",
-   "name": "Baran Eczanesi",
-   "address": "Musa Anter Cad. No:10",
-   "phone": "0474 311 2233",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 40.376495,
-   "lng": 43.412502
-  },
-  {
-   "district": "Digor",
-   "name": "Dağpınar Eczanesi",
-   "address": "Merkez Mah. 1. Küme Evler Muzafferoğulları Apt. No:45/A Dağpınar",
-   "phone": "0537 767 7202",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 40.463486,
-   "lng": 43.326115
-  },
-  {
-   "district": "Kağızman",
-   "name": "Ataş Eczanesi",
-   "address": "Şahindere Mah.Milli Egemenlik Cad.No:30/B",
-   "phone": "0474 351 2160",
-   "dutyStart": "2026-11-30T17:00:00+03:00",
-   "dutyEnd": "2026-12-01T07:30:00+03:00",
-   "approved": true,
-   "lat": 40.141747,
-   "lng": 43.120522
-  },
-  {
    "district": "Merkez",
-   "name": "Nida Eczanesi",
-   "address": "Şehitler Mah. Aşık Sabri ŞİMŞEKOĞLU Cad. No:12A Merkez/ Kars",
-   "phone": "0474 212 8989",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Şifa Eczanesi",
+   "address": "ORTAKAPI MAH. KAZIM PAŞA CAD. NO:33",
+   "phone": "0474 212 4216",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
    "approved": true,
-   "lat": 40.592636,
-   "lng": 43.086941
-  },
-  {
-   "district": "Sarıkamış",
-   "name": "Şimşek Eczanesi",
-   "address": "Tepe Mahallesi Belediye Cad. No:97/B",
-   "phone": "0535 811 9537",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 40.334122,
-   "lng": 42.589893
-  },
-  {
-   "district": "Selim",
-   "name": "Nayki Eczanesi",
-   "address": "Çarşı Mahallesi Kazımpaşa Caddesi No:169/A",
-   "phone": "0474 461 2636",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 40.464329,
-   "lng": 42.790905
-  },
-  {
-   "district": "Susuz",
-   "name": "Can Eczanesi",
-   "address": "KAZİM KARABEKİR MAHALLE NO 116",
-   "phone": "0474 511 5722",
-   "dutyStart": "2026-11-30T00:00:00+03:00",
-   "dutyEnd": "2026-12-01T00:00:00+03:00",
-   "approved": true,
-   "lat": 40.78159,
-   "lng": 43.127258
+   "lat": 40.606453,
+   "lng": 43.097115
   }
  ]
 }

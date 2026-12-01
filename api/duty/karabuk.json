@@ -1,75 +1,10 @@
 {
  "city": "Karabük",
  "code": 78,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:05:36.338Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T07:01:03.306Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Eflani",
-   "name": "Tuğba Eczanesi",
-   "address": "CANDAROĞULLARI MAH. HÜKÜMET CAD. NO: 71/B",
-   "phone": "0370 461 2427",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.423122,
-   "lng": 32.956795
-  },
-  {
-   "district": "Eskipazar",
-   "name": "Mutlu Eczanesi",
-   "address": "MERKEZ MAH. HALİL HASANÇAVUŞOĞLU SOK. NO: 7/B",
-   "phone": "0370 818 1124",
-   "dutyStart": "2026-11-30T19:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 40.943962,
-   "lng": 32.530273
-  },
-  {
-   "district": "Merkez",
-   "name": "Gökçınar Eczanesi",
-   "address": "100.YIL MAH. PROF. DR. BURHANETTİN UYSAL CAD. NO:45D",
-   "phone": "0370 433 7119",
-   "dutyStart": "2026-11-30T19:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.218159,
-   "lng": 32.668968
-  },
-  {
-   "district": "Merkez",
-   "name": "Vatan Eczanesi",
-   "address": "BAYIR MAH.FEVZİ ÇAKMAK CAD. ACAR İŞ HANI NO:4/A",
-   "phone": "0370 413 0041",
-   "dutyStart": "2026-11-30T19:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.197323,
-   "lng": 32.612175
-  },
-  {
-   "district": "Safranbolu",
-   "name": "Işıkgül Eczanesi",
-   "address": "Yeni Mah. Sadri Artunç Cad. No: 139/A",
-   "phone": "0370 712 7833",
-   "dutyStart": "2026-11-30T19:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.25428,
-   "lng": 32.677017
-  },
-  {
-   "district": "Yenice",
-   "name": "Deniz Eczanesi",
-   "address": "MERKEZ MAH.BÜLENT ECEVİT CAD.NO:6/A",
-   "phone": "0370 766 4200",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.20002,
-   "lng": 32.329491
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

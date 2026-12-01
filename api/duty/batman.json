@@ -1,97 +1,53 @@
 {
  "city": "Batman",
  "code": 72,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:05:22.830Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T07:00:47.578Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Beşiri",
-   "name": "Çakır Eczanesi",
-   "address": "Bağdu Mah. Yaşar Kemal Bulvarı No:7/A",
-   "phone": "0488 311 3333",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "district": "Merkez",
+   "name": "Bulut Eczanesi",
+   "address": "BAĞLAR MAH. AHMET KAYA BULVARI NO:35/A MERKEZ/BATMAN",
+   "phone": "0488 212 2825",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
    "approved": true,
-   "lat": 37.922054,
-   "lng": 41.290215
-  },
-  {
-   "district": "Gercüş",
-   "name": "Vefa Eczanesi",
-   "address": "BAĞLARBAŞI MAH. KAZIM KOYUNCU BULV.NO:51/B",
-   "phone": "0488 341 2555",
-   "dutyStart": "2026-11-30T17:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.568027,
-   "lng": 41.386112
-  },
-  {
-   "district": "Kozluk",
-   "name": "İnal Eczanesi",
-   "address": "TEPECİK MAH.2407 SOK.NO:35/1",
-   "phone": "0488 411 2411",
-   "dutyStart": "2026-11-30T17:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.163872,
-   "lng": 41.500702
+   "lat": 37.894371,
+   "lng": 41.116936
   },
   {
    "district": "Merkez",
-   "name": "Botanik Eczanesi",
-   "address": "KÜLTÜR MAH.2646 SOK.SAĞLIK SİTESİ C BLOK NO:1/D",
-   "phone": "0488 213 7777",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "name": "Özkan Eczanesi",
+   "address": "SAĞLIK MAH.YUNUS EMRE CAD.NO:339 MERKEZ/BATMAN",
+   "phone": "0488 212 1416",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
    "approved": true,
-   "lat": 37.902203,
-   "lng": 41.12569
+   "lat": 37.889851,
+   "lng": 41.12447
   },
   {
    "district": "Merkez",
-   "name": "Seyithan Eczanesi",
-   "address": "Çamlıtepe Mah.4010 Sok. No.2/C",
-   "phone": "0488 213 1306",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "name": "Şenses Eczanesi",
+   "address": "BELDE MAH.ÖMER MUHTAR BULVARI NO:85/BB",
+   "phone": "0488 502 0552",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
    "approved": true,
-   "lat": 37.902054,
-   "lng": 41.143383
+   "lat": 37.900784,
+   "lng": 41.138474
   },
   {
    "district": "Merkez",
-   "name": "Yeni Meydan Eczanesi",
-   "address": "ÇARŞI MAH. CUMHURİYET BULVARI NO:1",
-   "phone": "0488 214 0962",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
+   "name": "Tuğu Eczanesi",
+   "address": "BELDE MAH.3246 SOK.NO:28/AA",
+   "phone": "0488 221 3406",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
    "approved": true,
-   "lat": 37.879459,
-   "lng": 41.123302
-  },
-  {
-   "district": "Merkez",
-   "name": "Zilan Eczanesi",
-   "address": "GÜLTEPE MAH. 5453 SOK. NO:5AA MERKEZ/BATMAN",
-   "phone": "0488 216 0072",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.918037,
-   "lng": 41.131847
-  },
-  {
-   "district": "Sason",
-   "name": "Sason Eczanesi",
-   "address": "Orta Mah. Haluk İmga Cad. No:10/A",
-   "phone": "0546 256 5632",
-   "dutyStart": "2026-11-30T17:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.33493,
-   "lng": 41.419071
+   "lat": 37.911701,
+   "lng": 41.140205
   }
  ]
 }

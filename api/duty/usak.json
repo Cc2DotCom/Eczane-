@@ -1,97 +1,10 @@
 {
  "city": "Uşak",
  "code": 64,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:05:02.108Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T07:00:28.608Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Banaz",
-   "name": "Peker Eczanesi",
-   "address": "31 Ağustos mah. İbrahim Yıldız cad. No:4/C",
-   "phone": "0276 315 1539",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.742516,
-   "lng": 29.750299
-  },
-  {
-   "district": "Eşme",
-   "name": "Erdoğan Eczanesi",
-   "address": "İSTASYON MH.SANAT OKULU CD.NO:27/B EŞME",
-   "phone": "0276 414 2664",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.398399,
-   "lng": 28.973936
-  },
-  {
-   "district": "Karahallı",
-   "name": "Hayat Eczanesi",
-   "address": "YENİ MH. İNÖNÜ CD. KADİFE SK. NO: 2/A",
-   "phone": "0276 517 1347",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.32111,
-   "lng": 29.5329
-  },
-  {
-   "district": "Merkez",
-   "name": "Perdahci Eczanesi",
-   "address": "FATİH MH. 3. BAHÇIVAN SK. NO:32/C",
-   "phone": "0276 502 0222",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.656815,
-   "lng": 29.40921
-  },
-  {
-   "district": "Merkez",
-   "name": "Sümer Eczanesi",
-   "address": "İSLİCE MH. 1.DERE SK. NO:5/A",
-   "phone": "0276 215 5608",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.67664,
-   "lng": 29.405895
-  },
-  {
-   "district": "Merkez",
-   "name": "Zafer Eczanesi",
-   "address": "DİKİLİTAŞ MH. 1. CAMİ SK. NO:7/A UŞAK",
-   "phone": "0543 640 5878",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.67812,
-   "lng": 29.383209
-  },
-  {
-   "district": "Sivaslı",
-   "name": "Şükran Eczanesi",
-   "address": "KONAK MAH. GAZİ BULVARI NO:125",
-   "phone": "_ 276 618 1177",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.498489,
-   "lng": 29.678995
-  },
-  {
-   "district": "Ulubey",
-   "name": "Toklu Eczanesi",
-   "address": "GÖLBAŞI MH. HÜRRİYET CD.NO:61/A ULUBEY",
-   "phone": "0276 716 2808",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.419922,
-   "lng": 29.290365
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

@@ -1,75 +1,10 @@
 {
  "city": "Burdur",
  "code": 15,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:01:26.446Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T06:57:35.207Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Bucak",
-   "name": "Yetimoğlu Eczanesi",
-   "address": "Yetmişevler Mahallesi Orhangazi Caddesi No:5/Z-11",
-   "phone": "0532 406 5466",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.471394,
-   "lng": 30.564381
-  },
-  {
-   "district": "Gölhisar",
-   "name": "Şifa Eczanesi",
-   "address": "Pazar Mahallesi Cumhuriyet Caddesi No:79/B",
-   "phone": "0248 411 3421",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.144268,
-   "lng": 29.508663
-  },
-  {
-   "district": "Karamanlı",
-   "name": "Pazar Eczanesi",
-   "address": "Pazar Mah. Yeşilova Caddesi No:2",
-   "phone": "0505 220 2568",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.370262,
-   "lng": 29.82218
-  },
-  {
-   "district": "Merkez",
-   "name": "Durmazer Eczanesi",
-   "address": "Atatürk Mahallesi Zeynel Abidin Tonguç Caddesi No:13/8 Merkez/BURDUR",
-   "phone": "0248 233 5404",
-   "dutyStart": "2026-11-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.7132,
-   "lng": 30.23167
-  },
-  {
-   "district": "Tefenni",
-   "name": "Tefenni Eczanesi",
-   "address": "YOKUŞ MAHALLESİ BURDUR CADDESİ NO:4",
-   "phone": "0248 491 2036",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.308556,
-   "lng": 29.774557
-  },
-  {
-   "district": "Yeşilova",
-   "name": "Sağlık Eczanesi",
-   "address": "Merkez Mahallesi Atatürk Caddesi İsmail Akıncı Apt. No:28/16",
-   "phone": "0248 618 1286",
-   "dutyStart": "2026-11-30T17:30:00+03:00",
-   "dutyEnd": "2026-12-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.505207,
-   "lng": 29.754057
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

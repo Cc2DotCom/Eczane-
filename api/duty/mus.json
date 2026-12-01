@@ -1,76 +1,10 @@
 {
  "city": "Muş",
  "code": 49,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-12-01T03:54:22.820Z",
- "source": "Batman Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Yilmaz Eczanesi",
-   "address": "İSTASYON CAD. DİVAN RESTORAN ÜSTÜ",
-   "phone": "04362125849",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.743292,
-   "lng": 41.498052
-  },
-  {
-   "district": "Bulanık",
-   "name": "Sağlık Eczanesi",
-   "address": "KÜLTÜR MAH. ESKİ ACİL YOLU",
-   "phone": "04363112252",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 39.094837,
-   "lng": 42.274213
-  },
-  {
-   "district": "Hasköy",
-   "name": "Hayat Eczanesi",
-   "address": "YENİ DEVLET HASTANESİ KARŞISI",
-   "phone": "04364112184",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.683269,
-   "lng": 41.691815
-  },
-  {
-   "district": "Korkut",
-   "name": "Şifa Eczanesi",
-   "address": "ADNAN MENDERES MAH.2 CAD. NO:51/J",
-   "phone": "04366116769",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.734309,
-   "lng": 41.776712
-  },
-  {
-   "district": "Malazgirt",
-   "name": "Halk Eczanesi",
-   "address": "YILANKIRAN CAD MERKEZ CAMİ KARŞISI",
-   "phone": "04365113199",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 39.14721,
-   "lng": 42.542723
-  },
-  {
-   "district": "Varto",
-   "name": "Güneş Eczanesi",
-   "address": "GÜMGÜM MAH. SAĞLIK SOK. NO:6",
-   "phone": "04365024181",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 39.170331,
-   "lng": 41.45576
-  }
- ],
- "sourceUrl": "https://www.batmaneczaciodasi.org.tr/nobetci-eczaneler"
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T06:59:46.510Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

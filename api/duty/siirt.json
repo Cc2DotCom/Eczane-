@@ -1,75 +1,10 @@
 {
  "city": "Siirt",
  "code": 56,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:04:41.242Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T07:00:09.949Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Eruh",
-   "name": "Derman Eczanesi",
-   "address": "Fatih Mahallesi 105. Sok. 3/A",
-   "phone": "0535 011 4035",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.747746,
-   "lng": 42.179176
-  },
-  {
-   "district": "Kurtalan",
-   "name": "Mendeş Eczanesi",
-   "address": "Cumhuriyet Mahallesi Gençlik Cad. Emsaka Apt. 2/A Blok No:2",
-   "phone": "0545 773 9204",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.927517,
-   "lng": 41.694248
-  },
-  {
-   "district": "Merkez",
-   "name": "Büyük Eczanesi",
-   "address": "TINAZ TEPE ŞEYH EL-HAZİN CAD. NO: 58/A",
-   "phone": "0484 223 4849",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.928101,
-   "lng": 41.946148
-  },
-  {
-   "district": "Merkez",
-   "name": "Tillo Eczanesi",
-   "address": "Hz.Fakirullah Cad.NO:60/A",
-   "phone": "0484 223 1078",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.933323,
-   "lng": 41.941124
-  },
-  {
-   "district": "Pervari",
-   "name": "Sağlık Eczanesi",
-   "address": "AYDIN MAH.BEYAZIT CAD. NO: 5/A PERVARİ",
-   "phone": "0484 361 2270",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.93322,
-   "lng": 42.547058
-  },
-  {
-   "district": "Şirvan",
-   "name": "Sudem Eczanesi",
-   "address": "Hakkı Akyüz Cad. No: 31/C",
-   "phone": "0484 511 2107",
-   "dutyStart": "2026-11-30T18:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.062077,
-   "lng": 42.029873
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

@@ -1,97 +1,86 @@
 {
  "city": "Amasya",
  "code": 5,
- "dutyDay": "2026-11-30",
- "updatedAt": "2026-11-30T19:00:43.644Z",
+ "dutyDay": "2026-12-01",
+ "updatedAt": "2026-12-01T06:56:44.035Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Göynücek",
-   "name": "Evren Eczanesi",
-   "address": "YENİ MAH. YOZGAT CAD. NO:67/A",
-   "phone": "0358 615 2525",
-   "dutyStart": "2026-11-30T08:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 40.391914,
-   "lng": 35.521545
-  },
-  {
    "district": "Gümüşhacıköy",
-   "name": "Öznur Eczanesi",
-   "address": "ARTIKABAT MAH. CUMHURİYET MEYDANI NO:28",
-   "phone": "0358 717 3205",
-   "dutyStart": "2026-11-30T08:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Merkez Eczanesi",
+   "address": "HACIYAHYA MAH. CUMHURİYET MEYDANI NO:2/S",
+   "phone": "0358 717 6252",
+   "dutyStart": "2026-12-01T08:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
-   "lat": 40.873741,
-   "lng": 35.215786
+   "lat": 40.873718,
+   "lng": 35.215275
   },
   {
    "district": "Hamamözü",
    "name": "Ömür Eczanesi",
    "address": "ARTUKBEY MAH. ÇORUM CAD. NO:9/1",
    "phone": "0358 787 6202",
-   "dutyStart": "2026-11-30T08:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "dutyStart": "2026-12-01T08:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
    "lat": 40.781593,
    "lng": 35.022079
   },
   {
    "district": "Merkez",
-   "name": "Beste Eczanesi",
-   "address": "KİRAZLIDERE MAH.TURGUT ÖZAL CAD. NO:23/A",
-   "phone": "0358 210 0005",
-   "dutyStart": "2026-11-30T08:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Amasya Eczanesi",
+   "address": "Dere Mah. Mustafa Kemal Paşa Cad. No:46-48-A",
+   "phone": "0358 218 1087",
+   "dutyStart": "2026-12-01T08:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
-   "lat": 40.661476,
-   "lng": 35.84782
+   "lat": 40.650871,
+   "lng": 35.8311
   },
   {
    "district": "Merkez",
-   "name": "Peker Eczanesi",
-   "address": "YÜZEVLER MAHALLESİ MUSTAFA KEMAL PAŞA CADDESİ NO:41B",
-   "phone": "0358 218 2168",
-   "dutyStart": "2026-11-30T08:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Yilmaz Eczanesi",
+   "address": "ELLİBEŞEVLER MAHALLESİ BEKİR SAMİBEY SOKAK NO:1C/D",
+   "phone": "0358 212 4433",
+   "dutyStart": "2026-12-01T08:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
-   "lat": 40.650051,
-   "lng": 35.829327
+   "lat": 40.669071,
+   "lng": 35.844284
   },
   {
    "district": "Merzifon",
-   "name": "Sağlık Eczanesi",
-   "address": "Sofular Mahallesi Abdurrahman Kargı Bulvarı No:7/D",
-   "phone": "0358 514 0168",
-   "dutyStart": "2026-11-30T08:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Şahin Eczanesi",
+   "address": "BAHÇELİ EVLER MAHALLESİ AYDINLAR SOKAK NO:37/8",
+   "phone": "0545 318 5276",
+   "dutyStart": "2026-12-01T08:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
-   "lat": 40.876068,
-   "lng": 35.460133
+   "lat": 40.873116,
+   "lng": 35.441551
   },
   {
    "district": "Suluova",
-   "name": "Çağdaş Eczanesi",
-   "address": "Yeni Mah. Atatürk Bulvarı No:63/Z01",
-   "phone": "0358 417 5494",
-   "dutyStart": "2026-11-30T08:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Hatipoğlu Eczanesi",
+   "address": "Orta Mah. Atatürk Bulvarı No:278/Z04A",
+   "phone": "0358 417 1086",
+   "dutyStart": "2026-12-01T08:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
-   "lat": 40.816158,
-   "lng": 35.659374
+   "lat": 40.834679,
+   "lng": 35.645771
   },
   {
    "district": "Taşova",
-   "name": "Taşova Eczanesi",
-   "address": "YEŞİLIRMAK MAH. ÇAĞPAR CAD. NO:22",
-   "phone": "0358 312 1252",
-   "dutyStart": "2026-11-30T08:00:00+03:00",
-   "dutyEnd": "2026-12-01T08:00:00+03:00",
+   "name": "Aydinlar Eczanesi",
+   "address": "YEŞİLIRMAK MAH. ÇAĞPAR CAD. NO:4A",
+   "phone": "0358 312 1458",
+   "dutyStart": "2026-12-01T08:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
-   "lat": 40.759998,
-   "lng": 36.322929
+   "lat": 40.760483,
+   "lng": 36.322628
   }
  ]
 }
