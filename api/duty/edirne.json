@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T06:57:51.522Z",
+ "updatedAt": "2026-12-02T02:09:57.322Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -26,17 +26,6 @@
    "approved": true,
    "lat": 41.658342,
    "lng": 26.589177
-  },
-  {
-   "district": "Merkez",
-   "name": "Murat Eczanesi",
-   "address": "SARICAPASA MAH.ÇUKUR ÇESME SOK.NO:3/1",
-   "phone": "02842123252",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.675218,
-   "lng": 26.561153
   },
   {
    "district": "Enez",

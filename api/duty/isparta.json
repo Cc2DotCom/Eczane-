@@ -2,8 +2,8 @@
  "city": "Isparta",
  "code": 32,
  "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T06:58:32.947Z",
- "source": "e-Devlet TİTCK, Isparta Eczacı Odası",
+ "updatedAt": "2026-12-02T02:10:19.694Z",
+ "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Eğirdir",
@@ -15,6 +15,28 @@
    "approved": true,
    "lat": 37.875412,
    "lng": 30.85125
+  },
+  {
+   "district": "Gelendost",
+   "name": "İhsan Eczanesi",
+   "address": "MUHARREM MAH. CUMHURİYET MEYDANI NO:21/A",
+   "phone": "0246 381 2625",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 38.120911,
+   "lng": 31.01495
+  },
+  {
+   "district": "Keçiborlu",
+   "name": "Erturan Eczanesi",
+   "address": "ORTA MAH. ATATÜRK CAD. NO:57/A",
+   "phone": "0246 541 3207",
+   "dutyStart": "2026-12-01T08:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 37.944279,
+   "lng": 30.3027
   },
   {
    "district": "Merkez",
@@ -50,60 +72,37 @@
    "lng": 30.540371
   },
   {
-   "district": "Keçiborlu",
-   "name": "Erturan Eczanesi",
-   "address": "ORTA MAH. ATATÜRK CAD. NO:57/A",
-   "phone": "02465413207",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.94428,
-   "lng": 30.3027
-  },
-  {
-   "district": "Gelendost",
-   "name": "İhsan Eczanesi",
-   "address": "MUHARREM MAH. CUMHURİYET MEYDANI NO:21/A",
-   "phone": "02463812625",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.120911,
-   "lng": 31.01495
-  },
-  {
    "district": "Senirkent",
    "name": "Tola Eczanesi",
-   "address": "KIBRIS MAH. PİYADE ASTSUBAY MUHARREM TUTUCU SOKAK NO:4",
-   "phone": "02465112110",
-   "dutyStart": null,
-   "dutyEnd": null,
+   "address": "KIBRIS MAH. PİYADE ASTSUBAY MUHARREM TUTUCU SOK. NO:4",
+   "phone": "0246 511 2110",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
    "lat": 38.108261,
    "lng": 30.551741
   },
   {
-   "district": "Yalvaç",
-   "name": "Çınar Eczanesi",
-   "address": "PAZARYUKARI MAH. YEŞİL ÇINAR BULVARI NO:33",
-   "phone": "02464415260",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.295955,
-   "lng": 31.180116
-  },
-  {
    "district": "Şarkikaraağaç",
    "name": "Kevser Eczanesi",
-   "address": "ULVİKALE MAHALLESİ HASTANE CADDESİ 1229 SOKAK NO:2",
-   "phone": "02464114441",
-   "dutyStart": null,
-   "dutyEnd": null,
+   "address": "Ulvikale Mahallesi Hastane Caddesi 1229.Sokak No:2",
+   "phone": "0554 508 5396",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
    "approved": true,
-   "lat": 38.082017,
-   "lng": 31.368558
+   "lat": 38.082016,
+   "lng": 31.368559
+  },
+  {
+   "district": "Yalvaç",
+   "name": "Çınar Eczanesi",
+   "address": "PAZARYUKARI MAH. YEŞİLÇINAR BULVARI NO:33",
+   "phone": "0246 441 5260",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 38.295956,
+   "lng": 31.180117
   }
- ],
- "sourceUrl": "https://www.ispartaeo.org.tr/nobetci-eczaneler"
+ ]
 }

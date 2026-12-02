@@ -2,7 +2,7 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T06:57:10.282Z",
+ "updatedAt": "2026-12-02T02:09:22.845Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
   {
@@ -84,17 +84,6 @@
   },
   {
    "district": "Söke",
-   "name": "Günal Eczanesi",
-   "address": "YENİKENT MAH. 29. SOK. NO:3/4 (SÖKE FEHİME FAİK KOCAGÖZ DEVLET HASTANESİ KARŞISI)",
-   "phone": "02565110111",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.764606,
-   "lng": 27.401983
-  },
-  {
-   "district": "Söke",
    "name": "Çınar Eczanesi",
    "address": "ATATÜRK MAH. ABDI IPEKÇI CAD. NO: 21/A ( DİŞ HASTANESİ - TREN İSTASYONU HİZASI - SİMİTÇİ İRFAN YANI - BALA MARKET KARŞISI )",
    "phone": "02565121080",
@@ -103,6 +92,17 @@
    "approved": true,
    "lat": 37.756531,
    "lng": 27.409958
+  },
+  {
+   "district": "Söke",
+   "name": "Günal Eczanesi",
+   "address": "YENİKENT MAH. 29. SOK. NO:3/4 (SÖKE FEHİME FAİK KOCAGÖZ DEVLET HASTANESİ KARŞISI)",
+   "phone": "02565110111",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.764606,
+   "lng": 27.401983
   },
   {
    "district": "Didim",

@@ -2,9 +2,184 @@
  "city": "Çorum",
  "code": 19,
  "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T06:57:44.349Z",
+ "updatedAt": "2026-12-02T02:09:46.787Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hakk"
+ "pharmacies": [
+  {
+   "district": "Alaca",
+   "name": "Hayat Eczanesi",
+   "address": "YILDIZHAN MAH.ÇORUM CAD NO:.8",
+   "phone": "0364 411 5779",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.169682,
+   "lng": 34.842041
+  },
+  {
+   "district": "Bayat",
+   "name": "Yüksel Eczanesi",
+   "address": "YENİ MAH.ÇORUM CAD.NO:42",
+   "phone": "0364 381 4723",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.642754,
+   "lng": 34.258396
+  },
+  {
+   "district": "Boğazkale",
+   "name": "Boğazkale Eczanesi",
+   "address": "ÇARŞI MAH.HİTİT CAD.NO:10/A",
+   "phone": "0364 452 2978",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.024273,
+   "lng": 34.608311
+  },
+  {
+   "district": "Dodurga",
+   "name": "Hayat Eczanesi",
+   "address": "ESENTEPE MAH.YUNUS EMRE BULVARI NO:34",
+   "phone": "0364 221 1289",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.856552,
+   "lng": 34.813
+  },
+  {
+   "district": "İskilip",
+   "name": "Özden Eczanesi",
+   "address": "MEYDAN MAH. HASTANE CAD. NO:1",
+   "phone": "0364 511 5959",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.72739,
+   "lng": 34.467926
+  },
+  {
+   "district": "Kargı",
+   "name": "Kargi Eczanesi",
+   "address": "ORTA MAH.ATATÜRK CAD.NO:45",
+   "phone": "0364 651 2181",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.134789,
+   "lng": 34.485897
+  },
+  {
+   "district": "Laçin",
+   "name": "Gözde Eczanesi",
+   "address": "YENİ MAH.OSMANCIK CAD.NO:27",
+   "phone": "0364 745 5504",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.773937,
+   "lng": 34.886135
+  },
+  {
+   "district": "Mecitözü",
+   "name": "Mecitözü Eczanesi",
+   "address": "Sarıdede Mah. Bahçeler Cad. 3 Sok. 1/A Mecitözü/Çorum",
+   "phone": "0532 113 6143",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.522842,
+   "lng": 35.28994
+  },
+  {
+   "district": "Merkez",
+   "name": "Fatih Eczanesi",
+   "address": "ÜÇTUTLAR MAHALLESİ AHÇILAR 8. SOKAK NO:4/A ÇORUM",
+   "phone": "0364 777 1755",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.558613,
+   "lng": 34.96455
+  },
+  {
+   "district": "Merkez",
+   "name": "Özge Eczanesi",
+   "address": "KALE MAHALLESİ, ATA CADDESİ, NO:165-A",
+   "phone": "0364 999 1880",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.537094,
+   "lng": 34.971813
+  },
+  {
+   "district": "Merkez",
+   "name": "Zeynep Eczanesi",
+   "address": "BUHARAEVLER MAH. DR. SADIK AHMET CAD. NO:66/B",
+   "phone": "0534 520 6000",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.570351,
+   "lng": 34.945271
+  },
+  {
+   "district": "Oğuzlar",
+   "name": "Şifa Eczanesi",
+   "address": "GÖLBAŞI MAHALLESİ FATİH CADDESİ NO:54A",
+   "phone": "0364 561 1561",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.756767,
+   "lng": 34.701992
+  },
+  {
+   "district": "Ortaköy",
+   "name": "İnal Eczanesi",
+   "address": "CUMHURİYET MAH.ATATÜRK CAD.NO:26/A",
+   "phone": "0364 491 4044",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.272942,
+   "lng": 35.249687
+  },
+  {
+   "district": "Osmancık",
+   "name": "Şifa Eczanesi",
+   "address": "GEMİCİ MAH. DR. CİHAT AYTAÇ CAD. NO:47/A",
+   "phone": "0364 611 4340",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.966415,
+   "lng": 34.796417
+  },
+  {
+   "district": "Sungurlu",
+   "name": "Defne Eczanesi",
+   "address": "Sunguroğlu Mah. Muhsin Yazıcıoğlu Cad. No:50/A",
+   "phone": "0364 311 2027",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.163643,
+   "lng": 34.375538
+  },
+  {
+   "district": "Uğurludağ",
+   "name": "Ecem Eczanesi",
+   "address": "YENİCAMİ MAH. CUMHURİYET CAD. NO:77/C-D",
+   "phone": "0364 361 2095",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.445969,
+   "lng": 34.448456
+  }
+ ]
 }

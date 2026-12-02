@@ -2,9 +2,96 @@
  "city": "Uşak",
  "code": 64,
  "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T07:00:28.608Z",
+ "updatedAt": "2026-12-02T02:11:08.419Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "pharmacies": [
+  {
+   "district": "Banaz",
+   "name": "Banaz Eczanesi",
+   "address": "CUMHURİYET MH. FEVZİ ÇAKMAK CD.NO:22/D BANAZ",
+   "phone": "0276 315 1480",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.739201,
+   "lng": 29.754025
+  },
+  {
+   "district": "Eşme",
+   "name": "Doruk Eczanesi",
+   "address": "ŞEHİT ALİBEY MH. VAKKAS FERİT CD. NO:36/A",
+   "phone": "0276 414 1694",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.399788,
+   "lng": 28.969885
+  },
+  {
+   "district": "Karahallı",
+   "name": "Barış Eczanesi",
+   "address": "KONAK MH. AÇIK PAZAR MEYDANI NO:33",
+   "phone": "0276 517 1770",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.320847,
+   "lng": 29.531631
+  },
+  {
+   "district": "Merkez",
+   "name": "Demir Eczanesi",
+   "address": "Mehmet Akif Ersoy mah. Şehit İsmail Çetin cad. No:42/A",
+   "phone": "0276 227 0302",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.680672,
+   "lng": 29.421085
+  },
+  {
+   "district": "Merkez",
+   "name": "Dönmez Eczanesi",
+   "address": "KARAAĞAÇ MH. GEDİZ ULUYOLU NO: 117/A",
+   "phone": "0276 223 0018",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.681492,
+   "lng": 29.396795
+  },
+  {
+   "district": "Merkez",
+   "name": "Gülşifa Eczanesi",
+   "address": "ATATÜRK MH. 2.SAÇMA SK.NO:9/A",
+   "phone": "0276 231 0011",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.666389,
+   "lng": 29.420759
+  },
+  {
+   "district": "Sivaslı",
+   "name": "Azatçam Eczanesi",
+   "address": "ATATÜRK MH. OLGUN SK.NO:6 SİVASLI",
+   "phone": "0276 618 1313",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.500072,
+   "lng": 29.679026
+  },
+  {
+   "district": "Ulubey",
+   "name": "Sağlık Eczanesi",
+   "address": "GÖLBAŞI MH. HÜRRİYET CD. NO:47/A ULUBEY",
+   "phone": "0276 716 1402",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.419388,
+   "lng": 29.290314
+  }
+ ]
 }

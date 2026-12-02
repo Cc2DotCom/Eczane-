@@ -2,9 +2,74 @@
  "city": "Karabük",
  "code": 78,
  "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T07:01:03.306Z",
+ "updatedAt": "2026-12-02T02:11:14.083Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "pharmacies": [
+  {
+   "district": "Eflani",
+   "name": "Tuğba Eczanesi",
+   "address": "CANDAROĞULLARI MAH. HÜKÜMET CAD. NO: 71/B",
+   "phone": "0370 461 2427",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 41.423122,
+   "lng": 32.956795
+  },
+  {
+   "district": "Eskipazar",
+   "name": "Eskipazar Eczanesi",
+   "address": "MERKEZ MAH.CAMİ CAD. NO:16",
+   "phone": "0370 818 3737",
+   "dutyStart": "2026-12-01T19:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.943947,
+   "lng": 32.531132
+  },
+  {
+   "district": "Merkez",
+   "name": "Büşra Eczanesi",
+   "address": "5000 EVLER CUMHURİYET MAH. 49.SOKAK NO : 22/A",
+   "phone": "0370 433 0777",
+   "dutyStart": "2026-12-01T19:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 41.232456,
+   "lng": 32.654392
+  },
+  {
+   "district": "Merkez",
+   "name": "Müge Eczanesi",
+   "address": "BAYIR MAH. FEVZİ ÇAKMAK CAD. NO: 37/A",
+   "phone": "0370 424 4122",
+   "dutyStart": "2026-12-01T19:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 41.197193,
+   "lng": 32.609646
+  },
+  {
+   "district": "Safranbolu",
+   "name": "Canan Aslan Eczanesi",
+   "address": "ATATÜRK MAH.SAĞLIK SOK. NO:38/1-C SAFRANBOLU/KARABÜK",
+   "phone": "0370 712 1226",
+   "dutyStart": "2026-12-01T19:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 41.252239,
+   "lng": 32.684589
+  },
+  {
+   "district": "Yenice",
+   "name": "Yeni Zümrüt Eczanesi",
+   "address": "İsmetpaşa Mah. Doruk Sok. No:6/B",
+   "phone": "0370 766 4500",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 41.209469,
+   "lng": 32.305531
+  }
+ ]
 }

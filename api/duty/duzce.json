@@ -2,9 +2,129 @@
  "city": "Düzce",
  "code": 81,
  "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T07:01:16.749Z",
+ "updatedAt": "2026-12-02T02:11:25.248Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "pharmacies": [
+  {
+   "district": "Akçakoca",
+   "name": "Dilara Eczanesi",
+   "address": "Osmaniye Mahallesi Osmaniye Caddesi No:11A",
+   "phone": "0380 611 8118",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 41.087467,
+   "lng": 31.126129
+  },
+  {
+   "district": "Cumayeri",
+   "name": "Serkan Eczanesi",
+   "address": "ORTA MAHALLE ATATÜRK BULVARI NO:2/A",
+   "phone": "0380 735 5000",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.873241,
+   "lng": 30.95013
+  },
+  {
+   "district": "Çilimli",
+   "name": "Neslihan Eczanesi",
+   "address": "ULUCAMİ MAHALLESİ DÜZCE CADDESİ DIŞ KAPI NO:49/1 İÇ KAPI NO:15",
+   "phone": "0380 681 7181",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.88382,
+   "lng": 31.046932
+  },
+  {
+   "district": "Gölyaka",
+   "name": "Ülker Eczanesi",
+   "address": "KÜLTÜR MAHALLESİ HASTANE SOKAK NO:11A",
+   "phone": "0380 711 4526",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.77943,
+   "lng": 30.993835
+  },
+  {
+   "district": "Gümüşova",
+   "name": "Gümüşova Eczanesi",
+   "address": "KÜLTÜR MAHALLESİ CUMHURİYET CADDESİ NO:2D",
+   "phone": "0380 731 4050",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.846142,
+   "lng": 30.938261
+  },
+  {
+   "district": "Kaynaşlı",
+   "name": "İpek Eczanesi",
+   "address": "SARIYER MAHALLESİ ÇAĞLAYAN SOKAK NO:15",
+   "phone": "0380 544 4142",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.772213,
+   "lng": 31.310886
+  },
+  {
+   "district": "Merkez",
+   "name": "Bahçelievler Eczanesi",
+   "address": "NALBANTOĞLU MAHALLESİ 2.DÜZCE BULVARI NO:17/5B",
+   "phone": "0380 411 6348",
+   "dutyStart": "2026-12-01T08:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.867897,
+   "lng": 31.226463
+  },
+  {
+   "district": "Merkez",
+   "name": "Fatih Eczanesi",
+   "address": "ORHANGAZİ MAHALLESİ PROF. DR. FUNDA SİVRİKAYA ŞERİFOĞLU BULVARI NO:29E",
+   "phone": "0380 562 1010",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.906292,
+   "lng": 31.171709
+  },
+  {
+   "district": "Merkez",
+   "name": "Kent Eczanesi",
+   "address": "AZİZİYE MAHALLESİ İSTANBUL CADDESİ NO:159A",
+   "phone": "0380 524 4060",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.84021,
+   "lng": 31.138212
+  },
+  {
+   "district": "Merkez",
+   "name": "Semra Eczanesi",
+   "address": "HAMİDİYE MAHALLESİ UMUT SOKAK NO:40A",
+   "phone": "0380 514 3444",
+   "dutyStart": "2026-12-01T18:30:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.850983,
+   "lng": 31.164614
+  },
+  {
+   "district": "Yığılca",
+   "name": "Recep Eczanesi",
+   "address": "ORHANGAZİ MAHALLESİ RECEP TAYYİP ERDOĞAN CADDESİ NO:1H",
+   "phone": "0380 651 5267",
+   "dutyStart": "2026-12-01T18:00:00+03:00",
+   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.958767,
+   "lng": 31.444162
+  }
+ ]
 }

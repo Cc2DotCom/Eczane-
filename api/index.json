@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T07:01:16.765Z",
+ "generatedAt": "2026-12-02T02:11:25.267Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -55,15 +55,15 @@
    "slug": "antalya",
    "code": 7,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:01.628Z",
-   "count": 0
+   "updatedAt": "2026-12-02T02:09:13.717Z",
+   "count": 33
   },
   {
    "city": "Artvin",
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:05.291Z",
+   "updatedAt": "2026-12-02T02:09:17.505Z",
    "count": 9
   },
   {
@@ -71,7 +71,7 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:10.282Z",
+   "updatedAt": "2026-12-02T02:09:22.845Z",
    "count": 32
   },
   {
@@ -103,7 +103,7 @@
    "slug": "bitlis",
    "code": 13,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:28.032Z",
+   "updatedAt": "2026-12-02T02:09:36.111Z",
    "count": 0
   },
   {
@@ -111,7 +111,7 @@
    "slug": "bolu",
    "code": 14,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:31.633Z",
+   "updatedAt": "2026-12-02T02:09:39.874Z",
    "count": 0
   },
   {
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:35.207Z",
+   "updatedAt": "2026-12-02T02:09:43.612Z",
    "count": 0
   },
   {
@@ -151,8 +151,8 @@
    "slug": "corum",
    "code": 19,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:44.349Z",
-   "count": 0
+   "updatedAt": "2026-12-02T02:09:46.787Z",
+   "count": 16
   },
   {
    "city": "Denizli",
@@ -166,8 +166,8 @@
    "city": "Diyarbakır",
    "slug": "diyarbakir",
    "code": 21,
-   "dutyDay": "2026-11-30",
-   "updatedAt": "2026-11-30T19:01:54.584Z",
+   "dutyDay": "2026-12-01",
+   "updatedAt": "2026-12-02T02:09:53.623Z",
    "count": 23
   },
   {
@@ -175,15 +175,15 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:51.522Z",
-   "count": 11
+   "updatedAt": "2026-12-02T02:09:57.322Z",
+   "count": 10
   },
   {
    "city": "Elazığ",
    "slug": "elazig",
    "code": 23,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:57:56.287Z",
+   "updatedAt": "2026-12-02T02:10:02.334Z",
    "count": 9
   },
   {
@@ -191,7 +191,7 @@
    "slug": "erzincan",
    "code": 24,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:58:01.488Z",
+   "updatedAt": "2026-12-02T02:10:07.546Z",
    "count": 0
   },
   {
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:58:06.863Z",
+   "updatedAt": "2026-12-02T02:10:11.249Z",
    "count": 14
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:58:25.716Z",
+   "updatedAt": "2026-12-02T02:10:16.228Z",
    "count": 5
   },
   {
@@ -255,7 +255,7 @@
    "slug": "isparta",
    "code": 32,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:58:32.947Z",
+   "updatedAt": "2026-12-02T02:10:19.694Z",
    "count": 9
   },
   {
@@ -303,8 +303,8 @@
    "slug": "kayseri",
    "code": 38,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:59:05.113Z",
-   "count": 14
+   "updatedAt": "2026-12-02T02:10:24.831Z",
+   "count": 5
   },
   {
    "city": "Kırklareli",
@@ -319,7 +319,7 @@
    "slug": "kirsehir",
    "code": 40,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:59:11.658Z",
+   "updatedAt": "2026-12-02T02:10:29.747Z",
    "count": 4
   },
   {
@@ -335,7 +335,7 @@
    "slug": "konya",
    "code": 42,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:59:20.302Z",
+   "updatedAt": "2026-12-02T02:10:34.818Z",
    "count": 0
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:59:25.738Z",
+   "updatedAt": "2026-12-02T02:10:38.536Z",
    "count": 5
   },
   {
@@ -391,8 +391,8 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:59:46.510Z",
-   "count": 0
+   "updatedAt": "2026-12-02T02:10:43.491Z",
+   "count": 6
   },
   {
    "city": "Nevşehir",
@@ -423,7 +423,7 @@
    "slug": "rize",
    "code": 53,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T06:59:58.492Z",
+   "updatedAt": "2026-12-02T02:10:53.346Z",
    "count": 0
   },
   {
@@ -447,7 +447,7 @@
    "slug": "siirt",
    "code": 56,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T07:00:09.949Z",
+   "updatedAt": "2026-12-02T02:10:57.041Z",
    "count": 0
   },
   {
@@ -471,8 +471,8 @@
    "slug": "tekirdag",
    "code": 59,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T07:00:17.172Z",
-   "count": 0
+   "updatedAt": "2026-12-02T02:11:00.184Z",
+   "count": 22
   },
   {
    "city": "Tokat",
@@ -502,17 +502,17 @@
    "city": "Şanlıurfa",
    "slug": "sanliurfa",
    "code": 63,
-   "dutyDay": "2026-11-30",
-   "updatedAt": "2026-11-30T19:04:59.475Z",
-   "count": 20
+   "dutyDay": "2026-12-01",
+   "updatedAt": "2026-12-02T02:11:06.525Z",
+   "count": 18
   },
   {
    "city": "Uşak",
    "slug": "usak",
    "code": 64,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T07:00:28.608Z",
-   "count": 0
+   "updatedAt": "2026-12-02T02:11:08.419Z",
+   "count": 8
   },
   {
    "city": "Van",
@@ -591,7 +591,7 @@
    "slug": "bartin",
    "code": 74,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T07:00:53.703Z",
+   "updatedAt": "2026-12-02T02:11:12.172Z",
    "count": 0
   },
   {
@@ -623,15 +623,15 @@
    "slug": "karabuk",
    "code": 78,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T07:01:03.306Z",
-   "count": 0
+   "updatedAt": "2026-12-02T02:11:14.083Z",
+   "count": 6
   },
   {
    "city": "Kilis",
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T07:01:07.121Z",
+   "updatedAt": "2026-12-02T02:11:20.179Z",
    "count": 1
   },
   {
@@ -647,8 +647,8 @@
    "slug": "duzce",
    "code": 81,
    "dutyDay": "2026-12-01",
-   "updatedAt": "2026-12-01T07:01:16.749Z",
-   "count": 0
+   "updatedAt": "2026-12-02T02:11:25.248Z",
+   "count": 11
   }
  ]
 }

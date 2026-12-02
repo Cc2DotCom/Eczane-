@@ -2,9 +2,20 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T06:58:25.716Z",
+ "updatedAt": "2026-12-02T02:10:16.228Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Zagros Eczanesi",
+   "address": "PEHLİVAN MAH.ÇEVREYOLU CAD. SALİHOĞULLARI APT. 14/C",
+   "phone": "04382114000",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.573397,
+   "lng": 43.731741
+  },
   {
    "district": "Yüksekova",
    "name": "Avaşin Eczanesi",
@@ -26,17 +37,6 @@
    "approved": true,
    "lat": 37.567616,
    "lng": 44.229502
-  },
-  {
-   "district": "Çukurca",
-   "name": "Çukurca Eczanesi",
-   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
-   "phone": "4385112666",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.247182,
-   "lng": 43.613637
   },
   {
    "district": "Şemdinli",
