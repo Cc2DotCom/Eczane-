@@ -2,9 +2,20 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T06:50:49.384Z",
+ "updatedAt": "2026-12-02T11:49:47.167Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Nilgün Eczanesi",
+   "address": "HASANEFENDI MAH. KIZILAY CAD. NO: 10/A ( AYDIN DEVLET HASTANESİ ACİL SERVİS ÇIKIŞI KARŞISI )",
+   "phone": "02562120410",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.84888,
+   "lng": 27.838076
+  },
   {
    "district": "Merkez",
    "name": "Acar Eczanesi",
@@ -37,17 +48,6 @@
    "approved": true,
    "lat": 37.847691,
    "lng": 27.846826
-  },
-  {
-   "district": "Merkez",
-   "name": "Nilgün Eczanesi",
-   "address": "HASANEFENDI MAH. KIZILAY CAD. NO: 10/A ( AYDIN DEVLET HASTANESİ ACİL SERVİS ÇIKIŞI KARŞISI )",
-   "phone": "02562120410",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.84888,
-   "lng": 27.838076
   },
   {
    "district": "Kuşadası",
@@ -84,17 +84,6 @@
   },
   {
    "district": "Söke",
-   "name": "Muslu Eczanesi",
-   "address": "KONAK MAH. FAİK KOCAGÖZ CAD. NO:16AD ( SÖKE DEVLET HASTANESİ ACİL SERVİSİ KARŞISI )",
-   "phone": "05376695009",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.763686,
-   "lng": 27.403004
-  },
-  {
-   "district": "Söke",
    "name": "Sinem Eczanesi",
    "address": "KEMALPAŞA MAH.FUTBOL SOK.NO:10/A (9 KARDEŞ BALIKÇILAR KARŞISI - ÇETMEN ÇAPRAZI)",
    "phone": "02565131513",
@@ -103,6 +92,17 @@
    "approved": true,
    "lat": 37.75042,
    "lng": 27.403787
+  },
+  {
+   "district": "Söke",
+   "name": "Muslu Eczanesi",
+   "address": "KONAK MAH. FAİK KOCAGÖZ CAD. NO:16AD ( SÖKE DEVLET HASTANESİ ACİL SERVİSİ KARŞISI )",
+   "phone": "05376695009",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.763686,
+   "lng": 27.403004
   },
   {
    "district": "Didim",
@@ -312,50 +312,6 @@
    "approved": true,
    "lat": 37.88753,
    "lng": 27.502469
-  },
-  {
-   "district": "Sultanhisar",
-   "name": "Eker Eczanesi",
-   "address": "ZAFER MAH. ATATÜRK CAD. NO:63/A",
-   "phone": "02563513863",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.888965,
-   "lng": 28.154374
-  },
-  {
-   "district": "Umurlu",
-   "name": "Güzın Eczanesi",
-   "address": "UMURLU MAH. ADNAN MENDERES BUL.NOI:113A",
-   "phone": "02562512288",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.8511,
-   "lng": 27.960685
-  },
-  {
-   "district": "Yenipazar",
-   "name": "Yenipazar Eczanesi",
-   "address": "DOĞU MAH. LAVANTA SOK. NO:2",
-   "phone": "02563613053",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.824119,
-   "lng": 28.20472
-  },
-  {
-   "district": "Altinkum",
-   "name": "Özalp Eczanesi",
-   "address": "ÇAMLIK MAH. ÜÇ MEVSİM CAD. NO:30/A ( ALTINKUM SAĞLIK OCAĞI KARŞISI )",
-   "phone": "02565028400",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.354487,
-   "lng": 27.268567
   }
  ],
  "sourceUrl": "https://www.aydineczaciodasi.org.tr/mobil/"
