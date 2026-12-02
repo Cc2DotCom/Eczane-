@@ -2,20 +2,9 @@
  "city": "Eskişehir",
  "code": 26,
  "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T11:50:22.778Z",
+ "updatedAt": "2026-12-02T13:56:42.546Z",
  "source": "Eskişehir Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Odunpazari",
-   "name": "İhlamur Eczanesi",
-   "address": "IHLAMURKENT MAH. KARTOPU CAD. NO:75/Z14 TİLİA CİTY AVM İÇİ",
-   "phone": "05532291782",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
-   "approved": true,
-   "lat": 39.740305,
-   "lng": 30.530821
-  },
   {
    "district": "Odunpazari",
    "name": "Berke Eczanesi",
@@ -48,6 +37,17 @@
    "approved": true,
    "lat": 39.745101,
    "lng": 30.597585
+  },
+  {
+   "district": "Odunpazari",
+   "name": "İhlamur Eczanesi",
+   "address": "IHLAMURKENT MAH. KARTOPU CAD. NO:75/Z14 TİLİA CİTY AVM İÇİ",
+   "phone": "05532291782",
+   "dutyStart": "2026-12-02T18:30:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.740305,
+   "lng": 30.530821
   },
   {
    "district": "Tepebaşı",
