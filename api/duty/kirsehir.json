@@ -1,53 +1,42 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-02T02:10:29.747Z",
+ "dutyDay": "2026-12-02",
+ "updatedAt": "2026-12-02T06:53:05.088Z",
  "source": "Aksaray-Kırşehir Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Hatunoglu Eczanesi",
-   "address": "ankara cad musa gül hastanesi cıvarı ANKARA CAD. BAYHAN APT. NO:19",
-   "phone": "3862133541",
+   "name": "Kent Eczanesi",
+   "address": "terme cad.çubuk iş merkezi karşısı TERME CAD. NO:32",
+   "phone": "3862133376",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.148699,
-   "lng": 34.159922
+   "lat": 39.144649,
+   "lng": 34.160308
   },
   {
    "district": "Merkez",
-   "name": "Dost Eczanesi",
-   "address": "ankara cad.emniyet binası karşısı MEHMET ALI YAPICI BUL. HACI HASAN ÖZDEMİR İŞHANI NO:4",
-   "phone": "03862144343",
+   "name": "Gökbulut Eczanesi",
+   "address": "terme cad.eski belediye ek binası yanı GÖKBULUT ECZ.MEHMET ALI YAPICI BUL NO:2 TERME CADDESİ DÖVİZ BÜROSU YANI.",
+   "phone": "03862133368",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.149045,
-   "lng": 34.160342
+   "lat": 39.145781,
+   "lng": 34.160336
   },
   {
    "district": "Kaman",
-   "name": "Emrah Eczanesi",
-   "address": "CUMHURIYET MEYDANI NO:17 KAMAN",
-   "phone": "03867126002",
+   "name": "Erdem Eczanesi",
+   "address": "YENI MAH.25 ARALIK CAD. NO :2 KAMAN",
+   "phone": "3867122173",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.35845,
-   "lng": 33.724499
-  },
-  {
-   "district": "Mucur",
-   "name": "Kayis Eczanesi",
-   "address": "ENVERPASA CAD. NO:10",
-   "phone": "3868123770",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 39.063202,
-   "lng": 34.376335
+   "lat": 39.359566,
+   "lng": 33.723219
   }
  ],
  "sourceUrl": "https://www.aksarayeo.org.tr/nobetci-eczaneler"

@@ -1,53 +1,108 @@
 {
  "city": "Batman",
  "code": 72,
- "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T07:00:47.578Z",
+ "dutyDay": "2026-12-02",
+ "updatedAt": "2026-12-02T06:54:37.621Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Merkez",
-   "name": "Bulut Eczanesi",
-   "address": "BAĞLAR MAH. AHMET KAYA BULVARI NO:35/A MERKEZ/BATMAN",
-   "phone": "0488 212 2825",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "district": "Beşiri",
+   "name": "Şifa Eczanesi",
+   "address": "Bağdu Mah. Yaşar Kemal Cad. No:11/A",
+   "phone": "0531 839 4838",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
    "approved": true,
-   "lat": 37.894371,
-   "lng": 41.116936
+   "lat": 37.922394,
+   "lng": 41.289978
+  },
+  {
+   "district": "Gercüş",
+   "name": "Ayşe Şen Eczanesi",
+   "address": "Bağlarbaşı Mah. Kazım Koyuncu Bulvarı No:18B",
+   "phone": "0488 711 3060",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "approved": true,
+   "lat": 37.568417,
+   "lng": 41.384647
+  },
+  {
+   "district": "Kozluk",
+   "name": "Melik Eczanesi",
+   "address": "TEPECİK MAH. 2404 SOK. NO:26/Z1",
+   "phone": "0553 833 2222",
+   "dutyStart": "2026-12-02T17:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "approved": true,
+   "lat": 38.163521,
+   "lng": 41.499496
+  },
+  {
+   "district": "Kozluk",
+   "name": "Melik Eczanesi",
+   "address": "TEPECİK MAH. 2404 SOK. NO:26/Z1",
+   "phone": "0553 833 2222",
+   "dutyStart": "2026-12-02T17:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "approved": true,
+   "lat": 38.163521,
+   "lng": 41.499496
   },
   {
    "district": "Merkez",
-   "name": "Özkan Eczanesi",
-   "address": "SAĞLIK MAH.YUNUS EMRE CAD.NO:339 MERKEZ/BATMAN",
-   "phone": "0488 212 1416",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "name": "Burak Eczanesi",
+   "address": "ZİYA GÖKALP MAH. ATATÜRK BULVARI NO:75/C BATMAN/MERKEZ",
+   "phone": "0488 214 7323",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
    "approved": true,
-   "lat": 37.889851,
-   "lng": 41.12447
+   "lat": 37.887486,
+   "lng": 41.128193
   },
   {
    "district": "Merkez",
-   "name": "Şenses Eczanesi",
-   "address": "BELDE MAH.ÖMER MUHTAR BULVARI NO:85/BB",
-   "phone": "0488 502 0552",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "name": "Dicle Firat Eczanesi",
+   "address": "PINARBAŞI MAH. 2215 SOK. NO:22/A",
+   "phone": "0488 215 6662",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
    "approved": true,
-   "lat": 37.900784,
-   "lng": 41.138474
+   "lat": 37.896038,
+   "lng": 41.126362
   },
   {
    "district": "Merkez",
-   "name": "Tuğu Eczanesi",
-   "address": "BELDE MAH.3246 SOK.NO:28/AA",
-   "phone": "0488 221 3406",
-   "dutyStart": "2026-12-01T18:30:00+03:00",
-   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "name": "Mehmet Eczanesi",
+   "address": "BELDE MAH ÖMER MUHTAR BLV.NOVAPARK SİTESİ NO:85/BD",
+   "phone": "0488 212 0450",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
    "approved": true,
-   "lat": 37.911701,
-   "lng": 41.140205
+   "lat": 37.900864,
+   "lng": 41.138432
+  },
+  {
+   "district": "Merkez",
+   "name": "İhlamur Eczanesi",
+   "address": "BELDE MAH.3246 SOK.NO.26/G MERKEZ/BATMAN",
+   "phone": "0488 502 3103",
+   "dutyStart": "2026-12-02T18:30:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "approved": true,
+   "lat": 37.911526,
+   "lng": 41.14019
+  },
+  {
+   "district": "Sason",
+   "name": "Özen Eczanesi",
+   "address": "Emek Mah. Haluk İmga Cad.No:31/E",
+   "phone": "0488 461 2884",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "approved": true,
+   "lat": 38.332558,
+   "lng": 41.420036
   }
  ]
 }

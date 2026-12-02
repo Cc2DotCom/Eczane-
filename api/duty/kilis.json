@@ -1,15 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-02T02:11:20.179Z",
+ "dutyDay": "2026-12-02",
+ "updatedAt": "2026-12-02T06:54:55.625Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Kayasöken Eczanesi",
-   "address": "Yavuz Sultan Selim mh.Taştepe 1 sokak No:5/A Ziraat odası yanı (Eski Sanayi)",
-   "phone": "05058077779",
+   "name": "Kepekçı Eczanesi",
+   "address": "SEHITLER MAHALLESI CANBAZLAR SOKAK NO:1/B (VALİLİK YANI)-KİLİS",
+   "phone": "03488142233",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

@@ -1,42 +1,42 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T07:00:57.916Z",
+ "dutyDay": "2026-12-02",
+ "updatedAt": "2026-12-02T06:54:48.022Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Aralık",
-   "name": "Yavuz Eczanesi",
-   "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
-   "phone": "0476 227 7475",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "name": "Can Eczanesi",
+   "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
+   "phone": "0551 230 5253",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
    "approved": true,
-   "lat": 39.873154,
-   "lng": 44.515427
+   "lat": 39.871346,
+   "lng": 44.514355
   },
   {
    "district": "Merkez",
-   "name": "Kerim Eczanesi",
-   "address": "14 Kasım Mahallesi, İlham Aliyev Caddesi, No: 286/1-K",
-   "phone": "0476 227 1586",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "name": "Oben Eczanesi",
+   "address": "7 Kasım Mahallesi, Ordu Caddesi, No:80",
+   "phone": "0476 227 4373",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
    "approved": true,
-   "lat": 39.936649,
-   "lng": 44.073395
+   "lat": 39.915485,
+   "lng": 44.048901
   },
   {
    "district": "Tuzluca",
-   "name": "İrem Eczanesi",
-   "address": "Cumhuriyet Mh. Yakup Ulutaş Cd. No:6/4",
-   "phone": "0507 714 4357",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "name": "Aydin Eczanesi",
+   "address": "Cumhuriyet mahallesi , sağlık ocağı yolu sokak No: 14",
+   "phone": "0538 983 0845",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.040417,
-   "lng": 43.662785
+   "lat": 40.040909,
+   "lng": 43.663303
   }
  ]
 }

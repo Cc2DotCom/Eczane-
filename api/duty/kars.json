@@ -1,20 +1,86 @@
 {
  "city": "Kars",
  "code": 36,
- "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T06:58:59.035Z",
+ "dutyDay": "2026-12-02",
+ "updatedAt": "2026-12-02T06:52:53.739Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Merkez",
-   "name": "Şifa Eczanesi",
-   "address": "ORTAKAPI MAH. KAZIM PAŞA CAD. NO:33",
-   "phone": "0474 212 4216",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "district": "Arpaçay",
+   "name": "Rumeysa Eczanesi",
+   "address": "ORTA MAH.DR. İBRAHİM GÖKÇE CAD. NO:18/D ARPAÇAY/KARS",
+   "phone": "0506 994 8716",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.606453,
-   "lng": 43.097115
+   "lat": 40.848354,
+   "lng": 43.329117
+  },
+  {
+   "district": "Digor",
+   "name": "Çiğdem Eczanesi",
+   "address": "Merkez Mah. Kavaklar Sk. No:2/0",
+   "phone": "0474 311 2436",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.377205,
+   "lng": 43.412659
+  },
+  {
+   "district": "Digor",
+   "name": "Dağpınar Eczanesi",
+   "address": "Merkez Mah. 1. Küme Evler Muzafferoğulları Apt. No:45/A Dağpınar",
+   "phone": "0537 767 7202",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.463486,
+   "lng": 43.326115
+  },
+  {
+   "district": "Kağızman",
+   "name": "Şifa Eczanesi",
+   "address": "Şahindere Mah. Milli Egemenlik Cad. No:9/B",
+   "phone": "0474 351 8028",
+   "dutyStart": "2026-12-02T17:00:00+03:00",
+   "dutyEnd": "2026-12-03T07:30:00+03:00",
+   "approved": true,
+   "lat": 40.141735,
+   "lng": 43.12027
+  },
+  {
+   "district": "Merkez",
+   "name": "Taha Eczanesi",
+   "address": "Yenişehir Mah. İsmail Aytemiz Bulvarı No:58/D",
+   "phone": "0474 212 0154",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.573341,
+   "lng": 43.088818
+  },
+  {
+   "district": "Sarıkamış",
+   "name": "Melike Eczanesi",
+   "address": "Cumhuriyet Mah. Şehitler Meydanı No:7/A",
+   "phone": "0531 853 4234",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.333794,
+   "lng": 42.589214
+  },
+  {
+   "district": "Selim",
+   "name": "Diyar Eczanesi",
+   "address": "ÇARŞI MAH. HALİTPAŞA CAD. NO:101 SELİM/KARS",
+   "phone": "0474 461 3405",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.466984,
+   "lng": 42.789104
   }
  ]
 }

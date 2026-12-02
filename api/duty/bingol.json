@@ -1,64 +1,64 @@
 {
  "city": "Bingöl",
  "code": 12,
- "dutyDay": "2026-12-01",
- "updatedAt": "2026-12-01T06:57:24.405Z",
+ "dutyDay": "2026-12-02",
+ "updatedAt": "2026-12-02T06:51:24.565Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Genç",
-   "name": "Kültür Eczanesi",
-   "address": "Kültür mah. bingöl cad. no:151/1 11E",
-   "phone": "0426 411 2505",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "name": "Duru Eczanesi",
+   "address": "Kültür Mah. Bingöl Cad. No:28CA",
+   "phone": "0426 502 5858",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.749275,
-   "lng": 40.548634
+   "lat": 38.749226,
+   "lng": 40.550331
   },
   {
    "district": "Karlıova",
-   "name": "Hayat Eczanesi",
-   "address": "FATİH CD. NO: 3 KARLIOVA/BİNGÖL",
-   "phone": "0426 511 2765",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "name": "Karliova Eczanesi",
+   "address": "Kanireş Mahallesi Hastanesi Caddesi No:18/A",
+   "phone": "0426 511 2499",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
    "approved": true,
-   "lat": 39.296757,
-   "lng": 41.013351
+   "lat": 39.297707,
+   "lng": 41.012314
   },
   {
    "district": "Merkez",
-   "name": "Büyük Eczanesi",
-   "address": "YENİŞEHİR MAH.GENÇ CAD. NO:7/A",
-   "phone": "0426 213 2082",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "name": "Bahar Eczanesi",
+   "address": "KÜLTÜR MAH. OĞUZHAN CAD. NO:71",
+   "phone": "0426 213 1800",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:30:00+03:00",
    "approved": true,
-   "lat": 38.883766,
-   "lng": 40.498829
+   "lat": 38.886551,
+   "lng": 40.516102
   },
   {
    "district": "Merkez",
-   "name": "Çapakçur Eczanesi",
-   "address": "Kültür Mah.Yunus Emre Sok.No.17/B",
-   "phone": "0555 145 8112",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:30:00+03:00",
+   "name": "Tokuş Eczanesi",
+   "address": "Bahçelievler mah. Genç Cad. No:55/D",
+   "phone": "0554 713 0612",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.886696,
-   "lng": 40.517113
+   "lat": 38.887463,
+   "lng": 40.493286
   },
   {
    "district": "Solhan",
-   "name": "Şifa Eczanesi",
-   "address": "YENİ MAHALLE HASTANE CAD. ULU CAMİİ PASAJI .NO.6 SOLHAN/BİNGÖL",
-   "phone": "0426 711 2474",
-   "dutyStart": "2026-12-01T18:00:00+03:00",
-   "dutyEnd": "2026-12-02T08:00:00+03:00",
+   "name": "Yaşam Eczanesi",
+   "address": "Yeni Mah. 345. sokak No:6/C Bingöl/Solhan",
+   "phone": "_ 553 834 9445",
+   "dutyStart": "2026-12-02T18:00:00+03:00",
+   "dutyEnd": "2026-12-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.968002,
-   "lng": 41.055191
+   "lat": 38.959015,
+   "lng": 41.039371
   }
  ]
 }
