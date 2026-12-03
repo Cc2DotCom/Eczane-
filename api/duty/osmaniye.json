@@ -1,86 +1,86 @@
 {
  "city": "Osmaniye",
  "code": 80,
- "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T06:55:01.489Z",
+ "dutyDay": "2026-12-03",
+ "updatedAt": "2026-12-03T07:07:07.404Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Bahçe",
-   "name": "Konuk Eczanesi",
-   "address": "Bahçelievler Mahallesi Dr. Devlet Bahçeli Bulvarı No:15/A",
-   "phone": "0542 233 6663",
-   "dutyStart": "2026-12-02T12:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "name": "Lokman Hekim Eczanesi",
+   "address": "Bahçelievler Mahallesi Dr. Devlet Bahçeli Bulvarı No:57/A",
+   "phone": "0328 861 2066",
+   "dutyStart": "2026-12-03T12:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
    "approved": true,
-   "lat": 37.200317,
-   "lng": 36.577217
+   "lat": 37.197517,
+   "lng": 36.573917
   },
   {
    "district": "Düziçi",
-   "name": "Yeşiller Eczanesi",
-   "address": "İrfanlı Mahallesi, Ahmet Lütfi Dağlar Bulvarı No:13/B",
-   "phone": "0328 876 2250",
-   "dutyStart": "2026-12-02T17:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "name": "Yeşilova Şifa Eczanesi",
+   "address": "Yeşilova Mahallesi Aydınlar Caddesi No: 100",
+   "phone": "0328 876 3390",
+   "dutyStart": "2026-12-03T17:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
    "approved": true,
-   "lat": 37.257545,
-   "lng": 36.454609
+   "lat": 37.244736,
+   "lng": 36.453823
   },
   {
    "district": "Kadirli",
-   "name": "Semih Gül Eczanesi",
-   "address": "Savrun Mahallesi 7 Sokak No: 40, Kat: Z, Daire No: 3",
-   "phone": "0328 718 1506",
-   "dutyStart": "2026-12-02T12:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Atci Eczanesi",
+   "address": "Savrun Mahallesi 11 Sokak No: 8/A",
+   "phone": "0530 848 8149",
+   "dutyStart": "2026-12-03T12:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 37.370598,
-   "lng": 36.096485
+   "lat": 37.370918,
+   "lng": 36.096355
   },
   {
    "district": "Merkez",
-   "name": "Besnek Eczanesi",
-   "address": "Fakıuşağı Mah.Şehit Polis Hüseyin Cengiz Sk. Dış Kapı No:48A",
-   "phone": "0328 825 8080",
-   "dutyStart": "2026-12-02T12:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "name": "Ak Eczanesi",
+   "address": "İstiklal Mahallesi 5032 Sokak No: 34/B",
+   "phone": "0536 517 5054",
+   "dutyStart": "2026-12-03T12:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
    "approved": true,
-   "lat": 37.043697,
-   "lng": 36.231045
+   "lat": 37.076042,
+   "lng": 36.256649
   },
   {
    "district": "Merkez",
-   "name": "Cihangir Eczanesi",
-   "address": "Hacı Osmanlı Mahallesi 4009 Sok. No:15/A",
-   "phone": "0328 813 1090",
-   "dutyStart": "2026-12-02T12:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "name": "Çağlar Eczanesi",
+   "address": "Mehmet Akif Ersoy Mah. Atatürk Cad. No: 475/E",
+   "phone": "0328 825 0055",
+   "dutyStart": "2026-12-03T12:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
    "approved": true,
-   "lat": 37.065384,
-   "lng": 36.256989
+   "lat": 37.062153,
+   "lng": 36.238747
   },
   {
    "district": "Merkez",
-   "name": "Çare Eczanesi",
-   "address": "Ahmet Yesevi Mahallesi Musa Şahin Bulvarı No: 410E",
-   "phone": "0545 376 5787",
-   "dutyStart": "2026-12-02T12:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "name": "Yalçın Eczanesi",
+   "address": "Alibeyli Mah. Karaoğlanoğlu Sokak No: 17/C",
+   "phone": "0328 814 7000",
+   "dutyStart": "2026-12-03T12:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
    "approved": true,
-   "lat": 37.085968,
-   "lng": 36.277157
+   "lat": 37.072456,
+   "lng": 36.245884
   },
   {
    "district": "Toprakkale",
-   "name": "Toprakkale Eczanesi",
-   "address": "Fatih Sultan Mehmet Mah. Çamlıbel Sok. No:19/B",
-   "phone": "0328 633 2053",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "name": "Arslantaş Eczanesi",
+   "address": "Fatih Sultan Mehmet Mah. Çamlıbel Sok. No:19/D",
+   "phone": "0545 628 6033",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
    "approved": true,
-   "lat": 37.070793,
-   "lng": 36.144039
+   "lat": 37.070683,
+   "lng": 36.144207
   }
  ]
 }

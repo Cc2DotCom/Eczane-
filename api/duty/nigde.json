@@ -1,97 +1,86 @@
 {
  "city": "Niğde",
  "code": 51,
- "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T06:53:44.970Z",
+ "dutyDay": "2026-12-03",
+ "updatedAt": "2026-12-03T07:05:43.090Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Altunhisar",
-   "name": "Büşra Eczanesi",
-   "address": "İstiklal Mahallesi Şehit Abdulkadir Tanık Caddesi No:58B",
-   "phone": "0388 611 2424",
-   "dutyStart": "2026-12-02T17:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Nazli Eczanesi",
+   "address": "İstiklal Mah. Şehit Abdulkadir Tanık Cad. No:13/1",
+   "phone": "0388 611 2121",
+   "dutyStart": "2026-12-03T17:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 37.98378,
-   "lng": 34.374329
+   "lat": 37.984203,
+   "lng": 34.373482
   },
   {
    "district": "Bor",
-   "name": "Özerkil Eczanesi",
-   "address": "Yeni Harım Mah. Sakarya Cad. No:98",
-   "phone": "0388 311 4586",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Özay Eczanesi",
+   "address": "Ahmet Kuddusi Mah. Doğan Baran Cad. No:57B",
+   "phone": "0388 311 7521",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 37.876984,
-   "lng": 34.557041
+   "lat": 37.912712,
+   "lng": 34.560135
   },
   {
    "district": "Çamardı",
-   "name": "Hatiboğlu Eczanesi",
-   "address": "Bereketli Mah. 100. Yıl Cad. No:19",
-   "phone": "0388 711 2560",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Çamardı Eczanesi",
+   "address": "Bereketli Mah. 100.Yıl Cad. No:16A",
+   "phone": "0388 711 2407",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 37.833588,
-   "lng": 34.986614
+   "lat": 37.833298,
+   "lng": 34.986794
   },
   {
    "district": "Çiftlik",
-   "name": "Başaran Eczanesi",
-   "address": "Çarşı Mahallesi 2.Sokak No:3B",
-   "phone": "0388 411 2525",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Topak Eczanesi",
+   "address": "Çiftçi Mahallesi Cumhuriyet Caddesi No:82C",
+   "phone": "0552 403 5644",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 38.175941,
-   "lng": 34.484047
+   "lat": 38.183891,
+   "lng": 34.485729
   },
   {
    "district": "Merkez",
-   "name": "Koçoğlu Eczanesi",
-   "address": "Kumluca Mahallesi Şifa Sokak No:14/1/49",
-   "phone": "0388 232 7365",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Eşsiz Eczanesi",
+   "address": "Kumluca Mah. Şifa Sokak No:14/D",
+   "phone": "0388 502 0151",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 37.969807,
-   "lng": 34.647476
+   "lat": 37.970116,
+   "lng": 34.647751
   },
   {
    "district": "Merkez",
-   "name": "Koçoğlu Eczanesi",
-   "address": "Kumluca Mahallesi Şifa Sokak No:14/1/49",
-   "phone": "0388 232 7365",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "İkra Eczanesi",
+   "address": "Selçuk Mah. Ethem Onbaşı Cad. No:20/24",
+   "phone": "0388 221 0304",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-03T23:59:00+03:00",
    "approved": true,
-   "lat": 37.969807,
-   "lng": 34.647476
-  },
-  {
-   "district": "Merkez",
-   "name": "Songur Eczanesi",
-   "address": "İnönü Mah. Ayhan Şahenk Bulvarı No:35/A",
-   "phone": "0388 233 4423",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-02T23:59:00+03:00",
-   "approved": true,
-   "lat": 37.972786,
-   "lng": 34.678539
+   "lat": 37.962803,
+   "lng": 34.672874
   },
   {
    "district": "Ulukışla",
-   "name": "Bilge Eczanesi",
-   "address": "Alpağut Mahallesi Adil Erol Caddesi No:25B",
-   "phone": "0388 511 2121",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Altunsu Eczanesi",
+   "address": "Alpagut Mah. Adil Erol Cad. No:4B",
+   "phone": "0388 511 8575",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 37.549747,
-   "lng": 34.486122
+   "lat": 37.546719,
+   "lng": 34.485371
   }
  ]
 }

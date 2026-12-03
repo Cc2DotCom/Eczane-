@@ -1,26 +1,15 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T13:57:08.247Z",
+ "dutyDay": "2026-12-03",
+ "updatedAt": "2026-12-03T07:05:22.339Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Cerrahpaşa Eczanesi",
-   "address": "FIRAT MH. HASTANE CD.BATTALGAZİ DEVLET HASTANESİ KARŞISI (ESKİ DEVLET HASTANESİ KARŞISI )",
-   "phone": "04228414545",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.34698,
-   "lng": 38.33366
-  },
-  {
-   "district": "Merkez",
-   "name": "Nisa Eczanesi",
-   "address": "Sarıcıoğlu Mah. Taştepe Cad. Çarşamba Pazarı Sokağı Sonu",
-   "phone": "04223211114",
+   "name": "Sena Eczanesi",
+   "address": "FIRAT MAH. HASTANE CAD. NO:60/C BATTALGAZİ DEVLET HASTANESİ KARŞISI",
+   "phone": "04223363638",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -29,20 +18,31 @@
   },
   {
    "district": "Merkez",
-   "name": "Anil Eczanesi",
-   "address": "TURGUT ÖZAL BLV. EĞİTİM ARAŞTIRMA HASTANESİ KARŞISI",
-   "phone": "04222113744",
+   "name": "Asya Eczanesi",
+   "address": "HİDAYET MAH.TAŞTEPE CAD. 49/B SARICIOĞLU MUHTARLIĞI KARŞISI ÇARŞAMBA PAZARI BİTİMİ",
+   "phone": "05354590131",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3466186,
-   "lng": 38.2834686
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Merkez",
-   "name": "Çilesiz Eczanesi",
-   "address": "ÇİLESİZ MAH ELİBOL SOK YEŞİLYURT ÇİLESİZ SEMPT PAZARI ALTI NO :5/C",
-   "phone": "04223710010",
+   "name": "Acibadem Eczanesi",
+   "address": "BOSTANBAŞI MAH.TUNA SOK.NO:10/2A",
+   "phone": "05303053544",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Zambak Eczanesi",
+   "address": "YEŞİLYURT BLD BİNASI(ESKİ SİGORTA HAST.) ARKASI SOSYAL TESİSLERİN 100M İLERİSİ, ILICAK CAMİİ YANI",
+   "phone": "05077073971",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -51,14 +51,14 @@
   },
   {
    "district": "Battalgazi",
-   "name": "Menengiç Eczanesi",
-   "address": "Meydanbaşı Mah. Osman ATEŞ Cad . No:85 Menengiç Eczanesi Battalgazi/MALATYA",
-   "phone": "04229991023",
+   "name": "Betül Eczanesi",
+   "address": "Alacakapı mah kırkgöz caddesi hasırcılar yolu opet devamı",
+   "phone": "05343428444",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4138473,
-   "lng": 38.363356
+   "lat": 38.4293454,
+   "lng": 38.3625665
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"

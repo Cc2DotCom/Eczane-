@@ -1,108 +1,108 @@
 {
  "city": "Elazığ",
  "code": 23,
- "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T11:50:16.256Z",
+ "dutyDay": "2026-12-03",
+ "updatedAt": "2026-12-03T07:04:06.567Z",
  "source": "Elazığ Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Duha Eczanesi",
-   "address": "AĞIR BAKIM 200 METRE ALTI BİM MARKET YANI MUSTAFAPAŞA MAH ÖMER SANAÇ CAD NO:17/A",
-   "phone": "04242382201",
+   "name": "Kovancilar Eczanesi",
+   "address": "ELAZIĞ FETHİ SEKİN ŞEHİR HASTANESİ POLİKLİNİK GİRİŞİ KARŞISI DOĞUKENT MAH.PROF.DR. NACİ GÖRÜR BLV. NO:44/A",
+   "phone": "04242331011",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.673902,
-   "lng": 39.234848
+   "lat": 38.687076,
+   "lng": 39.271793
   },
   {
    "district": "Merkez",
-   "name": "Ilkercömert Eczanesi",
-   "address": "gazi caddesi büyük çarşı altı GAZI CAD. NO:6/B",
-   "phone": "04242124893",
+   "name": "Akgül Eczanesi",
+   "address": "İZZETPAŞA CAMİİ ARKASI YENİ HAYAT HASTANESİ ACİL KAPISI KARŞISI RIZAİYE MAH.TATLI SOK. NO:6/B",
+   "phone": "04242126614",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.674957,
-   "lng": 39.221867
+   "lat": 38.676084,
+   "lng": 39.224492
   },
   {
    "district": "Merkez",
-   "name": "Baran Eczanesi",
-   "address": "ELAZIĞ BÖLGE ÇALIŞMA VE İŞ KURUMU YANI(İŞ KUR) GAZI CADDESI NO:70/D",
-   "phone": "04242334227",
+   "name": "İstanbul Eczanesi",
+   "address": "ÜNİVERSİTE MAH. YAHYA KEMAL CAD. NO:40/A",
+   "phone": "04242181468",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.675583,
-   "lng": 39.215416
+   "lat": 38.679263,
+   "lng": 39.207384
   },
   {
    "district": "Merkez",
-   "name": "Gül Eczanesi",
-   "address": "MEDİKAL HOSPİTAL OTOPARK ÇIKIŞI KARŞISI OLGUNLAR MAH. ADALET SOK.NO:70/B (MEDİKAL PARK HASTANESİ ARKASI OTOPARK ÇIKIŞI KARŞISI)",
-   "phone": "04242365218",
+   "name": "İrem Eczanesi",
+   "address": "ABDULLAHPAŞA PAZAR YERİ KARŞI ÜST KÖŞESİ ABDULLAHPAŞA MAH.273. SOKAK NO:2",
+   "phone": "04242480038",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.665981,
-   "lng": 39.215335
+   "lat": 38.657278,
+   "lng": 39.144236
   },
   {
    "district": "Baskil",
-   "name": "Baskil Şafak Eczanesi",
-   "address": "Canbeyler Mah.Hastane Cad.no:56/2",
-   "phone": "04245112513",
+   "name": "Şifa Eczanesi",
+   "address": "CANBEYLER MAH.KIBRIS ŞEHİTLERİ CAD.NO:159/2",
+   "phone": "05444748723",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.571645,
-   "lng": 38.823397
+   "lat": 38.567777,
+   "lng": 38.823316
   },
   {
    "district": "Karakoçan",
-   "name": "Hayat Eczanesi",
-   "address": "KARAKOÇAN SAĞLIK OCAĞI KARŞISI YENİ MAH.KALECİK CAD.NO:9/C",
-   "phone": "04247114742",
+   "name": "Nazli Eczanesi",
+   "address": "yeni mahalle cumhuriyet caddesi no:5 Karakoçan/Elazığ YENİ MAH.CUMHURİYET CAD.NO:5",
+   "phone": "05063377195",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.955375,
-   "lng": 40.039554
+   "lat": 38.955112,
+   "lng": 40.037725
   },
   {
    "district": "Keban",
-   "name": "Keban Eczanesi",
-   "address": "DEĞİRMENBAŞI MAH. ŞEHİT GENERAL POLAT HAŞİMOV CAD.NO:299",
-   "phone": "04245712300",
+   "name": "Taşkın Eczanesi",
+   "address": "DEĞİRMENBAŞI MAH.GENERAL POLAT HAŞİMOV CAD. NO:10",
+   "phone": "04245712525",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.793201,
-   "lng": 38.745569
+   "lat": 38.793133,
+   "lng": 38.74563
   },
   {
    "district": "Kovancilar",
-   "name": "Esra Eczanesi",
-   "address": "çaybaşı mah.değirmen cad.no:58",
-   "phone": "04246114445",
+   "name": "Yağmur Eczanesi",
+   "address": "ÇARŞIBAŞI MAH.İLHAMİ ERTEM CAD.NO:30",
+   "phone": "04246113519",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.721336,
-   "lng": 39.856622
+   "lat": 38.719261,
+   "lng": 39.865381
   },
   {
    "district": "Palu",
-   "name": "Palu Eczanesi",
-   "address": "NUMUNE MAH.CUMHURİYET BLV.NO:16",
-   "phone": "04246512040",
+   "name": "Şifa Eczanesi",
+   "address": "KALEKENT MAH.58. CAD. NO:5/A",
+   "phone": "04245039619",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.693169,
-   "lng": 39.927802
+   "lat": 38.692536,
+   "lng": 39.912762
   }
  ],
  "sourceUrl": "https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig"

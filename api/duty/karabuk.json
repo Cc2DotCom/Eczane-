@@ -1,8 +1,8 @@
 {
  "city": "Karabük",
  "code": 78,
- "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T06:54:51.650Z",
+ "dutyDay": "2026-12-03",
+ "updatedAt": "2026-12-03T07:06:59.506Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,66 +10,66 @@
    "name": "Gülşen Eczanesi",
    "address": "CANDAROĞULLARI MAH. HÜKÜMET CAD. NO:71/K",
    "phone": "0370 461 2331",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
    "lat": 41.423168,
    "lng": 32.957214
   },
   {
    "district": "Eskipazar",
-   "name": "Şifa Eczanesi",
-   "address": "MERKEZ MAH. İNÖNÜ CAD. NO: 39/F",
-   "phone": "0370 818 3500",
-   "dutyStart": "2026-12-02T19:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:00:00+03:00",
+   "name": "Alperen Eczanesi",
+   "address": "MERKEZ MAH. İNÖNÜ CAD. NO:7A",
+   "phone": "0370 818 1018",
+   "dutyStart": "2026-12-03T19:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
    "approved": true,
-   "lat": 40.943871,
-   "lng": 32.529564
+   "lat": 40.943905,
+   "lng": 32.529636
   },
   {
    "district": "Merkez",
-   "name": "100. Yil Eczanesi",
-   "address": "100.YIL MAH.Prof. Dr. Burhanettin UYSAL CAD. NO:26-28A",
-   "phone": "0370 433 4400",
-   "dutyStart": "2026-12-02T19:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Miray Eczanesi",
+   "address": "Yeşil Mahalle Safir Bulvarı No:14A",
+   "phone": "0370 502 0878",
+   "dutyStart": "2026-12-03T19:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 41.217915,
-   "lng": 32.66811
+   "lat": 41.203938,
+   "lng": 32.624798
   },
   {
    "district": "Merkez",
-   "name": "Akkaya Eczanesi",
-   "address": "Şirinevler Mah. Mehmet Akif Cad. Pınar Apt. No:20",
-   "phone": "0370 412 5750",
-   "dutyStart": "2026-12-02T19:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Uygar Eczanesi",
+   "address": "BEŞBİNEVLER 75. YIL MAH.29.CADDE NO:4/B",
+   "phone": "0370 433 6969",
+   "dutyStart": "2026-12-03T19:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 41.208527,
-   "lng": 32.620121
+   "lat": 41.22871,
+   "lng": 32.661804
   },
   {
    "district": "Safranbolu",
-   "name": "Cemal Mizrak Eczanesi",
-   "address": "Esentepe Mah. Esendere Sok. No:14-1 Safranbolu KARABÜK",
-   "phone": "0370 725 2547",
-   "dutyStart": "2026-12-02T19:00:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "4. Levent Eczanesi",
+   "address": "Esentepe Mah. Esendere Sok. No:10A",
+   "phone": "0370 712 4967",
+   "dutyStart": "2026-12-03T19:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 41.272701,
-   "lng": 32.6731
+   "lat": 41.272545,
+   "lng": 32.673374
   },
   {
    "district": "Yenice",
-   "name": "Gökçe Eczanesi",
-   "address": "MERKEZ MAH.İNÖNÜ CAD. NO:4B",
-   "phone": "0370 766 4455",
-   "dutyStart": "2026-12-02T18:30:00+03:00",
-   "dutyEnd": "2026-12-03T08:30:00+03:00",
+   "name": "Gözde Eczanesi",
+   "address": "İSMETPAŞA MAH. DORUK SOK. NO: 4/A/ Yenice",
+   "phone": "0370 766 3383",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
    "approved": true,
-   "lat": 41.199703,
-   "lng": 32.329899
+   "lat": 41.209454,
+   "lng": 32.305386
   }
  ]
 }
