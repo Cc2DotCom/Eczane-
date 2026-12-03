@@ -2,20 +2,9 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T11:26:33.628Z",
+ "updatedAt": "2026-12-03T15:53:26.791Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Hisar Eczanesi",
-   "address": "MİMAR SİNAN MAH. EFEKENT BULV. NO:27A ( LEVENT BÖREK YANI - ALİYA İZET BEGOVİÇ İLKOKULU ÇAPRAZ KARŞI KÖŞESİ )",
-   "phone": "02565021397",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.851271,
-   "lng": 27.816539
-  },
   {
    "district": "Merkez",
    "name": "Dolunay Eczanesi",
@@ -48,6 +37,17 @@
    "approved": true,
    "lat": 37.847001,
    "lng": 27.846923
+  },
+  {
+   "district": "Merkez",
+   "name": "Hisar Eczanesi",
+   "address": "MİMAR SİNAN MAH. EFEKENT BULV. NO:27A ( LEVENT BÖREK YANI - ALİYA İZET BEGOVİÇ İLKOKULU ÇAPRAZ KARŞI KÖŞESİ )",
+   "phone": "02565021397",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.851271,
+   "lng": 27.816539
   },
   {
    "district": "Kuşadası",

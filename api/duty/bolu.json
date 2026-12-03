@@ -2,9 +2,85 @@
  "city": "Bolu",
  "code": 14,
  "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T11:26:49.958Z",
+ "updatedAt": "2026-12-03T15:53:37.534Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "pharmacies": [
+  {
+   "district": "Gerede",
+   "name": "Derman Eczanesi",
+   "address": "SEVİLLER MAH. SAKARYA CAD. NO:53/B",
+   "phone": "0374 311 3003",
+   "dutyStart": "2026-12-03T18:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.798916,
+   "lng": 32.192093
+  },
+  {
+   "district": "Göynük",
+   "name": "Göynük Eczanesi",
+   "address": "YENİCE MH. PROF.DR.NECMETTİN ERBAKAN CAD. NO:36/A",
+   "phone": "0374 451 6181",
+   "dutyStart": "2026-12-03T18:30:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.398647,
+   "lng": 30.78463
+  },
+  {
+   "district": "Mengen",
+   "name": "Emir Eczanesi",
+   "address": "TÜRKBEYLİ MAHALLESİ, MUSTAFA KÖRPEOĞLU CADDESİ NO:29-MENGEN",
+   "phone": "0374 356 3536",
+   "dutyStart": "2026-12-03T18:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.946377,
+   "lng": 32.075371
+  },
+  {
+   "district": "Merkez",
+   "name": "Bizim Eczanesi",
+   "address": "TABAKLAR MAH.MAZHAR MURTEZAOĞLU CAD.NO:17/A",
+   "phone": "0374 217 1722",
+   "dutyStart": "2026-12-03T18:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.733265,
+   "lng": 31.602928
+  },
+  {
+   "district": "Merkez",
+   "name": "Lotus Eczanesi",
+   "address": "Kılıçarslan Mah. Muhsin Yazıcıoğlu Bulvarı No:9/A-13",
+   "phone": "0374 202 2600",
+   "dutyStart": "2026-12-03T18:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.738747,
+   "lng": 31.567389
+  },
+  {
+   "district": "Mudurnu",
+   "name": "Beyza Eczanesi",
+   "address": "Seyrancık Mah. Belediye Cd. No:1/C",
+   "phone": "0374 421 3270",
+   "dutyStart": "2026-12-03T18:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.465969,
+   "lng": 31.212126
+  },
+  {
+   "district": "Yeniçağa",
+   "name": "Ebrar Eczanesi",
+   "address": "ASİLBEY MAH.SULTAN REŞAT CAD.NO.90",
+   "phone": "0374 356 3536",
+   "dutyStart": "2026-12-03T18:00:00+03:00",
+   "dutyEnd": "2026-12-04T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.770836,
+   "lng": 32.032257
+  }
+ ]
 }

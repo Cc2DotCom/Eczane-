@@ -2,7 +2,7 @@
  "city": "Artvin",
  "code": 8,
  "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T11:26:28.072Z",
+ "updatedAt": "2026-12-03T15:53:22.136Z",
  "source": "Trabzon Eczacı Odası",
  "pharmacies": [
   {
@@ -51,14 +51,14 @@
   },
   {
    "district": "Hopa",
-   "name": "Jülide Nazli Eczanesi",
-   "address": "M.KULEDİBİ MAH. SAHİL CAD. NO:50C",
-   "phone": "04663513946",
+   "name": "Gökberk Eczanesi",
+   "address": "CUMHURİYET MAH.139 SOKAĞI 2/E",
+   "phone": "04663515500",
    "dutyStart": "2026-12-03T18:00:00+03:00",
    "dutyEnd": "2026-12-04T08:00:00+03:00",
    "approved": true,
-   "lat": 41.393279,
-   "lng": 41.418729
+   "lat": 41.387246,
+   "lng": 41.449249
   },
   {
    "district": "Murgul",
