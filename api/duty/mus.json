@@ -1,75 +1,75 @@
 {
  "city": "Muş",
  "code": 49,
- "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T13:57:13.528Z",
+ "dutyDay": "2026-12-03",
+ "updatedAt": "2026-12-03T11:27:48.193Z",
  "source": "Batman Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Ömür Eczanesi",
-   "address": "KÜLTÜR MAH. ESKİ ACİL YOLU ÜZERİ",
-   "phone": "04362123736",
+   "name": "Serhat Eczanesi",
+   "address": "KÜLTÜR MAH. ESKİ ACİL YOLU",
+   "phone": "04362122616",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.738852,
-   "lng": 41.495303
+   "lat": 38.738615,
+   "lng": 41.495546
   },
   {
    "district": "Bulanık",
-   "name": "Enes Eczanesi",
-   "address": "KÜLTÜR MAH. ŞEHİT ÜSTEĞMEN SUAT İSHAKOĞLU CAD. NO:10/C (BULANIK MERKEZ CAMİ KARŞISI BELEDİYE YANI)",
-   "phone": "04363112100",
+   "name": "Dicle Eczanesi",
+   "address": "ESKİ ŞEHİR İÇİ MİNÜBÜS DURAĞI PİZZA AREN KARŞISI",
+   "phone": "04363113100",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.092076,
-   "lng": 42.271749
+   "lat": 39.093547,
+   "lng": 42.272383
   },
   {
    "district": "Hasköy",
-   "name": "Derman Eczanesi",
-   "address": "VATAN MAH. SEFA DEMİRYÜREK CAD. NO:48/B",
-   "phone": "04364112323",
+   "name": "İstanbul Eczanesi",
+   "address": "YENİ HASKÖY DEVLET HASTANESİ KARŞISI, ALPARSLAN ORTAOKULU YANINDA",
+   "phone": "04364113400",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.683236,
-   "lng": 41.691762
+   "lat": 38.683305,
+   "lng": 41.692534
   },
   {
    "district": "Korkut",
-   "name": "Şifa Eczanesi",
-   "address": "ADNAN MENDERES MAH.2 CAD. NO:51/J",
-   "phone": "04366116769",
+   "name": "Korkut Eczanesi",
+   "address": "BAHÇELİEVLER MAH.İKİNCİ CAD.NO:11/C",
+   "phone": "04366116026",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.734309,
-   "lng": 41.776712
+   "lat": 38.738225,
+   "lng": 41.782945
   },
   {
    "district": "Malazgirt",
-   "name": "Medine Eczanesi",
-   "address": "SALTUKGAZİ MAH. YILANKIRAN CAD.NO:15/A",
-   "phone": "05553724949",
+   "name": "Büyük Eczane Eczanesi",
+   "address": "SALTUKGAZİ MAH.HASTANE CAD. NO:82-B",
+   "phone": "05325146549",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.147577,
-   "lng": 42.542649
+   "lat": 39.15194,
+   "lng": 42.550175
   },
   {
    "district": "Varto",
-   "name": "Han Eczanesi",
-   "address": "GÜMGÜM MAH. SAĞLIK SOKAK NO:5/2A BLOK",
-   "phone": "04365024969",
+   "name": "Nergiz Eczanesi",
+   "address": "VARTO DEVLET HASTANESİ İLERİSİ TOKİ KARŞISI",
+   "phone": "05378546356",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.170486,
-   "lng": 41.455843
+   "lat": 39.159528,
+   "lng": 41.449514
   }
  ],
  "sourceUrl": "https://www.batmaneczaciodasi.org.tr/nobetci-eczaneler"

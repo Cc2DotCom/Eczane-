@@ -1,42 +1,42 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T13:56:58.892Z",
+ "dutyDay": "2026-12-03",
+ "updatedAt": "2026-12-03T11:27:33.991Z",
  "source": "Aksaray-Kırşehir Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Kent Eczanesi",
-   "address": "terme cad.çubuk iş merkezi karşısı TERME CAD. NO:32",
-   "phone": "3862133376",
+   "name": "Çelik Eczanesi",
+   "address": "TAPU DAİRESİ CAPRAZ KARŞISI.KIRGAZ BİNASI BİR ALT SOKAK Medrese Mah. 92. Sokak Yılmaz Apt.Altı No : 8/13",
+   "phone": "03862143370",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.144649,
-   "lng": 34.160308
+   "lat": 39.142877,
+   "lng": 34.162651
   },
   {
    "district": "Merkez",
-   "name": "Gökbulut Eczanesi",
-   "address": "terme cad.eski belediye ek binası yanı GÖKBULUT ECZ.MEHMET ALI YAPICI BUL NO:2 TERME CADDESİ DÖVİZ BÜROSU YANI.",
-   "phone": "03862133368",
+   "name": "Esen Eczanesi",
+   "address": "yence mah.karaca mağazası karşısı Yenice Mah. Atatürk Cad.37.Sokak Kaya Apartmanı",
+   "phone": "03862130951",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.145781,
-   "lng": 34.160336
+   "lat": 39.142178,
+   "lng": 34.162591
   },
   {
    "district": "Kaman",
-   "name": "Erdem Eczanesi",
-   "address": "YENI MAH.25 ARALIK CAD. NO :2 KAMAN",
-   "phone": "3867122173",
+   "name": "Eren Eczanesi",
+   "address": "Yeni Mah. 25 Aralık Cad. No: 5",
+   "phone": "03867127988",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.359566,
-   "lng": 33.723219
+   "lat": 39.359839,
+   "lng": 33.723075
   }
  ],
  "sourceUrl": "https://www.aksarayeo.org.tr/nobetci-eczaneler"

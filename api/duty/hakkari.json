@@ -1,75 +1,75 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-02",
- "updatedAt": "2026-12-02T13:56:48.111Z",
+ "dutyDay": "2026-12-03",
+ "updatedAt": "2026-12-03T11:27:17.642Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Seda Eczanesi",
-   "address": "GAZİ MAH.GÜLTEKİNLER CAD.NO:3/B",
-   "phone": "05016446717",
+   "name": "Altin Eczanesi",
+   "address": "Dağgöl Mah.Recep Tayip Erdoğan Bulvarı Çevre Yolu Hasan Pala Apt.Yılmaz Dondurma Yanı No 16/D",
+   "phone": "04385020934",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.583066,
-   "lng": 43.73526
+   "lat": 37.573566,
+   "lng": 43.734405
   },
   {
    "district": "Yüksekova",
-   "name": "Özdemir Eczanesi",
-   "address": "HÜKÜMET KONAĞI KARŞISI ESENYURT MAH.1.BÖLGE 1.ETAP MZERALIK TOKİ KONUTLARI CAD.NO:13D",
-   "phone": "05453342775",
+   "name": "Deva Eczanesi",
+   "address": "LC WAIKIKI KARŞISI(AVANTAJ ESKİ HALK BANKASI)",
+   "phone": "04383516611",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.573574,
-   "lng": 44.256511
+   "lat": 37.571359,
+   "lng": 44.283606
   },
   {
    "district": "Yüksekova",
-   "name": "Beşer Eczanesi",
-   "address": "CUMHURİYET MAH.KANİHAYDAR CAD.NO:95/A",
-   "phone": "05336883430",
+   "name": "Rumeysa Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:317/C",
+   "phone": "04383510001",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.56075,
-   "lng": 44.295489
+   "lat": 37.56741,
+   "lng": 44.229384
   },
   {
    "district": "Çukurca",
-   "name": "Doğa Eczanesi",
-   "address": "YEŞİLÇEŞME MAH.CUMHURİYET CAD.NO:117/2",
-   "phone": "05447884036",
+   "name": "Çukurca Eczanesi",
+   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
+   "phone": "4385112666",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.247561,
-   "lng": 43.610652
+   "lat": 37.247182,
+   "lng": 43.613637
   },
   {
    "district": "Şemdinli",
-   "name": "Navşar Eczanesi",
-   "address": "CUMHURİYET CAD.ULU CAMİ KARŞISI NO:111",
-   "phone": "04384120098",
+   "name": "Nehr-i Eczanesi",
+   "address": "KARŞIYAKA MAH. CUMHURİYET CADDESİ NO:153/B",
+   "phone": "04384113041",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.307384,
-   "lng": 44.571761
+   "lat": 37.309234,
+   "lng": 44.569724
   },
   {
    "district": "Şemdinli",
-   "name": "Bahar Eczanesi",
-   "address": "MERKEZ MAH. VATAN CAD.NO:17/A",
-   "phone": "04384613122",
+   "name": "Aki Eczanesi",
+   "address": "MERKEZ MAH. VATAN CADDESİ NO:12/A",
+   "phone": "04384613320",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.306194,
-   "lng": 44.573294
+   "lat": 37.080915,
+   "lng": 44.310193
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"
