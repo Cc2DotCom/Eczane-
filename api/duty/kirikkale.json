@@ -1,86 +1,86 @@
 {
  "city": "Kırıkkale",
  "code": 71,
- "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T07:06:40.075Z",
+ "dutyDay": "2026-12-04",
+ "updatedAt": "2026-12-04T17:54:49.807Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Balışeyh",
-   "name": "Feyza Eczanesi",
-   "address": "YENİ MAH. SAMSUN CAD. NO:21/A BALIŞEYH/KIRIKKALE",
-   "phone": "0536 292 6648",
-   "dutyStart": "2026-12-03T18:30:00+03:00",
-   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "name": "Balışeyh Eczanesi",
+   "address": "Yeni Mah. 43. Sok. No:14/B Balışeyh/KIRIKKALE",
+   "phone": "0541 953 2755",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 39.909851,
-   "lng": 33.717113
+   "lat": 39.916218,
+   "lng": 33.715801
   },
   {
    "district": "Delice",
-   "name": "Delice Eczanesi",
-   "address": "CUMHURİYET MAH. ATATÜRK BULVARI NO:6/C DELİCE/KIRIKKALE",
-   "phone": "0530 433 2265",
-   "dutyStart": "2026-12-03T18:00:00+03:00",
-   "dutyEnd": "2026-12-03T22:00:00+03:00",
+   "name": "Cennet Eczanesi",
+   "address": "CUMHURİYET MAH.ANKARA CAD.NO:34/A DELİCE/KIRIKKALE",
+   "phone": "0318 618 5433",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-04T22:00:00+03:00",
    "approved": true,
-   "lat": 39.94426,
-   "lng": 34.032265
+   "lat": 39.943676,
+   "lng": 34.032204
   },
   {
    "district": "Karakeçili",
-   "name": "Metin Eczanesi",
-   "address": "KURTULUŞ MAH.İNÖNÜ CAD. NO:1/C KARAKEÇİLİ/KIRIKKALE",
-   "phone": "0318 474 3033",
-   "dutyStart": "2026-12-03T18:30:00+03:00",
-   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "name": "Karakeçili Eczanesi",
+   "address": "Fatih Sultan Mehmet Mahallesi Hürriyet Caddesi No:4/A Karakeçili / Kırıkkale",
+   "phone": "0505 681 7381",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 39.59354,
-   "lng": 33.378311
+   "lat": 39.593029,
+   "lng": 33.378559
   },
   {
    "district": "Keskin",
-   "name": "Rana Eczanesi",
-   "address": "BOZKURT MAH.MERT SOK:NO:36 KESKİN/KIRIKKALE",
-   "phone": "3 185 153 257_",
-   "dutyStart": "2026-12-03T18:30:00+03:00",
-   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "name": "Keskin Merkez Eczanesi",
+   "address": "YENİCE MAH. PROF. DR. BEŞİR ATALAY CADDESİ NO.18/A KESKİN/KIRIKKALE",
+   "phone": "0533 425 0405",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 39.67366,
-   "lng": 33.615814
+   "lat": 39.673607,
+   "lng": 33.615318
   },
   {
    "district": "Merkez",
-   "name": "Güleser Eczanesi",
-   "address": "YENİ MAHALLE 327.SOKAK N0:24/B MERKEZ/KIRIKKALE",
-   "phone": "0318 218 3040",
-   "dutyStart": "2026-12-03T18:00:00+03:00",
-   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "name": "Eczane Emin Eczanesi",
+   "address": "Ovacık Mahallesi İzmir Caddesi No:111/A",
+   "phone": "0318 210 0990",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 39.838387,
-   "lng": 33.492844
+   "lat": 39.849464,
+   "lng": 33.50309
   },
   {
    "district": "Merkez",
-   "name": "Öz Ercanlar Eczanesi",
-   "address": "GÜZELTEPE MAH.HÜRRİYET CAD.NO:79/A MERKEZ/KIRIKKALE",
-   "phone": "3 182 255 953_",
-   "dutyStart": "2026-12-03T18:00:00+03:00",
-   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "name": "Kent Eczanesi",
+   "address": "GÜZELTEPE MAH. HÜRRİYET CAD. NO:77/A MERKEZ/KIRIKKALE",
+   "phone": "0318 218 3300",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 39.847443,
-   "lng": 33.502228
+   "lat": 39.847244,
+   "lng": 33.502274
   },
   {
    "district": "Yahşihan",
-   "name": "Nur Eczanesi",
-   "address": "Yenişehir Mahallesi 259 Sokak No: 2-A Yahşihan/KIRIKKALE",
-   "phone": "0530 418 7900",
-   "dutyStart": "2026-12-03T18:00:00+03:00",
-   "dutyEnd": "2026-12-04T08:30:00+03:00",
+   "name": "Yeliz Eczanesi",
+   "address": "Yenişehir Mahallesi Devlet Bahçeli Caddesi No:6/B Yahşihan /Kırıkkale",
+   "phone": "0318 357 2002",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 39.869102,
-   "lng": 33.456135
+   "lat": 39.869244,
+   "lng": 33.455463
   }
  ]
 }
