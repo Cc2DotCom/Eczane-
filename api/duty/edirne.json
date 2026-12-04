@@ -2,20 +2,9 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-04",
- "updatedAt": "2026-12-04T17:54:16.822Z",
+ "updatedAt": "2026-12-04T21:29:52.084Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Kaya Eczanesi",
-   "address": "SARICAPASA MAH.ÇUKURÇESME SOK.NO:7(ESKİ DEVLET HAST. KARŞISI)",
-   "phone": "02842137759",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.675058,
-   "lng": 26.561324
-  },
   {
    "district": "Merkez",
    "name": "Begüm Eczanesi",

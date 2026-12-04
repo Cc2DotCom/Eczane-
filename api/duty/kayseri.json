@@ -2,20 +2,9 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-04",
- "updatedAt": "2026-12-04T17:54:30.278Z",
+ "updatedAt": "2026-12-04T21:30:05.410Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Kocasinan",
-   "name": "Karagöz Eczanesi",
-   "address": "GEVHER NESIBEMAH. Gür Sokak, 8/I Tekden Hastanesi Yanı",
-   "phone": "03522314868",
-   "dutyStart": "2026-12-04T08:30:00+03:00",
-   "dutyEnd": "2026-12-05T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.723335,
-   "lng": 35.482343
-  },
   {
    "district": "Kocasinan",
    "name": "Çiftlik Eczanesi",
@@ -39,15 +28,15 @@
    "lng": 35.413184
   },
   {
-   "district": "Melikgazi",
-   "name": "Büyükgöncü Eczanesi",
-   "address": "KIZILAY HASTANESİ ACİL KARŞISI",
-   "phone": "03522324248",
+   "district": "Kocasinan",
+   "name": "Karagöz Eczanesi",
+   "address": "GEVHER NESIBEMAH. Gür Sokak, 8/I Tekden Hastanesi Yanı",
+   "phone": "03522314868",
    "dutyStart": "2026-12-04T08:30:00+03:00",
    "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 38.713385,
-   "lng": 35.493754
+   "lat": 38.723335,
+   "lng": 35.482343
   },
   {
    "district": "Melikgazi",
@@ -59,6 +48,17 @@
    "approved": true,
    "lat": 38.765913,
    "lng": 35.604233
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Büyükgöncü Eczanesi",
+   "address": "KIZILAY HASTANESİ ACİL KARŞISI",
+   "phone": "03522324248",
+   "dutyStart": "2026-12-04T08:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.713385,
+   "lng": 35.493754
   },
   {
    "district": "Melikgazi",
@@ -84,14 +84,47 @@
   },
   {
    "district": "Kocasinan",
-   "name": "Sarıgül Eczanesi",
-   "address": "HACISAKI MH.O.KAVUNCU CD.N0:4/C",
-   "phone": "3523305920",
+   "name": "Roza Eczanesi",
+   "address": "Sahabiye Mahallesi, Boylar Sokak, 33/A",
+   "phone": "03523362275",
    "dutyStart": "2026-12-04T08:30:00+03:00",
    "dutyEnd": "2026-12-05T01:00:00+03:00",
    "approved": true,
-   "lat": 38.720761,
-   "lng": 35.482037
+   "lat": 38.724045,
+   "lng": 35.494986
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Sema Eczanesi",
+   "address": "Ertuğrul Gazi Mah. Hakikat Cad. 92/ C",
+   "phone": "03525044657",
+   "dutyStart": "2026-12-04T08:30:00+03:00",
+   "dutyEnd": "2026-12-05T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.786721,
+   "lng": 35.450765
+  },
+  {
+   "district": "Talas",
+   "name": "Akasya Eczanesi",
+   "address": "Mevlana mah. papatya cad. 53/1B",
+   "phone": "03524378793",
+   "dutyStart": "2026-12-04T08:30:00+03:00",
+   "dutyEnd": "2026-12-05T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.709138,
+   "lng": 35.567537
+  },
+  {
+   "district": "Melikgazi",
+   "name": "İstikbal Eczanesi",
+   "address": "OSMANLI MH.BATTALGAZI BUL.EDIP GEÇIDI N0:3 38050",
+   "phone": "03523473343",
+   "dutyStart": "2026-12-04T08:30:00+03:00",
+   "dutyEnd": "2026-12-05T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.689652,
+   "lng": 35.475507
   },
   {
    "district": "Melikgazi",
@@ -106,25 +139,14 @@
   },
   {
    "district": "Kocasinan",
-   "name": "Sema Eczanesi",
-   "address": "Ertuğrul Gazi Mah. Hakikat Cad. 92/ C",
-   "phone": "03525044657",
+   "name": "Sarıgül Eczanesi",
+   "address": "HACISAKI MH.O.KAVUNCU CD.N0:4/C",
+   "phone": "3523305920",
    "dutyStart": "2026-12-04T08:30:00+03:00",
    "dutyEnd": "2026-12-05T01:00:00+03:00",
    "approved": true,
-   "lat": 38.786721,
-   "lng": 35.450765
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Roza Eczanesi",
-   "address": "Sahabiye Mahallesi, Boylar Sokak, 33/A",
-   "phone": "03523362275",
-   "dutyStart": "2026-12-04T08:30:00+03:00",
-   "dutyEnd": "2026-12-05T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.724045,
-   "lng": 35.494986
+   "lat": 38.720761,
+   "lng": 35.482037
   },
   {
    "district": "Kocasinan",
@@ -136,28 +158,6 @@
    "approved": true,
    "lat": 38.756714,
    "lng": 35.488375
-  },
-  {
-   "district": "Melikgazi",
-   "name": "İstikbal Eczanesi",
-   "address": "OSMANLI MH.BATTALGAZI BUL.EDIP GEÇIDI N0:3 38050",
-   "phone": "03523473343",
-   "dutyStart": "2026-12-04T08:30:00+03:00",
-   "dutyEnd": "2026-12-05T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.689652,
-   "lng": 35.475507
-  },
-  {
-   "district": "Talas",
-   "name": "Akasya Eczanesi",
-   "address": "Mevlana mah. papatya cad. 53/1B",
-   "phone": "03524378793",
-   "dutyStart": "2026-12-04T08:30:00+03:00",
-   "dutyEnd": "2026-12-05T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.709138,
-   "lng": 35.567537
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
