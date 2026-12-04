@@ -1,42 +1,53 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T07:06:54.942Z",
+ "dutyDay": "2026-12-04",
+ "updatedAt": "2026-12-04T14:47:33.400Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Aralık",
-   "name": "Özlem Eczanesi",
-   "address": "Köprüler Mahallesi, Atatürk Caddesi, No: 29/A",
-   "phone": "0476 411 2244",
-   "dutyStart": "2026-12-03T18:00:00+03:00",
-   "dutyEnd": "2026-12-04T08:00:00+03:00",
+   "name": "Yavuz Eczanesi",
+   "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
+   "phone": "0476 227 7475",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
    "approved": true,
-   "lat": 39.874458,
-   "lng": 44.515343
+   "lat": 39.873154,
+   "lng": 44.515427
   },
   {
    "district": "Merkez",
-   "name": "Lalezar Eczanesi",
-   "address": "14 Kasım Mahallesi, İlham Aliyev Caddesi, No: 286/E",
-   "phone": "0476 227 8758",
-   "dutyStart": "2026-12-03T18:00:00+03:00",
-   "dutyEnd": "2026-12-04T08:00:00+03:00",
+   "name": "Şifa Eczanesi",
+   "address": "Söğütlü Mahallesi,Cumhuriyet Caddesi No: 7/b",
+   "phone": "0476 227 7994",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
    "approved": true,
-   "lat": 39.936623,
-   "lng": 44.073223
+   "lat": 39.921944,
+   "lng": 44.045849
+  },
+  {
+   "district": "Merkez",
+   "name": "Yeni Yaşam Eczanesi",
+   "address": "Topçular Mahallesi. Evrenpaşa Cad. No: 2/A",
+   "phone": "0544 207 7600",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.91964,
+   "lng": 44.041508
   },
   {
    "district": "Tuzluca",
-   "name": "Tuzluca Sağlık Eczanesi",
-   "address": "Cumhuriyet Mahallesi, Sağlık Ocağı Yolu, No:35/A",
-   "phone": "0476 311 2323",
-   "dutyStart": "2026-12-03T18:00:00+03:00",
-   "dutyEnd": "2026-12-04T08:00:00+03:00",
+   "name": "Turan Eczanesi",
+   "address": "Cumhuriyet Mah.Yakup Ulutaş Cad.No:6/2/Tuzluca",
+   "phone": "0533 458 4976",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
    "approved": true,
-   "lat": 40.041077,
-   "lng": 43.663776
+   "lat": 40.040863,
+   "lng": 43.663521
   }
  ]
 }

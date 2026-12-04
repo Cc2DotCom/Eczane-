@@ -1,10 +1,75 @@
 {
  "city": "Rize",
  "code": 53,
- "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T18:16:13.092Z",
+ "dutyDay": "2026-12-04",
+ "updatedAt": "2026-12-04T14:46:34.838Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "pharmacies": [
+  {
+   "district": "Ardeşen",
+   "name": "Şifa Eczanesi",
+   "address": "MERKEZ MAHALLESİ ATATÜRK CADDESİ NO:177-179/C",
+   "phone": "0464 715 1965",
+   "dutyStart": "2026-12-04T17:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.192474,
+   "lng": 40.99374
+  },
+  {
+   "district": "Çayeli",
+   "name": "Deva Eczanesi",
+   "address": "YENİPAZAR MAHALLESİ HAYATİ YAZICI MEYDANI NO:5/C",
+   "phone": "0464 533 5533",
+   "dutyStart": "2026-12-04T17:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.088432,
+   "lng": 40.72464
+  },
+  {
+   "district": "Fındıklı",
+   "name": "Deniz Eczanesi",
+   "address": "SAHİL MAHALLESİ 34. CADDE NO:162A",
+   "phone": "0464 511 5305",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.267143,
+   "lng": 41.136467
+  },
+  {
+   "district": "Merkez",
+   "name": "Deniz Eczanesi",
+   "address": "PİRİÇELEBİ MAHALLESİ YENİ BELEDİYE BİNASI ALTI MERKEZ/RİZE",
+   "phone": "0464 217 4025",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.026478,
+   "lng": 40.517494
+  },
+  {
+   "district": "Merkez",
+   "name": "Fakülte Eczanesi",
+   "address": "İSLAMPAŞA MAHALLESİ 2 NOLU ŞEHİTLER CADDESİ 41/H MERKEZ/RİZE",
+   "phone": "0464 214 7538",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.039097,
+   "lng": 40.573193
+  },
+  {
+   "district": "Pazar",
+   "name": "Yaşa Eczanesi",
+   "address": "Pazar Mahallesi Prof.Dr. Mehmet HABERAL Caddesi No: 26",
+   "phone": "0464 612 1333",
+   "dutyStart": "2026-12-04T17:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.180775,
+   "lng": 40.886787
+  }
+ ]
 }

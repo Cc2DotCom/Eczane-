@@ -1,97 +1,97 @@
 {
  "city": "Edirne",
  "code": 22,
- "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T18:15:25.718Z",
+ "dutyDay": "2026-12-04",
+ "updatedAt": "2026-12-04T14:44:34.580Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Şimşek Eczanesi",
-   "address": "TIP FAKÜLTESI KAVSAGI D-100 KARAYOLU ÜZERI NO:2",
-   "phone": "02842363377",
+   "name": "Kaya Eczanesi",
+   "address": "SARICAPASA MAH.ÇUKURÇESME SOK.NO:7(ESKİ DEVLET HAST. KARŞISI)",
+   "phone": "02842137759",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.636712,
-   "lng": 26.609303
+   "lat": 41.675058,
+   "lng": 26.561324
   },
   {
    "district": "Merkez",
-   "name": "Baraj Eczanesi",
-   "address": "BIRINCI MURAT MAH.ZÜBEYDE HANIM CAD.36 SOK.ELBIKO 84 APT.D-11",
-   "phone": "2842364017",
+   "name": "Begüm Eczanesi",
+   "address": "FATİH MAH. ÜMRAN AKKAN CAD. NO:28B/A",
+   "phone": "02842250730",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.663985,
-   "lng": 26.585526
+   "lat": 41.660652,
+   "lng": 26.596115
   },
   {
    "district": "Merkez",
-   "name": "Şifa Eczanesi",
-   "address": "ÇAVUŞBEY MAH. ATATÜRK BULVARI NO:342/8 EDİRNE",
-   "phone": "02842254636",
+   "name": "Taşkıran Eczanesi",
+   "address": "SABUNİ MAH. ÇİLİNGİRLER CAD.NO:40",
+   "phone": "02842120039",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.677022,
-   "lng": 26.551144
+   "lat": 41.674803,
+   "lng": 26.553815
   },
   {
    "district": "Enez",
-   "name": "Saglik Eczanesi",
-   "address": "KALE CAD. NO:9/A",
-   "phone": "2848116090",
+   "name": "Saygin Eczanesi",
+   "address": "GAZI ÖMERBEY MAH. KALE CAD. NO:11",
+   "phone": "2848116147",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.724737,
-   "lng": 26.084178
+   "lat": 40.724814,
+   "lng": 26.084344
   },
   {
    "district": "Havsa",
-   "name": "Derman Eczanesi",
-   "address": "23 KASIM CAD.NO:4/D",
-   "phone": "2843361549",
+   "name": "Yavuz Eczanesi",
+   "address": "UZUNKÖPRÜ CAD. NO:5/B",
+   "phone": "2843362473",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.549707,
-   "lng": 26.822156
+   "lat": 41.548864,
+   "lng": 26.821615
   },
   {
    "district": "İpsala",
-   "name": "İpsala Taş Eczanesi",
-   "address": "bayrambey mah. dr sadık ahmet caddesı 75/b",
-   "phone": "02846162284",
+   "name": "Çınar Eczanesi",
+   "address": "BAYRAMBEY MAH. DR. SADIK AHMET CAD. İPSALA DEVLET HASTANESİ KARŞISI",
+   "phone": "02846163375",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.917259,
-   "lng": 26.380692
+   "lat": 40.917157,
+   "lng": 26.380669
   },
   {
    "district": "Keşan",
-   "name": "Kuran Eczanesi",
-   "address": "ASAGI ZAFERIYE MAH.MİTHAT GÜCÜYETER CAD. NO:31",
-   "phone": "02847151550",
+   "name": "Simge Eczanesi",
+   "address": "İSPAT CAMİ MAH.KURTULUŞ CAD. NO:73/A",
+   "phone": "02847148855",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.849708,
-   "lng": 26.62766
+   "lat": 40.861779,
+   "lng": 26.629731
   },
   {
    "district": "Lalapaşa",
-   "name": "Yaren Eczanesi",
-   "address": "MERKEZ MAH. ŞEHİT ER AHMET BİNGÖL SOK. NO:1/D LALAPAŞA",
-   "phone": "02843214082",
+   "name": "Sevil Eczanesi",
+   "address": "CUMHURIYET CAD.NO:36/B",
+   "phone": "2843214032",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.839159,
-   "lng": 26.735825
+   "lat": 41.839311,
+   "lng": 26.732826
   },
   {
    "district": "Meriç",
@@ -106,14 +106,14 @@
   },
   {
    "district": "Uzunköprü",
-   "name": "Bizim Eczanesi",
-   "address": "KAVAK MAH.BÜLENT ÇAKIR CAD.NO:52/1",
-   "phone": "2845131756",
+   "name": "Çağla Eczanesi",
+   "address": "ANABACI CAD.NO:39",
+   "phone": "02845135822",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.271051,
-   "lng": 26.703906
+   "lat": 41.267243,
+   "lng": 26.688001
   },
   {
    "district": "Süloğlu",

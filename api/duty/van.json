@@ -1,31 +1,31 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T07:06:27.141Z",
+ "dutyDay": "2026-12-04",
+ "updatedAt": "2026-12-04T14:47:07.042Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Hayat Eczanesi",
-   "address": "Kışla Mah. Çınarlı Cad. 1038 Sok. No:93/3",
-   "phone": "0432 351 7672",
-   "dutyStart": "2026-12-03T18:00:00+03:00",
-   "dutyEnd": "2026-12-04T10:00:00+03:00",
+   "name": "Lavanta Eczanesi",
+   "address": "Latifiye Mah. İnönü Cad. Dış Kapı No:20",
+   "phone": "0532 281 1265",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T10:00:00+03:00",
    "approved": true,
-   "lat": 39.017025,
-   "lng": 43.352211
+   "lat": 39.028362,
+   "lng": 43.358398
   },
   {
    "district": "Muradiye",
-   "name": "Yildiz Eczanesi",
-   "address": "Van İli Muradiye İlçe Yenişehir Mah. 117. Sok. Kapı No:5A",
-   "phone": "0541 882 2102",
-   "dutyStart": "2026-12-03T17:00:00+03:00",
-   "dutyEnd": "2026-12-04T08:00:00+03:00",
+   "name": "Yuva Eczanesi",
+   "address": "Yenişehir Mah. 117. Sok. 7-9A",
+   "phone": "0536 784 2330",
+   "dutyStart": "2026-12-04T17:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:00:00+03:00",
    "approved": true,
-   "lat": 38.989029,
-   "lng": 43.759991
+   "lat": 38.989006,
+   "lng": 43.760014
   }
  ]
 }

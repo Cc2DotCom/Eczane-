@@ -1,109 +1,108 @@
 {
  "city": "Elazığ",
  "code": 23,
- "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T18:15:30.947Z",
- "source": "Elazığ Eczacı Odası",
+ "dutyDay": "2026-12-04",
+ "updatedAt": "2026-12-04T14:44:42.559Z",
+ "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Merkez",
-   "name": "Kovancilar Eczanesi",
-   "address": "ELAZIĞ FETHİ SEKİN ŞEHİR HASTANESİ POLİKLİNİK GİRİŞİ KARŞISI DOĞUKENT MAH.PROF.DR. NACİ GÖRÜR BLV. NO:44/A",
-   "phone": "04242331011",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.687076,
-   "lng": 39.271793
-  },
-  {
-   "district": "Merkez",
-   "name": "Akgül Eczanesi",
-   "address": "İZZETPAŞA CAMİİ ARKASI YENİ HAYAT HASTANESİ ACİL KAPISI KARŞISI RIZAİYE MAH.TATLI SOK. NO:6/B",
-   "phone": "04242126614",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.676084,
-   "lng": 39.224492
-  },
-  {
-   "district": "Merkez",
-   "name": "İstanbul Eczanesi",
-   "address": "ÜNİVERSİTE MAH. YAHYA KEMAL CAD. NO:40/A",
-   "phone": "04242181468",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.679263,
-   "lng": 39.207384
-  },
-  {
-   "district": "Merkez",
-   "name": "İrem Eczanesi",
-   "address": "ABDULLAHPAŞA PAZAR YERİ KARŞI ÜST KÖŞESİ ABDULLAHPAŞA MAH.273. SOKAK NO:2",
-   "phone": "04242480038",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.657278,
-   "lng": 39.144236
-  },
-  {
    "district": "Baskil",
-   "name": "Şifa Eczanesi",
-   "address": "CANBEYLER MAH.KIBRIS ŞEHİTLERİ CAD.NO:159/2",
-   "phone": "05444748723",
-   "dutyStart": null,
-   "dutyEnd": null,
+   "name": "Baskil Eczanesi",
+   "address": "Canbeyler Mah. Elazığ Cad. No:21/A",
+   "phone": "0424 511 2233",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 38.567777,
-   "lng": 38.823316
+   "lat": 38.56749,
+   "lng": 38.823189
   },
   {
    "district": "Karakoçan",
-   "name": "Nazli Eczanesi",
-   "address": "yeni mahalle cumhuriyet caddesi no:5 Karakoçan/Elazığ YENİ MAH.CUMHURİYET CAD.NO:5",
-   "phone": "05063377195",
-   "dutyStart": null,
-   "dutyEnd": null,
+   "name": "Karakoçan Eczanesi",
+   "address": "YENİ MAH. CARŞI CAD. NO:62",
+   "phone": "0424 711 3328",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 38.955112,
-   "lng": 40.037725
+   "lat": 38.955173,
+   "lng": 40.036907
   },
   {
    "district": "Keban",
-   "name": "Taşkın Eczanesi",
-   "address": "DEĞİRMENBAŞI MAH.GENERAL POLAT HAŞİMOV CAD. NO:10",
-   "phone": "04245712525",
-   "dutyStart": null,
-   "dutyEnd": null,
+   "name": "Keban Eczanesi",
+   "address": "Değirmenbaşı Mah. Şehit General Polat Haşimov Cad. No:29",
+   "phone": "0537 222 1321",
+   "dutyStart": "2026-12-04T19:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 38.793133,
-   "lng": 38.74563
+   "lat": 38.793201,
+   "lng": 38.745567
   },
   {
-   "district": "Kovancilar",
-   "name": "Yağmur Eczanesi",
-   "address": "ÇARŞIBAŞI MAH.İLHAMİ ERTEM CAD.NO:30",
-   "phone": "04246113519",
-   "dutyStart": null,
-   "dutyEnd": null,
+   "district": "Kovancılar",
+   "name": "Akpinar Eczanesi",
+   "address": "ELAZIĞ İLİ KOVANCILAR İLÇESİ ÇARŞIBAŞI MAH. AZİZ YILDIRIM CAD. NO:14",
+   "phone": "0424 611 6054",
+   "dutyStart": "2026-12-04T18:00:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 38.719261,
-   "lng": 39.865381
+   "lat": 38.719269,
+   "lng": 39.864429
+  },
+  {
+   "district": "Merkez",
+   "name": "Deva Eczanesi",
+   "address": "SANAYİ MAH. FATİH SULTAN MEHMET BULVARI NO:82A",
+   "phone": "0424 225 1212",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.668282,
+   "lng": 39.238274
+  },
+  {
+   "district": "Merkez",
+   "name": "Kent Eczanesi",
+   "address": "Kültür Mahallesi, Şehit İdris Doğan Caddesi, No:6/A",
+   "phone": "0424 212 2011",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.674519,
+   "lng": 39.214287
+  },
+  {
+   "district": "Merkez",
+   "name": "Lavanta Eczanesi",
+   "address": "Olgunlar Mah. Elazığ Cad. No:47D",
+   "phone": "0553 644 2852",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.668674,
+   "lng": 39.205307
+  },
+  {
+   "district": "Merkez",
+   "name": "Sağlık Eczanesi",
+   "address": "ÇARŞI MAH. HÜRRİYET CAD. NO:8",
+   "phone": "0424 218 1064",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.674458,
+   "lng": 39.224297
   },
   {
    "district": "Palu",
-   "name": "Şifa Eczanesi",
-   "address": "KALEKENT MAH.58. CAD. NO:5/A",
-   "phone": "04245039619",
-   "dutyStart": null,
-   "dutyEnd": null,
+   "name": "Onur Eczanesi",
+   "address": "NUMUNE MAH. CUMHURİYET BULVARI NO:4/5",
+   "phone": "0424 651 2310",
+   "dutyStart": "2026-12-04T18:30:00+03:00",
+   "dutyEnd": "2026-12-05T08:30:00+03:00",
    "approved": true,
-   "lat": 38.692536,
-   "lng": 39.912762
+   "lat": 38.693661,
+   "lng": 39.928307
   }
- ],
- "sourceUrl": "https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig"
+ ]
 }

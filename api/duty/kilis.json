@@ -1,15 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T18:16:21.445Z",
+ "dutyDay": "2026-12-04",
+ "updatedAt": "2026-12-04T14:47:42.006Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Neba Eczanesi",
-   "address": "İsmet Paşa Mahallesi Doğan Güreş Paşa Bulvarı No :42/A (İslahiye Yolu Üzeri)",
-   "phone": "03488138585",
+   "name": "Korkut Eczanesi",
+   "address": "Fatih Sultan Mehmet Mahallesi Özkaya Caddesi No:4/A-B",
+   "phone": "03488031282",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

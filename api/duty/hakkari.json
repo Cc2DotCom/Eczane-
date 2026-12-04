@@ -1,64 +1,75 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-03",
- "updatedAt": "2026-12-03T18:15:41.830Z",
+ "dutyDay": "2026-12-04",
+ "updatedAt": "2026-12-04T14:45:08.538Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Altin Eczanesi",
-   "address": "Dağgöl Mah.Recep Tayip Erdoğan Bulvarı Çevre Yolu Hasan Pala Apt.Yılmaz Dondurma Yanı No 16/D",
-   "phone": "04385020934",
+   "name": "Beyaz Eczanesi",
+   "address": "DAĞGÖL MAH.RECEP TAYİP ERDOĞAN BULVARI MUSA PALA BLOK NO:22C/1",
+   "phone": "05411153972",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.573566,
-   "lng": 43.734405
+   "lat": 37.573517,
+   "lng": 43.734631
   },
   {
    "district": "Yüksekova",
-   "name": "Deva Eczanesi",
-   "address": "LC WAIKIKI KARŞISI(AVANTAJ ESKİ HALK BANKASI)",
-   "phone": "04383516611",
+   "name": "Dilan Eczanesi",
+   "address": "GÜNGÖR MAH.ANAFARTALAR CAD.NO:12",
+   "phone": "04383330669",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.571359,
-   "lng": 44.283606
+   "lat": 37.570471,
+   "lng": 44.282629
   },
   {
    "district": "Yüksekova",
-   "name": "Rumeysa Eczanesi",
-   "address": "İNANLI MAH.İNANLI CAD.NO:317/C",
-   "phone": "04383510001",
+   "name": "Şalvacı Eczanesi",
+   "address": "YENİ MAH.DAĞLICA CAD.NO:48/C",
+   "phone": "04383510022",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.56741,
-   "lng": 44.229384
+   "lat": 37.560045,
+   "lng": 44.270362
+  },
+  {
+   "district": "Çukurca",
+   "name": "Doğa Eczanesi",
+   "address": "YEŞİLÇEŞME MAH.CUMHURİYET CAD.NO:117/2",
+   "phone": "05447884036",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.247561,
+   "lng": 43.610652
   },
   {
    "district": "Şemdinli",
-   "name": "Nehr-i Eczanesi",
-   "address": "KARŞIYAKA MAH. CUMHURİYET CADDESİ NO:153/B",
-   "phone": "04384113041",
+   "name": "Şemdinli Eczanesi",
+   "address": "Karşıyaka Mah. Çevreyolu Cad.No:5/C",
+   "phone": "05461501130",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.309234,
-   "lng": 44.569724
+   "lat": 37.308407,
+   "lng": 44.570159
   },
   {
    "district": "Şemdinli",
-   "name": "Aki Eczanesi",
-   "address": "MERKEZ MAH. VATAN CADDESİ NO:12/A",
-   "phone": "04384613320",
+   "name": "Derecik Eczanesi",
+   "address": "MERKEZ MAH.VATAN CAD.NO:19/A",
+   "phone": "05380443717",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.080915,
-   "lng": 44.310193
+   "lat": 37.080721,
+   "lng": 44.310393
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"
