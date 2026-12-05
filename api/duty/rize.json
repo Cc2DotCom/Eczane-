@@ -1,75 +1,97 @@
 {
  "city": "Rize",
  "code": 53,
- "dutyDay": "2026-12-04",
- "updatedAt": "2026-12-04T14:46:34.838Z",
+ "dutyDay": "2026-12-05",
+ "updatedAt": "2026-12-05T15:34:37.302Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Ardeşen",
-   "name": "Şifa Eczanesi",
-   "address": "MERKEZ MAHALLESİ ATATÜRK CADDESİ NO:177-179/C",
-   "phone": "0464 715 1965",
-   "dutyStart": "2026-12-04T17:30:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Pera Eczanesi",
+   "address": "FIRTINA MAHALLESİ MEDİNE SOKAK NO:21B",
+   "phone": "0464 715 2112",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 41.192474,
-   "lng": 40.99374
+   "lat": 41.186882,
+   "lng": 40.972137
   },
   {
    "district": "Çayeli",
-   "name": "Deva Eczanesi",
-   "address": "YENİPAZAR MAHALLESİ HAYATİ YAZICI MEYDANI NO:5/C",
-   "phone": "0464 533 5533",
-   "dutyStart": "2026-12-04T17:30:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Vefa Eczanesi",
+   "address": "ESKİPAZAR MAH. 9 MART CAD. KAZMAZ APT.NO:81E",
+   "phone": "0464 532 1376",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 41.088432,
-   "lng": 40.72464
+   "lat": 41.085804,
+   "lng": 40.722324
   },
   {
    "district": "Fındıklı",
-   "name": "Deniz Eczanesi",
-   "address": "SAHİL MAHALLESİ 34. CADDE NO:162A",
-   "phone": "0464 511 5305",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Findikli Eczanesi",
+   "address": "MERKEZ MAH. 2. CAD. NO: 56/A",
+   "phone": "4 645 113 189_",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 41.267143,
-   "lng": 41.136467
+   "lat": 41.271553,
+   "lng": 41.141197
   },
   {
    "district": "Merkez",
-   "name": "Deniz Eczanesi",
-   "address": "PİRİÇELEBİ MAHALLESİ YENİ BELEDİYE BİNASI ALTI MERKEZ/RİZE",
-   "phone": "0464 217 4025",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Fatih Eczanesi",
+   "address": "ATATÜRK CADDESİ NO:212/A",
+   "phone": "0464 212 1048",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 41.026478,
-   "lng": 40.517494
+   "lat": 41.028023,
+   "lng": 40.513863
   },
   {
    "district": "Merkez",
-   "name": "Fakülte Eczanesi",
-   "address": "İSLAMPAŞA MAHALLESİ 2 NOLU ŞEHİTLER CADDESİ 41/H MERKEZ/RİZE",
-   "phone": "0464 214 7538",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Gülbahar Eczanesi",
+   "address": "GÜLBAHAR MAHALLESİ ŞEHİT OKTAY TÜRÜT SOKAK 9/B",
+   "phone": "0464 253 0717",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 41.039097,
-   "lng": 40.573193
+   "lat": 41.02536,
+   "lng": 40.541603
+  },
+  {
+   "district": "Merkez",
+   "name": "Önce Sağlık Eczanesi",
+   "address": "PİRİÇELEBİ MAH. ATATÜRK CADDESİ NO:272",
+   "phone": "0464 223 4749",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-05T18:00:00+03:00",
+   "approved": true,
+   "lat": 41.025841,
+   "lng": 40.51564
+  },
+  {
+   "district": "Merkez",
+   "name": "Yeni Eczanesi",
+   "address": "ÇARŞI MAH. ATATÜRK CADDESİ NO:293/A RİZE",
+   "phone": "0464 217 2559",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-05T18:00:00+03:00",
+   "approved": true,
+   "lat": 41.024712,
+   "lng": 40.519184
   },
   {
    "district": "Pazar",
-   "name": "Yaşa Eczanesi",
-   "address": "Pazar Mahallesi Prof.Dr. Mehmet HABERAL Caddesi No: 26",
-   "phone": "0464 612 1333",
-   "dutyStart": "2026-12-04T17:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Kaçkar Eczanesi",
+   "address": "HAMİDİYE MAH. KARADENİZ CAD. KAÇKAR SOK. NO:40/C",
+   "phone": "0464 623 5545",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 41.180775,
-   "lng": 40.886787
+   "lat": 41.179176,
+   "lng": 40.944351
   }
  ]
 }

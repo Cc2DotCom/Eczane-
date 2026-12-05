@@ -1,31 +1,42 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-04",
- "updatedAt": "2026-12-04T14:47:07.042Z",
+ "dutyDay": "2026-12-05",
+ "updatedAt": "2026-12-05T15:35:04.876Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Lavanta Eczanesi",
-   "address": "Latifiye Mah. İnönü Cad. Dış Kapı No:20",
-   "phone": "0532 281 1265",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T10:00:00+03:00",
+   "name": "Büyük Eczanesi",
+   "address": "KIŞLA MAH. EMNİYET CAD. DIŞ KAPI NO:1 DÜKKAN NO:19",
+   "phone": "0531 946 2394",
+   "dutyStart": "2026-12-05T13:00:00+03:00",
+   "dutyEnd": "2026-12-06T10:00:00+03:00",
    "approved": true,
-   "lat": 39.028362,
-   "lng": 43.358398
+   "lat": 39.027843,
+   "lng": 43.361137
+  },
+  {
+   "district": "Erciş",
+   "name": "Hekimoğlu Eczanesi",
+   "address": "VANYOLU MAH. KARA YUSUF BEY BULVARI DIŞKAPI NO:102F",
+   "phone": "0539 893 4206",
+   "dutyStart": "2026-12-05T13:00:00+03:00",
+   "dutyEnd": "2026-12-06T10:00:00+03:00",
+   "approved": true,
+   "lat": 39.024395,
+   "lng": 43.369846
   },
   {
    "district": "Muradiye",
-   "name": "Yuva Eczanesi",
-   "address": "Yenişehir Mah. 117. Sok. 7-9A",
-   "phone": "0536 784 2330",
-   "dutyStart": "2026-12-04T17:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Yildiz Eczanesi",
+   "address": "Van İli Muradiye İlçe Yenişehir Mah. 117. Sok. Kapı No:5A",
+   "phone": "0541 882 2102",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 38.989006,
-   "lng": 43.760014
+   "lat": 38.989029,
+   "lng": 43.759991
   }
  ]
 }

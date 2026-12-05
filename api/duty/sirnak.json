@@ -1,64 +1,64 @@
 {
  "city": "Şırnak",
  "code": 73,
- "dutyDay": "2026-12-04",
- "updatedAt": "2026-12-04T14:47:26.144Z",
+ "dutyDay": "2026-12-05",
+ "updatedAt": "2026-12-05T15:35:22.178Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Beytüşşebap",
-   "name": "Foria Eczanesi",
-   "address": "ELKİ MAHALLE, 5.CADDE NO:11/B",
-   "phone": "0539 430 9956",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Semih Eczanesi",
+   "address": "Elki Mahallesi 5. Cadde No:41/B",
+   "phone": "0486 311 2145",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 37.570683,
-   "lng": 43.164711
+   "lat": 37.570911,
+   "lng": 43.167679
   },
   {
    "district": "Cizre",
-   "name": "Med Eczanesi",
-   "address": "NUR MAHALLESİ İDİL CADDESİ AŞUT SOKAK NO: 2",
-   "phone": "0486 616 7028",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Aras Eczanesi",
+   "address": "Konak Mah. Şırnak Cad. No: 47/1",
+   "phone": "0486 616 8999",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 37.333691,
-   "lng": 42.185036
+   "lat": 37.335934,
+   "lng": 42.197285
   },
   {
    "district": "İdil",
-   "name": "Nas Eczanesi",
-   "address": "Aşağı Mahalle 235. Sokak No:6",
-   "phone": "0541 280 5342",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Ocak Eczanesi",
+   "address": "Yukarı Mahalle Hükümet Caddesi No: 101/C İdil/ŞIRNAK",
+   "phone": "0535 954 5079",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 37.340092,
-   "lng": 41.897606
+   "lat": 37.339718,
+   "lng": 41.89716
   },
   {
    "district": "Merkez",
-   "name": "Şehrinuh Eczanesi",
-   "address": "Bahçelievler Mahallesi Nucan Caddesi No:1/D",
-   "phone": "0486 216 7543",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Şırnak Eczanesi",
+   "address": "Cumhuriyet Mahallesi 508. Sokak AB105 Blok No:4/C",
+   "phone": "0541 832 6850",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 37.51828,
-   "lng": 42.444344
+   "lat": 37.523785,
+   "lng": 42.45821
   },
   {
    "district": "Uludere",
-   "name": "Deniz Eczanesi",
-   "address": "Yeşilyuva Mah. Vatan Cad. No:13/A",
-   "phone": "0486 351 2122",
-   "dutyStart": "2026-12-04T18:00:00+03:00",
-   "dutyEnd": "2026-12-05T08:00:00+03:00",
+   "name": "Aslan Eczanesi",
+   "address": "YEŞİLYOVA MAHALLESİ VATAN CADDESİ NO:10/D ULUDERE/ŞIRNAK",
+   "phone": "0486 351 3030",
+   "dutyStart": "2026-12-05T08:00:00+03:00",
+   "dutyEnd": "2026-12-06T08:00:00+03:00",
    "approved": true,
-   "lat": 37.446743,
-   "lng": 42.844856
+   "lat": 37.446953,
+   "lng": 42.845585
   }
  ]
 }

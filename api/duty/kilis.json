@@ -1,15 +1,26 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-04",
- "updatedAt": "2026-12-04T23:18:18.796Z",
+ "dutyDay": "2026-12-05",
+ "updatedAt": "2026-12-05T15:35:36.287Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Korkut Eczanesi",
-   "address": "Fatih Sultan Mehmet Mahallesi Özkaya Caddesi No:4/A-B",
-   "phone": "03488031282",
+   "name": "Belgin Eczanesi",
+   "address": "KARTALBEY MAH.MUSTAFA BAYTAZ CAD. NO: 27/A (KİLİS LİSESİ CİVARI)",
+   "phone": "03488132741",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Kayasöken Eczanesi",
+   "address": "Yavuz Sultan Selim mh.Taştepe 1 sokak No:5/A Ziraat odası yanı (Eski Sanayi)",
+   "phone": "05058077779",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

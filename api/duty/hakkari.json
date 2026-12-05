@@ -1,64 +1,75 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-04",
- "updatedAt": "2026-12-04T23:17:51.619Z",
+ "dutyDay": "2026-12-05",
+ "updatedAt": "2026-12-05T15:33:20.283Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Beyaz Eczanesi",
-   "address": "DAĞGÖL MAH.RECEP TAYİP ERDOĞAN BULVARI MUSA PALA BLOK NO:22C/1",
-   "phone": "05411153972",
+   "name": "Furkan Eczanesi",
+   "address": "PEHLİVAN MAH.ÇÖLEMERİK CAD.NO:20/D",
+   "phone": "04385020099",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.573517,
-   "lng": 43.734631
+   "lat": 37.576207,
+   "lng": 43.73184
   },
   {
    "district": "Yüksekova",
-   "name": "Dilan Eczanesi",
-   "address": "GÜNGÖR MAH.ANAFARTALAR CAD.NO:12",
-   "phone": "04383330669",
+   "name": "Furkan Eczanesi",
+   "address": "İPEK YOLU CADDESİ HALK BANKASI YANI NO;175/C",
+   "phone": "04385020747",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.570471,
-   "lng": 44.282629
+   "lat": 37.572318,
+   "lng": 44.280452
   },
   {
    "district": "Yüksekova",
-   "name": "Şalvacı Eczanesi",
-   "address": "YENİ MAH.DAĞLICA CAD.NO:48/C",
-   "phone": "04383510022",
+   "name": "Gül Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:309/A",
+   "phone": "05555412930",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.560045,
-   "lng": 44.270362
+   "lat": 37.567986,
+   "lng": 44.229729
+  },
+  {
+   "district": "Çukurca",
+   "name": "Çukurca Eczanesi",
+   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
+   "phone": "4385112666",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.247182,
+   "lng": 43.613637
   },
   {
    "district": "Şemdinli",
-   "name": "Şemdinli Eczanesi",
-   "address": "Karşıyaka Mah. Çevreyolu Cad.No:5/C",
-   "phone": "05461501130",
+   "name": "Yaşam Eczanesi",
+   "address": "Yeni Mah.Cumhuriyet Cad.No:70/B",
+   "phone": "04384113357",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.308407,
-   "lng": 44.570159
+   "lat": 37.307227,
+   "lng": 44.572463
   },
   {
    "district": "Şemdinli",
-   "name": "Derecik Eczanesi",
-   "address": "MERKEZ MAH.VATAN CAD.NO:19/A",
-   "phone": "05380443717",
+   "name": "Aki Eczanesi",
+   "address": "MERKEZ MAH. VATAN CADDESİ NO:12/A",
+   "phone": "04384613320",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.080721,
-   "lng": 44.310393
+   "lat": 37.080915,
+   "lng": 44.310193
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"
