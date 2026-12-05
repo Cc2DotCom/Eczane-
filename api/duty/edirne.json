@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-05",
- "updatedAt": "2026-12-05T17:55:16.503Z",
+ "updatedAt": "2026-12-05T21:17:52.342Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -26,17 +26,6 @@
    "approved": true,
    "lat": 41.656973,
    "lng": 26.598928
-  },
-  {
-   "district": "Merkez",
-   "name": "Rukiye Kantar Eczanesi",
-   "address": "ŞÜKRÜPAŞA MAH. PROF. ÖMER LÜTFÜ BERKAN CAD. NO:1 EDİRNE",
-   "phone": "02842134647",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.673327,
-   "lng": 26.584532
   },
   {
    "district": "Enez",

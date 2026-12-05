@@ -2,20 +2,9 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-05",
- "updatedAt": "2026-12-05T17:55:43.044Z",
+ "updatedAt": "2026-12-05T21:18:19.871Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Özşifa Eczanesi",
-   "address": "HALFETİN MAH. AKPINAR, İBRAHİM PERK CAMİİ CİVARI, HEDİYELİK KAYISI SATILAN BÖLGE CİVARI",
-   "phone": "05538690146",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.4879562,
-   "lng": 37.2934941
-  },
   {
    "district": "Merkez",
    "name": "Kernek Eczanesi",
@@ -26,6 +15,17 @@
    "approved": true,
    "lat": 38.343527,
    "lng": 38.3229385
+  },
+  {
+   "district": "Merkez",
+   "name": "Özşifa Eczanesi",
+   "address": "HALFETİN MAH. AKPINAR, İBRAHİM PERK CAMİİ CİVARI, HEDİYELİK KAYISI SATILAN BÖLGE CİVARI",
+   "phone": "05538690146",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.4879562,
+   "lng": 37.2934941
   },
   {
    "district": "Merkez",
