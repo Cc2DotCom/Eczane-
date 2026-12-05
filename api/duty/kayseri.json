@@ -2,9 +2,42 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-05",
- "updatedAt": "2026-12-05T15:33:52.303Z",
+ "updatedAt": "2026-12-05T17:55:30.354Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
+  {
+   "district": "Kocasinan",
+   "name": "Demir Eczanesi",
+   "address": "Erkilet Camikebir Mah. Mehmet Tarman Cad. 7/A",
+   "phone": "03523360126",
+   "dutyStart": "2026-12-05T08:30:00+03:00",
+   "dutyEnd": "2026-12-06T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.780912,
+   "lng": 35.454347
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Sihhat Eczanesi",
+   "address": "SANAYI MAH. ÇIMEN SOK. NO: 40/A",
+   "phone": "03523363848",
+   "dutyStart": "2026-12-05T08:30:00+03:00",
+   "dutyEnd": "2026-12-06T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.726057,
+   "lng": 35.479403
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Vitamin Eczanesi",
+   "address": "Gevhernesibe Mah. Gök Geçidi No: 13",
+   "phone": "03522316383",
+   "dutyStart": "2026-12-05T08:30:00+03:00",
+   "dutyEnd": "2026-12-06T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.725206,
+   "lng": 35.481169
+  },
   {
    "district": "Melikgazi",
    "name": "Örten Eczanesi",
@@ -15,6 +48,17 @@
    "approved": true,
    "lat": 38.785728,
    "lng": 35.613504
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Denizyıldızı Eczanesi",
+   "address": "ŞEKER MAH. MUHSİN YAZICIOĞLU BULVARI NO:74/H",
+   "phone": "05369678986",
+   "dutyStart": "2026-12-05T08:30:00+03:00",
+   "dutyEnd": "2026-12-06T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.770595,
+   "lng": 35.413178
   },
   {
    "district": "Melikgazi",
@@ -39,59 +83,37 @@
    "lng": 35.604299
   },
   {
-   "district": "Kocasinan",
-   "name": "Demir Eczanesi",
-   "address": "Erkilet Camikebir Mah. Mehmet Tarman Cad. 7/A",
-   "phone": "03523360126",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.780912,
-   "lng": 35.454347
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Vitamin Eczanesi",
-   "address": "Gevhernesibe Mah. Gök Geçidi No: 13",
-   "phone": "03522316383",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.725206,
-   "lng": 35.481169
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Denizyıldızı Eczanesi",
-   "address": "ŞEKER MAH. MUHSİN YAZICIOĞLU BULVARI NO:74/H",
-   "phone": "05369678986",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.770595,
-   "lng": 35.413178
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Sihhat Eczanesi",
-   "address": "SANAYI MAH. ÇIMEN SOK. NO: 40/A",
-   "phone": "03523363848",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.726057,
-   "lng": 35.479403
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Aydinlikevler Eczanesi",
-   "address": "HÜRRİYET MAH. GÜLSEREN SK. 14/A",
-   "phone": "03522374694",
+   "district": "Talas",
+   "name": "Melikşah Eczanesi",
+   "address": "BAHÇELİEVLER MAH. ARMAĞAN SOK. NO:18/A",
+   "phone": "03524310088",
    "dutyStart": "2026-12-05T08:30:00+03:00",
    "dutyEnd": "2026-12-06T01:00:00+03:00",
    "approved": true,
-   "lat": 38.71566,
-   "lng": 35.466087
+   "lat": 38.685542,
+   "lng": 35.545428
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Bal Eczanesi",
+   "address": "Gültepe Mh. Köşk Caddesi 25/A",
+   "phone": "03525028838",
+   "dutyStart": "2026-12-05T08:30:00+03:00",
+   "dutyEnd": "2026-12-06T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.71763,
+   "lng": 35.5074
+  },
+  {
+   "district": "Talas",
+   "name": "Tolgacan Eczanesi",
+   "address": "Mevlana Mah. Karasu Cad. No:17/1a",
+   "phone": "03523338555",
+   "dutyStart": "2026-12-05T08:30:00+03:00",
+   "dutyEnd": "2026-12-06T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.712221,
+   "lng": 35.5589
   },
   {
    "district": "Melikgazi",
@@ -106,6 +128,17 @@
   },
   {
    "district": "Melikgazi",
+   "name": "Yeni Hilal Eczanesi",
+   "address": "OSMANLI MAH. EDIP GEÇIDI 11/B",
+   "phone": "03523470102",
+   "dutyStart": "2026-12-05T08:30:00+03:00",
+   "dutyEnd": "2026-12-06T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.689571,
+   "lng": 35.475777
+  },
+  {
+   "district": "Melikgazi",
    "name": "Elem Eczanesi",
    "address": "OSMAN KAVUNCU MH. 1020 SK. NO:39/E",
    "phone": "03523305454",
@@ -114,28 +147,6 @@
    "approved": true,
    "lat": 38.728772,
    "lng": 35.446059
-  },
-  {
-   "district": "Talas",
-   "name": "Melikşah Eczanesi",
-   "address": "BAHÇELİEVLER MAH. ARMAĞAN SOK. NO:18/A",
-   "phone": "03524310088",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.685542,
-   "lng": 35.545428
-  },
-  {
-   "district": "Talas",
-   "name": "Tolgacan Eczanesi",
-   "address": "Mevlana Mah. Karasu Cad. No:17/1a",
-   "phone": "03523338555",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.712221,
-   "lng": 35.5589
   },
   {
    "district": "Kocasinan",
@@ -150,17 +161,6 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Yeni Hilal Eczanesi",
-   "address": "OSMANLI MAH. EDIP GEÇIDI 11/B",
-   "phone": "03523470102",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.689571,
-   "lng": 35.475777
-  },
-  {
-   "district": "Melikgazi",
    "name": "İlhan Eczanesi",
    "address": "Yıldırım Beyazıt Mahallesi Sunay Sokak 13/B Yıldırım Beyazıt Sağlık Ocağı Yanı",
    "phone": "03522323230",
@@ -172,14 +172,14 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Bal Eczanesi",
-   "address": "Gültepe Mh. Köşk Caddesi 25/A",
-   "phone": "03525028838",
+   "name": "Aydinlikevler Eczanesi",
+   "address": "HÜRRİYET MAH. GÜLSEREN SK. 14/A",
+   "phone": "03522374694",
    "dutyStart": "2026-12-05T08:30:00+03:00",
    "dutyEnd": "2026-12-06T01:00:00+03:00",
    "approved": true,
-   "lat": 38.71763,
-   "lng": 35.5074
+   "lat": 38.71566,
+   "lng": 35.466087
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
