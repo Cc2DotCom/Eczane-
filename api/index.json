@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:38:08.392Z",
+ "generatedAt": "2026-12-06T17:50:54.408Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -22,8 +22,8 @@
    "city": "Afyonkarahisar",
    "slug": "afyonkarahisar",
    "code": 3,
-   "dutyDay": "2026-12-05",
-   "updatedAt": "2026-12-05T15:31:34.215Z",
+   "dutyDay": "2026-12-06",
+   "updatedAt": "2026-12-06T17:49:48.145Z",
    "count": 15
   },
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:34:39.026Z",
+   "updatedAt": "2026-12-06T17:49:51.846Z",
    "count": 9
   },
   {
@@ -71,7 +71,7 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:34:43.835Z",
+   "updatedAt": "2026-12-06T17:49:56.930Z",
    "count": 33
   },
   {
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:35:04.716Z",
+   "updatedAt": "2026-12-06T17:50:09.895Z",
    "count": 0
   },
   {
@@ -175,7 +175,7 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:35:23.251Z",
+   "updatedAt": "2026-12-06T17:50:13.587Z",
    "count": 11
   },
   {
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:35:37.504Z",
+   "updatedAt": "2026-12-06T17:50:18.348Z",
    "count": 16
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:35:51.857Z",
+   "updatedAt": "2026-12-06T17:50:23.309Z",
    "count": 5
   },
   {
@@ -303,7 +303,7 @@
    "slug": "kayseri",
    "code": 38,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:36:24.686Z",
+   "updatedAt": "2026-12-06T17:50:28.446Z",
    "count": 14
   },
   {
@@ -319,7 +319,7 @@
    "slug": "kirsehir",
    "code": 40,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:36:31.023Z",
+   "updatedAt": "2026-12-06T17:50:33.357Z",
    "count": 4
   },
   {
@@ -335,7 +335,7 @@
    "slug": "konya",
    "code": 42,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:36:38.041Z",
+   "updatedAt": "2026-12-06T17:50:38.238Z",
    "count": 0
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:36:43.416Z",
+   "updatedAt": "2026-12-06T17:50:41.977Z",
    "count": 5
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:37:00.479Z",
+   "updatedAt": "2026-12-06T17:50:46.968Z",
    "count": 7
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-06",
-   "updatedAt": "2026-12-06T15:38:01.926Z",
+   "updatedAt": "2026-12-06T17:50:52.003Z",
    "count": 2
   },
   {
