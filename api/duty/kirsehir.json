@@ -1,42 +1,42 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-05",
- "updatedAt": "2026-12-05T22:43:39.093Z",
+ "dutyDay": "2026-12-06",
+ "updatedAt": "2026-12-06T15:36:31.023Z",
  "source": "Aksaray-Kırşehir Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Polat Eczanesi",
-   "address": "diş hastanesi civarı Aşıkpaşa Mah. Zübeyde Hanım Cad. No: 8 / 8",
-   "phone": "03862125353",
+   "name": "Begüm Eczanesi",
+   "address": "VAKIFBANK YANI Medrese Mah. Melih Gazi Cad. Turan İş Hanı No:12/A",
+   "phone": "03862144008",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.155835,
-   "lng": 34.159819
+   "lat": 39.144523,
+   "lng": 34.16204
   },
   {
    "district": "Merkez",
-   "name": "Yasemin Aslan Eczanesi",
-   "address": "DİŞ HASTANESİ KARŞISI AHİ EVRAN MAH.ZÜBEYDE HANIM CAD.GÜNDÜZ APT.ALTI NO:5/A DİŞ HASTANESİ KARŞISI",
-   "phone": "05452139567",
+   "name": "Terme Eczanesi",
+   "address": "terme cad.hukukcular apt altı YENICE MAH.TERME CAD.HUKUKCULAR APT.NO:14",
+   "phone": "3862123618",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.156127,
-   "lng": 34.159385
+   "lat": 39.142707,
+   "lng": 34.159828
   },
   {
    "district": "Kaman",
-   "name": "Erdem Eczanesi",
-   "address": "YENI MAH.25 ARALIK CAD. NO :2 KAMAN",
-   "phone": "3867122173",
+   "name": "Berk Eczanesi",
+   "address": "25 ARALIK CAD.NO :28 KAMAN",
+   "phone": "3867122784",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.359566,
-   "lng": 33.723219
+   "lat": 39.359727,
+   "lng": 33.723424
   },
   {
    "district": "Mucur",

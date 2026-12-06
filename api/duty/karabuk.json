@@ -1,8 +1,8 @@
 {
  "city": "Karabük",
  "code": 78,
- "dutyDay": "2026-12-05",
- "updatedAt": "2026-12-05T15:35:32.336Z",
+ "dutyDay": "2026-12-06",
+ "updatedAt": "2026-12-06T15:37:58.383Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,8 +10,8 @@
    "name": "Tuğba Eczanesi",
    "address": "CANDAROĞULLARI MAH. HÜKÜMET CAD. NO: 71/B",
    "phone": "0370 461 2427",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
+   "dutyStart": "2026-12-06T08:30:00+03:00",
+   "dutyEnd": "2026-12-07T08:30:00+03:00",
    "approved": true,
    "lat": 41.423122,
    "lng": 32.956795
@@ -21,66 +21,55 @@
    "name": "Şifa Eczanesi",
    "address": "MERKEZ MAH. İNÖNÜ CAD. NO: 39/F",
    "phone": "0370 818 3500",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:00:00+03:00",
+   "dutyStart": "2026-12-06T08:30:00+03:00",
+   "dutyEnd": "2026-12-07T08:00:00+03:00",
    "approved": true,
    "lat": 40.943871,
    "lng": 32.529564
   },
   {
    "district": "Merkez",
-   "name": "Ayşe Abla Eczanesi",
-   "address": "ŞİRİNEVLER MAH. ALPARSLAN CAD. NO: 2/D",
-   "phone": "0370 413 2719",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
+   "name": "Beşbinevler Eczanesi",
+   "address": "75.Yıl Mahallesi 70.Sokak No:33-33/A",
+   "phone": "0370 433 1527",
+   "dutyStart": "2026-12-06T08:30:00+03:00",
+   "dutyEnd": "2026-12-07T08:30:00+03:00",
    "approved": true,
-   "lat": 41.208687,
-   "lng": 32.620205
+   "lat": 41.233738,
+   "lng": 32.662861
   },
   {
    "district": "Merkez",
-   "name": "Üniversite Eczanesi",
-   "address": "Üniversite Mah. Efsa Nur Sok. B Blok Apt. No: 1-BA",
-   "phone": "0370 433 2726",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
+   "name": "Bulut Eczanesi",
+   "address": "YEŞİL MAH. TAŞKENT CAD. NO: 78/A",
+   "phone": "0370 415 5520",
+   "dutyStart": "2026-12-06T08:30:00+03:00",
+   "dutyEnd": "2026-12-07T08:30:00+03:00",
    "approved": true,
-   "lat": 41.218323,
-   "lng": 32.648335
-  },
-  {
-   "district": "Merkez",
-   "name": "Vatan Eczanesi",
-   "address": "BAYIR MAH.FEVZİ ÇAKMAK CAD. ACAR İŞ HANI NO:4/A",
-   "phone": "0370 413 0041",
-   "dutyStart": "2026-12-05T08:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.197323,
-   "lng": 32.612175
+   "lat": 41.206188,
+   "lng": 32.626637
   },
   {
    "district": "Safranbolu",
-   "name": "Sena Eczanesi",
-   "address": "ATATÜRK MAH. AKTER SOK. NO:1-1",
-   "phone": "0370 725 3292",
-   "dutyStart": "2026-12-05T08:00:00+03:00",
-   "dutyEnd": "2026-12-06T08:00:00+03:00",
+   "name": "Huzur Eczanesi",
+   "address": "ATATÜRK MAH.SAĞLIK SOK.NO:35 / A /Safranbolu",
+   "phone": "0370 712 6611",
+   "dutyStart": "2026-12-06T08:00:00+03:00",
+   "dutyEnd": "2026-12-07T08:00:00+03:00",
    "approved": true,
-   "lat": 41.251789,
-   "lng": 32.683537
+   "lat": 41.25285,
+   "lng": 32.684078
   },
   {
    "district": "Yenice",
-   "name": "Deniz Eczanesi",
-   "address": "MERKEZ MAH.BÜLENT ECEVİT CAD.NO:6/A",
-   "phone": "0370 766 4200",
-   "dutyStart": "2026-12-05T18:30:00+03:00",
-   "dutyEnd": "2026-12-06T08:30:00+03:00",
+   "name": "Yeni Zümrüt Eczanesi",
+   "address": "İsmetpaşa Mah. Doruk Sok. No:6/B",
+   "phone": "0370 766 4500",
+   "dutyStart": "2026-12-06T18:30:00+03:00",
+   "dutyEnd": "2026-12-07T08:30:00+03:00",
    "approved": true,
-   "lat": 41.20002,
-   "lng": 32.329491
+   "lat": 41.209469,
+   "lng": 32.305531
   }
  ]
 }

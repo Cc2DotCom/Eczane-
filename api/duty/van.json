@@ -1,42 +1,42 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-05",
- "updatedAt": "2026-12-05T15:35:04.876Z",
+ "dutyDay": "2026-12-06",
+ "updatedAt": "2026-12-06T15:37:32.122Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Büyük Eczanesi",
-   "address": "KIŞLA MAH. EMNİYET CAD. DIŞ KAPI NO:1 DÜKKAN NO:19",
-   "phone": "0531 946 2394",
-   "dutyStart": "2026-12-05T13:00:00+03:00",
-   "dutyEnd": "2026-12-06T10:00:00+03:00",
+   "name": "Defne Eczanesi",
+   "address": "Vanyolu Mah. Kara Yusuf Bey Bulvarı Dış Kapı No:140B",
+   "phone": "0541 792 8497",
+   "dutyStart": "2026-12-06T10:00:00+03:00",
+   "dutyEnd": "2026-12-07T10:00:00+03:00",
    "approved": true,
-   "lat": 39.027843,
-   "lng": 43.361137
+   "lat": 39.027008,
+   "lng": 43.364048
   },
   {
    "district": "Erciş",
-   "name": "Hekimoğlu Eczanesi",
-   "address": "VANYOLU MAH. KARA YUSUF BEY BULVARI DIŞKAPI NO:102F",
-   "phone": "0539 893 4206",
-   "dutyStart": "2026-12-05T13:00:00+03:00",
-   "dutyEnd": "2026-12-06T10:00:00+03:00",
+   "name": "Gürbüz Eczanesi",
+   "address": "KIŞLA MAH. ÇINARLI CAD. NO: 95 /2",
+   "phone": "0531 469 4668",
+   "dutyStart": "2026-12-06T10:00:00+03:00",
+   "dutyEnd": "2026-12-07T10:00:00+03:00",
    "approved": true,
-   "lat": 39.024395,
-   "lng": 43.369846
+   "lat": 39.01717,
+   "lng": 43.352261
   },
   {
    "district": "Muradiye",
-   "name": "Yildiz Eczanesi",
-   "address": "Van İli Muradiye İlçe Yenişehir Mah. 117. Sok. Kapı No:5A",
-   "phone": "0541 882 2102",
-   "dutyStart": "2026-12-05T08:00:00+03:00",
-   "dutyEnd": "2026-12-06T08:00:00+03:00",
+   "name": "Ebrar Eczanesi",
+   "address": "Yenişehir Mah. Hastane Cad. No:10E Muradiye/VAN",
+   "phone": "0546 403 3469",
+   "dutyStart": "2026-12-06T08:00:00+03:00",
+   "dutyEnd": "2026-12-07T17:00:00+03:00",
    "approved": true,
-   "lat": 38.989029,
-   "lng": 43.759991
+   "lat": 38.99007,
+   "lng": 43.760475
   }
  ]
 }
