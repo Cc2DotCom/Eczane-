@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-06",
- "updatedAt": "2026-12-06T17:50:13.587Z",
+ "updatedAt": "2026-12-06T21:18:34.338Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -26,17 +26,6 @@
    "approved": true,
    "lat": 41.676061,
    "lng": 26.556455
-  },
-  {
-   "district": "Merkez",
-   "name": "Hatipoğlu Eczanesi",
-   "address": "ABDURAHMAN MAH. UZUNKALDIRIM CAD. NO:23",
-   "phone": "02842138822",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.669969,
-   "lng": 26.563391
   },
   {
    "district": "Enez",

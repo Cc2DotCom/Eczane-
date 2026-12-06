@@ -2,20 +2,9 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-06",
- "updatedAt": "2026-12-06T17:50:28.446Z",
+ "updatedAt": "2026-12-06T21:18:49.903Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Melikgazi",
-   "name": "Kiraz Eczanesi",
-   "address": "YEŞİLYURT MAH. ŞEHİT JANDARMA ONBAŞI HAKAN TÜRK CAD. NO:105/C",
-   "phone": "03525133196",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.791695,
-   "lng": 35.61981
-  },
   {
    "district": "Kocasinan",
    "name": "Boduroğlu Eczanesi",
@@ -26,28 +15,6 @@
    "approved": true,
    "lat": 38.723032,
    "lng": 35.479729
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Beyza Eczanesi",
-   "address": "ŞEKER MAH. MUHSİN YAZICIOĞLU BULV. NO:72/C",
-   "phone": "03525037370",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.769666,
-   "lng": 35.413194
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Tekiner Eczanesi",
-   "address": "Hunat Mah. Nuh Mehmet Baldöktü Sk. 5/C",
-   "phone": "03522326607",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.716959,
-   "lng": 35.49566
   },
   {
    "district": "Kocasinan",
@@ -62,36 +29,36 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Çalışkan Eczanesi",
-   "address": "Danişment Gazi Mah. Reşadiye Cad. No: 30/C",
-   "phone": "03522211543",
+   "name": "Tekiner Eczanesi",
+   "address": "Hunat Mah. Nuh Mehmet Baldöktü Sk. 5/C",
+   "phone": "03522326607",
    "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T01:00:00+03:00",
+   "dutyEnd": "2026-12-07T08:30:00+03:00",
    "approved": true,
-   "lat": 38.675406,
-   "lng": 35.474616
+   "lat": 38.716959,
+   "lng": 35.49566
   },
   {
    "district": "Melikgazi",
-   "name": "Balim Eczanesi",
-   "address": "SAKARYA MAH.DOĞANYURT CAD. 26/1",
-   "phone": "",
+   "name": "Kiraz Eczanesi",
+   "address": "YEŞİLYURT MAH. ŞEHİT JANDARMA ONBAŞI HAKAN TÜRK CAD. NO:105/C",
+   "phone": "03525133196",
    "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T01:00:00+03:00",
+   "dutyEnd": "2026-12-07T08:30:00+03:00",
    "approved": true,
-   "lat": 38.736048,
-   "lng": 35.409069
+   "lat": 38.791695,
+   "lng": 35.61981
   },
   {
-   "district": "Melikgazi",
-   "name": "Elibüyük Eczanesi",
-   "address": "Kılıçaslan Mahallesi, Yahya Kemal Caddesi, 4",
-   "phone": "03523413535",
+   "district": "Kocasinan",
+   "name": "Beyza Eczanesi",
+   "address": "ŞEKER MAH. MUHSİN YAZICIOĞLU BULV. NO:72/C",
+   "phone": "03525037370",
    "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T01:00:00+03:00",
+   "dutyEnd": "2026-12-07T08:30:00+03:00",
    "approved": true,
-   "lat": 38.72527,
-   "lng": 35.503223
+   "lat": 38.769666,
+   "lng": 35.413194
   },
   {
    "district": "Kocasinan",
@@ -106,14 +73,47 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Hilal Eczanesi",
-   "address": "KEMERALTI MAH.NAZIMBEY CAD.NO:62/C",
-   "phone": "03523200884",
+   "name": "Elibüyük Eczanesi",
+   "address": "Kılıçaslan Mahallesi, Yahya Kemal Caddesi, 4",
+   "phone": "03523413535",
    "dutyStart": "2026-12-06T08:30:00+03:00",
    "dutyEnd": "2026-12-07T01:00:00+03:00",
    "approved": true,
-   "lat": 38.715676,
-   "lng": 35.477331
+   "lat": 38.72527,
+   "lng": 35.503223
+  },
+  {
+   "district": "Talas",
+   "name": "Meltem Eczanesi",
+   "address": "YENI DOGAN MAH.TIMUÇIN CAD. N0:6/E",
+   "phone": "3524376720",
+   "dutyStart": "2026-12-06T08:30:00+03:00",
+   "dutyEnd": "2026-12-07T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.696708,
+   "lng": 35.545298
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Çalışkan Eczanesi",
+   "address": "Danişment Gazi Mah. Reşadiye Cad. No: 30/C",
+   "phone": "03522211543",
+   "dutyStart": "2026-12-06T08:30:00+03:00",
+   "dutyEnd": "2026-12-07T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.675406,
+   "lng": 35.474616
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Miraç Eczanesi",
+   "address": "KÖSK MAH. TUNCA SOKAK N0:12/A",
+   "phone": "03522373750",
+   "dutyStart": "2026-12-06T08:30:00+03:00",
+   "dutyEnd": "2026-12-07T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.72359,
+   "lng": 35.517745
   },
   {
    "district": "Melikgazi",
@@ -128,14 +128,25 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Miraç Eczanesi",
-   "address": "KÖSK MAH. TUNCA SOKAK N0:12/A",
-   "phone": "03522373750",
+   "name": "Balim Eczanesi",
+   "address": "SAKARYA MAH.DOĞANYURT CAD. 26/1",
+   "phone": "",
    "dutyStart": "2026-12-06T08:30:00+03:00",
    "dutyEnd": "2026-12-07T01:00:00+03:00",
    "approved": true,
-   "lat": 38.72359,
-   "lng": 35.517745
+   "lat": 38.736048,
+   "lng": 35.409069
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Hilal Eczanesi",
+   "address": "KEMERALTI MAH.NAZIMBEY CAD.NO:62/C",
+   "phone": "03523200884",
+   "dutyStart": "2026-12-06T08:30:00+03:00",
+   "dutyEnd": "2026-12-07T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.715676,
+   "lng": 35.477331
   },
   {
    "district": "Talas",
@@ -147,17 +158,6 @@
    "approved": true,
    "lat": 38.715952,
    "lng": 35.561719
-  },
-  {
-   "district": "Talas",
-   "name": "Meltem Eczanesi",
-   "address": "YENI DOGAN MAH.TIMUÇIN CAD. N0:6/E",
-   "phone": "3524376720",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.696708,
-   "lng": 35.545298
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
