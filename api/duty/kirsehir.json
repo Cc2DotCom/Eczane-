@@ -1,53 +1,53 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-06",
- "updatedAt": "2026-12-06T22:48:47.763Z",
+ "dutyDay": "2026-12-07",
+ "updatedAt": "2026-12-07T19:08:20.573Z",
  "source": "Aksaray-Kırşehir Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Begüm Eczanesi",
-   "address": "VAKIFBANK YANI Medrese Mah. Melih Gazi Cad. Turan İş Hanı No:12/A",
-   "phone": "03862144008",
+   "name": "Merve Eczanesi",
+   "address": "DEVLET HASTANESİ KARŞISI kervansaray mah.2019sok.kaya öz sitesi. KIRŞEHİR DEVLET HASTANESİ KARŞISI",
+   "phone": "03862144640",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.144523,
-   "lng": 34.16204
+   "lat": 39.157033,
+   "lng": 34.163769
   },
   {
    "district": "Merkez",
-   "name": "Terme Eczanesi",
-   "address": "terme cad.hukukcular apt altı YENICE MAH.TERME CAD.HUKUKCULAR APT.NO:14",
-   "phone": "3862123618",
+   "name": "Yaşam Eczanesi",
+   "address": "hastane karşısı Kervansaray Mah. Boztepe Cad. 2019 Sokak Kayaoz Sitesi A Blok No:4/20",
+   "phone": "03862130404",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.142707,
-   "lng": 34.159828
+   "lat": 39.157212,
+   "lng": 34.164095
   },
   {
    "district": "Kaman",
-   "name": "Berk Eczanesi",
-   "address": "25 ARALIK CAD.NO :28 KAMAN",
-   "phone": "3867122784",
+   "name": "Akdeniz Eczanesi",
+   "address": "CUMHURIYET MEYDANI NO:18",
+   "phone": "3867122646",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.359727,
-   "lng": 33.723424
+   "lat": 39.358501,
+   "lng": 33.724271
   },
   {
    "district": "Mucur",
-   "name": "Sifa Eczanesi",
-   "address": "YENICE MAH. ENVERPASA CAD.NO:3/G",
-   "phone": "3868124065",
+   "name": "Saglik Eczanesi",
+   "address": "YENICE MAH. ENVERPASA CAD. NO:5 MUCUR",
+   "phone": "3868124769",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.063197,
-   "lng": 34.376033
+   "lat": 39.063311,
+   "lng": 34.376217
   }
  ],
  "sourceUrl": "https://www.aksarayeo.org.tr/nobetci-eczaneler"
