@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-07T19:07:13.110Z",
+ "updatedAt": "2026-12-07T22:46:50.908Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -26,17 +26,6 @@
    "approved": true,
    "lat": 41.65329,
    "lng": 26.60213
-  },
-  {
-   "district": "Merkez",
-   "name": "Günaydın Eczanesi",
-   "address": "1. MURAT MAH. HAŞİM İŞCAN CAD.MAVİ ELİF SİT. C BLOK NO:1/A",
-   "phone": "02842362244",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.660082,
-   "lng": 26.584427
   },
   {
    "district": "Enez",

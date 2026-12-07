@@ -2,20 +2,9 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-07T19:08:32.569Z",
+ "updatedAt": "2026-12-07T22:47:19.506Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Sezer Eczanesi",
-   "address": "HİDAYET MAH .TAŞTEPE SAĞLIK OCAĞI KARŞISI",
-   "phone": "04223610058",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
   {
    "district": "Merkez",
    "name": "Ahsen Eczanesi",
@@ -26,6 +15,17 @@
    "approved": true,
    "lat": 38.3559349,
    "lng": 38.3351011
+  },
+  {
+   "district": "Merkez",
+   "name": "Sezer Eczanesi",
+   "address": "HİDAYET MAH .TAŞTEPE SAĞLIK OCAĞI KARŞISI",
+   "phone": "04223610058",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Merkez",

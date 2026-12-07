@@ -1,86 +1,86 @@
 {
  "city": "Kırıkkale",
  "code": 71,
- "dutyDay": "2026-12-06",
- "updatedAt": "2026-12-06T15:37:43.109Z",
+ "dutyDay": "2026-12-07",
+ "updatedAt": "2026-12-07T22:47:26.755Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Balışeyh",
-   "name": "Balışeyh Eczanesi",
-   "address": "Yeni Mah. 43. Sok. No:14/B Balışeyh/KIRIKKALE",
-   "phone": "0541 953 2755",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
+   "name": "Feyza Eczanesi",
+   "address": "YENİ MAH. SAMSUN CAD. NO:21/A BALIŞEYH/KIRIKKALE",
+   "phone": "0536 292 6648",
+   "dutyStart": "2026-12-07T18:30:00+03:00",
+   "dutyEnd": "2026-12-08T08:30:00+03:00",
    "approved": true,
-   "lat": 39.916218,
-   "lng": 33.715801
+   "lat": 39.909851,
+   "lng": 33.717113
   },
   {
    "district": "Delice",
-   "name": "Cennet Eczanesi",
-   "address": "CUMHURİYET MAH.ANKARA CAD.NO:34/A DELİCE/KIRIKKALE",
-   "phone": "0318 618 5433",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
+   "name": "Delice Eczanesi",
+   "address": "CUMHURİYET MAH. ATATÜRK BULVARI NO:6/C DELİCE/KIRIKKALE",
+   "phone": "0530 433 2265",
+   "dutyStart": "2026-12-07T18:00:00+03:00",
+   "dutyEnd": "2026-12-07T22:00:00+03:00",
    "approved": true,
-   "lat": 39.943676,
-   "lng": 34.032204
+   "lat": 39.94426,
+   "lng": 34.032265
   },
   {
    "district": "Karakeçili",
-   "name": "Karakeçili Eczanesi",
-   "address": "Fatih Sultan Mehmet Mahallesi Hürriyet Caddesi No:4/A Karakeçili / Kırıkkale",
-   "phone": "0505 681 7381",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
+   "name": "Metin Eczanesi",
+   "address": "KURTULUŞ MAH.İNÖNÜ CAD. NO:1/C KARAKEÇİLİ/KIRIKKALE",
+   "phone": "0318 474 3033",
+   "dutyStart": "2026-12-07T18:30:00+03:00",
+   "dutyEnd": "2026-12-08T08:30:00+03:00",
    "approved": true,
-   "lat": 39.593029,
-   "lng": 33.378559
+   "lat": 39.59354,
+   "lng": 33.378311
   },
   {
    "district": "Keskin",
-   "name": "Sağlam Eczanesi",
-   "address": "Yenice mah. Şehit Gökhun Mete Altunbaş cad. No:9A Keskin/Kırıkkale",
-   "phone": "0553 186 7207",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
+   "name": "Rana Eczanesi",
+   "address": "BOZKURT MAH.MERT SOK:NO:36 KESKİN/KIRIKKALE",
+   "phone": "3 185 153 257_",
+   "dutyStart": "2026-12-07T18:30:00+03:00",
+   "dutyEnd": "2026-12-08T08:30:00+03:00",
    "approved": true,
-   "lat": 39.673332,
-   "lng": 33.616444
+   "lat": 39.67366,
+   "lng": 33.615814
   },
   {
    "district": "Merkez",
-   "name": "Furkan Eczanesi",
-   "address": "FABRİKALAR MAH.25.SOK NO:5/C MERKEZ/KIRIKKALE",
-   "phone": "0318 244 0408",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
+   "name": "Özlem Eczanesi",
+   "address": "YENİ MAHALLE 305.SOK.NO:8/A",
+   "phone": "0318 224 4999",
+   "dutyStart": "2026-12-07T18:00:00+03:00",
+   "dutyEnd": "2026-12-08T08:30:00+03:00",
    "approved": true,
-   "lat": 39.836933,
-   "lng": 33.497437
+   "lat": 39.832886,
+   "lng": 33.493767
   },
   {
    "district": "Merkez",
-   "name": "Selma Eczanesi",
-   "address": "OVACIK MAHALLESİ HÜRRİYET CAD.NO:92/A MERKEZ/KIRIKKALE",
-   "phone": "0318 250 0105",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
+   "name": "Semih Eczanesi",
+   "address": "Kurtuluş Mahallesi Menderes Caddesi No: 80/B KIRIKKALE",
+   "phone": "0318 218 4266",
+   "dutyStart": "2026-12-07T18:00:00+03:00",
+   "dutyEnd": "2026-12-08T08:30:00+03:00",
    "approved": true,
-   "lat": 39.847038,
-   "lng": 33.50264
+   "lat": 39.840439,
+   "lng": 33.513908
   },
   {
    "district": "Yahşihan",
-   "name": "Yeliz Eczanesi",
-   "address": "Yenişehir Mahallesi Devlet Bahçeli Caddesi No:6/B Yahşihan /Kırıkkale",
-   "phone": "0318 357 2002",
-   "dutyStart": "2026-12-06T08:30:00+03:00",
-   "dutyEnd": "2026-12-07T08:30:00+03:00",
+   "name": "Rabia Yılmaz Eczanesi",
+   "address": "Seyrantepe Mahallesi Şehit Onbaşı Murat Sıtkı Caddesi No:150/1C (43 numaralı ofis/ iş yeri) Yahşihan/Kırıkkale",
+   "phone": "0318 502 3636",
+   "dutyStart": "2026-12-07T18:00:00+03:00",
+   "dutyEnd": "2026-12-08T08:30:00+03:00",
    "approved": true,
-   "lat": 39.869244,
-   "lng": 33.455463
+   "lat": 39.85334,
+   "lng": 33.480648
   }
  ]
 }
