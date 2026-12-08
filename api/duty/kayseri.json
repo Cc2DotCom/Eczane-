@@ -2,30 +2,19 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-07T22:47:07.175Z",
+ "updatedAt": "2026-12-08T05:06:13.545Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
   {
-   "district": "Melikgazi",
-   "name": "Kent Eczanesi",
-   "address": "CUMHURIYET MH.KIÇIKAPI CD.N0:28/D",
-   "phone": "3522321695",
-   "dutyStart": "2026-12-07T08:30:00+03:00",
-   "dutyEnd": "2026-12-08T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.717644,
-   "lng": 35.488008
-  },
-  {
    "district": "Kocasinan",
-   "name": "Dünya Eczanesi",
-   "address": "HACI SAKI MH.KENARCIK SK.ÖZAL SIT.NO:6/C KAYSERI",
-   "phone": "3523369065",
+   "name": "Aydemir Eczanesi",
+   "address": "ÖRNEKEVLER MAH. SALIH AVGUN PASA CAD. NO:26/A",
+   "phone": "03522223634",
    "dutyStart": "2026-12-07T08:30:00+03:00",
    "dutyEnd": "2026-12-08T08:30:00+03:00",
    "approved": true,
-   "lat": 38.722425,
-   "lng": 35.479904
+   "lat": 38.727581,
+   "lng": 35.480672
   },
   {
    "district": "Kocasinan",
@@ -39,6 +28,17 @@
    "lng": 35.413231
   },
   {
+   "district": "Kocasinan",
+   "name": "Dünya Eczanesi",
+   "address": "HACI SAKI MH.KENARCIK SK.ÖZAL SIT.NO:6/C KAYSERI",
+   "phone": "3523369065",
+   "dutyStart": "2026-12-07T08:30:00+03:00",
+   "dutyEnd": "2026-12-08T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.722425,
+   "lng": 35.479904
+  },
+  {
    "district": "Melikgazi",
    "name": "Aydin Eczanesi",
    "address": "Gesi Faih Mah. Saffet Arıkan Bedük Cad. 70/E",
@@ -50,15 +50,15 @@
    "lng": 35.602714
   },
   {
-   "district": "Kocasinan",
-   "name": "Aydemir Eczanesi",
-   "address": "ÖRNEKEVLER MAH. SALIH AVGUN PASA CAD. NO:26/A",
-   "phone": "03522223634",
+   "district": "Melikgazi",
+   "name": "Kent Eczanesi",
+   "address": "CUMHURIYET MH.KIÇIKAPI CD.N0:28/D",
+   "phone": "3522321695",
    "dutyStart": "2026-12-07T08:30:00+03:00",
    "dutyEnd": "2026-12-08T08:30:00+03:00",
    "approved": true,
-   "lat": 38.727581,
-   "lng": 35.480672
+   "lat": 38.717644,
+   "lng": 35.488008
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"

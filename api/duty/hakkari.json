@@ -2,7 +2,7 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-07T22:47:02.139Z",
+ "updatedAt": "2026-12-08T05:06:09.115Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
@@ -37,17 +37,6 @@
    "approved": true,
    "lat": 37.56651,
    "lng": 44.228018
-  },
-  {
-   "district": "Şemdinli",
-   "name": "Mavi Eczanesi",
-   "address": "BEŞEVLER MAH.CUMHURİYET CAD.NO:96/A",
-   "phone": "05312972080",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.308802,
-   "lng": 44.570835
   },
   {
    "district": "Şemdinli",

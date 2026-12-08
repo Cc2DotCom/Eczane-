@@ -2,9 +2,64 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-08T03:00:03.087Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-08T05:06:25.765Z",
+ "source": "Malatya Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Sezer Eczanesi",
+   "address": "HİDAYET MAH .TAŞTEPE SAĞLIK OCAĞI KARŞISI",
+   "phone": "04223610058",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Ahsen Eczanesi",
+   "address": "ÇEVRE YOLU BATTALGAZİ KAVŞAĞI SULTANLAR SARAYI KIZ YURDU YANI",
+   "phone": "04223610855",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3559349,
+   "lng": 38.3351011
+  },
+  {
+   "district": "Merkez",
+   "name": "Viva Natura Eczanesi",
+   "address": "ÖZALPER MAH.GÜLÜMSER CAD.NO:89/B FAHRİ KAYAHAN İL SAĞ. MÜD. ARKASI",
+   "phone": "04222119884",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Yağmur Eczanesi",
+   "address": "SSK KAVŞAĞI ESKİ SİGORTA HASTANESİ YENİ YEŞİLYURT BELEDİYESİ YANI",
+   "phone": "04222110588",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3430854,
+   "lng": 38.2747235
+  },
+  {
+   "district": "Battalgazi",
+   "name": "Menengiç Eczanesi",
+   "address": "Meydanbaşı Mah. Osman ATEŞ Cad . No:85 Menengiç Eczanesi Battalgazi/MALATYA",
+   "phone": "04229991023",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.4138473,
+   "lng": 38.363356
+  }
+ ],
+ "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
 }

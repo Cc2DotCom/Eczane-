@@ -2,9 +2,97 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-08T02:59:41.410Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-08T05:06:00.093Z",
+ "source": "Edirne Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Trakya Eczanesi",
+   "address": "SARICAPAŞA MAH. KADİRHANE CAD.NO:15 ÖZEL TRAKYA HAST. ACİL KARŞISI EDİRNE",
+   "phone": "02842121328",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.675618,
+   "lng": 26.558463
+  },
+  {
+   "district": "Merkez",
+   "name": "Çiftçi Eczanesi",
+   "address": "SULTAN 1. MURAT DEVLET HASTANESİ YOLU ÜZERİ FATİH MAH. 10104. CAD. NO:1/8",
+   "phone": "02842350048",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.65329,
+   "lng": 26.60213
+  },
+  {
+   "district": "Havsa",
+   "name": "Derman Eczanesi",
+   "address": "23 KASIM CAD.NO:4/D",
+   "phone": "2843361549",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.549707,
+   "lng": 26.822156
+  },
+  {
+   "district": "Keşan",
+   "name": "İrem Eczanesi",
+   "address": "BÜYÜK CAMİ MAHALLESİ EFES BULVARI NO:50/4",
+   "phone": "02847145949",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 40.857926,
+   "lng": 26.621203
+  },
+  {
+   "district": "Lalapaşa",
+   "name": "Yaren Eczanesi",
+   "address": "MERKEZ MAH. ŞEHİT ER AHMET BİNGÖL SOK. NO:1/D LALAPAŞA",
+   "phone": "02843214082",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.839159,
+   "lng": 26.735825
+  },
+  {
+   "district": "Meriç",
+   "name": "Öden Eczanesi",
+   "address": "CUMHURIYET CAD. NO:6",
+   "phone": "2844151419",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.190576,
+   "lng": 26.418861
+  },
+  {
+   "district": "Uzunköprü",
+   "name": "Özle Naz Akin Eczanesi",
+   "address": "MURADİYE MAH. TELLİ ÇEŞME MEYDANI NO:2/A UZUNKÖPRÜ",
+   "phone": "02845131370",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.268744,
+   "lng": 26.685626
+  },
+  {
+   "district": "Süloğlu",
+   "name": "Süloglu Eczanesi",
+   "address": "ŞAFAK MAH. EDİRNE CAD. NO:109/1",
+   "phone": "02843113689",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.76645,
+   "lng": 26.910025
+  }
+ ],
+ "sourceUrl": "https://www.edirneeo.org.tr/nobetci-eczaneler"
 }
