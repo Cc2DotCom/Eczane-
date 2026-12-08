@@ -1,8 +1,8 @@
 {
  "city": "Tunceli",
  "code": 62,
- "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-07T19:09:17.349Z",
+ "dutyDay": "2026-12-08",
+ "updatedAt": "2026-12-08T21:20:00.072Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,30 +10,30 @@
    "name": "Dilan Balik Eczanesi",
    "address": "Hacı Cami mah. Park sok. 20/C",
    "phone": "0539 860 3887",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:30:00+03:00",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:30:00+03:00",
    "approved": true,
    "lat": 39.062885,
    "lng": 38.911171
   },
   {
    "district": "Merkez",
-   "name": "Ece Eczanesi",
-   "address": "Atatürk Mah. 2. Sokak Ömür-2 Apt. No: 5/2",
-   "phone": "0428 212 5010",
-   "dutyStart": "2026-12-07T18:30:00+03:00",
-   "dutyEnd": "2026-12-08T08:30:00+03:00",
+   "name": "Boran Eczanesi",
+   "address": "MOĞULTAY MAHALLESİ CUMHURİYET CADDESİ NO:20/A/TUNCELİ",
+   "phone": "0428 212 4383",
+   "dutyStart": "2026-12-09T18:30:00+03:00",
+   "dutyEnd": "2026-12-10T08:30:00+03:00",
    "approved": true,
-   "lat": 39.08886,
-   "lng": 39.536972
+   "lat": 39.105999,
+   "lng": 39.548332
   },
   {
    "district": "Pertek",
    "name": "Güven Eczanesi",
    "address": "İstiklal Mahallesi Uğur Mumcu Caddesi No:7/A Pertek/TUNCELİ",
    "phone": "0428 651 3228",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:30:00+03:00",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:30:00+03:00",
    "approved": true,
    "lat": 38.867722,
    "lng": 39.319466

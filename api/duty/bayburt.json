@@ -1,8 +1,8 @@
 {
  "city": "Bayburt",
  "code": 69,
- "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-07T19:09:36.411Z",
+ "dutyDay": "2026-12-08",
+ "updatedAt": "2026-12-08T21:20:05.207Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,33 +10,33 @@
    "name": "Hayat Eczanesi",
    "address": "Şirin Mh. Dr. Ülkü Güney Caddesi.No:44/D",
    "phone": "0458 411 6465",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:30:00+03:00",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:30:00+03:00",
    "approved": true,
    "lat": 40.16544,
    "lng": 39.893822
   },
   {
    "district": "Merkez",
-   "name": "Büyük Eczanesi",
-   "address": "Tuzcuzade Mahallesi Vali Nihat Üçyıldız Caddesi No:1/A",
-   "phone": "0458 212 1060",
-   "dutyStart": "2026-12-07T17:30:00+03:00",
-   "dutyEnd": "2026-12-08T08:30:00+03:00",
+   "name": "Tanrikulu Eczanesi",
+   "address": "MEHMET ÇELEBİ MAHALLESİ KURTULUŞ CADDESİ NO:54/A",
+   "phone": "0458 202 0210",
+   "dutyStart": "2026-12-09T17:30:00+03:00",
+   "dutyEnd": "2026-12-10T08:30:00+03:00",
    "approved": true,
-   "lat": 40.25325,
-   "lng": 40.225811
+   "lat": 40.262451,
+   "lng": 40.225147
   },
   {
    "district": "Merkez",
-   "name": "Büyük Eczanesi",
-   "address": "Tuzcuzade Mahallesi Vali Nihat Üçyıldız Caddesi No:1/A",
-   "phone": "0458 212 1060",
-   "dutyStart": "2026-12-07T17:30:00+03:00",
-   "dutyEnd": "2026-12-08T08:30:00+03:00",
+   "name": "Tanrikulu Eczanesi",
+   "address": "MEHMET ÇELEBİ MAHALLESİ KURTULUŞ CADDESİ NO:54/A",
+   "phone": "0458 202 0210",
+   "dutyStart": "2026-12-09T17:30:00+03:00",
+   "dutyEnd": "2026-12-10T08:30:00+03:00",
    "approved": true,
-   "lat": 40.25325,
-   "lng": 40.225811
+   "lat": 40.262451,
+   "lng": 40.225147
   }
  ]
 }

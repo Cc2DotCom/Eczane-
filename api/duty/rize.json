@@ -1,75 +1,75 @@
 {
  "city": "Rize",
  "code": 53,
- "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-07T19:08:59.047Z",
+ "dutyDay": "2026-12-08",
+ "updatedAt": "2026-12-08T21:19:53.230Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Ardeşen",
-   "name": "Yücel Eczanesi",
-   "address": "Merkez Mahallesi Atatürk Caddesi No:104/B",
-   "phone": "0464 715 2459",
-   "dutyStart": "2026-12-07T17:30:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "name": "Bizim Eczanesi",
+   "address": "FATİH MAHALLESİ LÜTFÜ ALEMDAR CADDESİ NO:28B",
+   "phone": "0464 715 6422",
+   "dutyStart": "2026-12-09T17:30:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 41.193157,
-   "lng": 40.994724
+   "lat": 41.193218,
+   "lng": 40.982357
   },
   {
    "district": "Çayeli",
-   "name": "Yeni Öztürk Eczanesi",
-   "address": "SÜLEYMAN SABİT İSHAKOĞLU CADDESİ NO:21/B",
-   "phone": "0464 532 1663",
-   "dutyStart": "2026-12-07T17:30:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "name": "Öztürk Eczanesi",
+   "address": "YENİ PAZAR MAH. CUMHURİYET CAD. MEHMET AKİF MEYDANI NO:3/A",
+   "phone": "0464 532 3845",
+   "dutyStart": "2026-12-09T17:30:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 41.090385,
-   "lng": 40.726013
+   "lat": 41.088081,
+   "lng": 40.72419
   },
   {
    "district": "Fındıklı",
-   "name": "Sağlık Eczanesi",
-   "address": "MERKEZ MAHALLESİ 2.CADDE NO:68A",
-   "phone": "0464 511 5233",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "name": "Deniz Eczanesi",
+   "address": "SAHİL MAHALLESİ 34. CADDE NO:162A",
+   "phone": "0464 511 5305",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 41.271835,
-   "lng": 41.141556
+   "lat": 41.267143,
+   "lng": 41.136467
   },
   {
    "district": "Merkez",
-   "name": "Kudret Eczanesi",
-   "address": "İslampaşa Mahallesi 2 No'lu Şehitler Caddesi No:45A",
-   "phone": "0464 214 6800",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "name": "Hayat Eczanesi",
+   "address": "İslampaşa Mahallesi 2 No'lu Şehitler Caddesi No:41J",
+   "phone": "0464 214 4165",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 41.038475,
-   "lng": 40.572956
+   "lat": 41.039001,
+   "lng": 40.573242
   },
   {
    "district": "Merkez",
-   "name": "Şifa Eczanesi",
-   "address": "PİRİÇELEBİ MAHALLESİ İBRAHİM KARAOĞLAN CADDESİ NO: 5/B",
-   "phone": "0464 217 1817",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "name": "Tuğba Eczanesi",
+   "address": "Piriçelebi Mahallesi Adliye Caddesi 3 H",
+   "phone": "0464 214 5355",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 41.026264,
-   "lng": 40.517391
+   "lat": 41.026207,
+   "lng": 40.515614
   },
   {
    "district": "Pazar",
-   "name": "Okumuş Eczanesi",
-   "address": "PAZAR MAHALLESİ PROF. DR. MEHMET HABERAL CADDESİ NO:34A",
-   "phone": "0464 612 1441",
-   "dutyStart": "2026-12-07T17:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "name": "Derman Eczanesi",
+   "address": "PAZAR MAHALLESİ PROF. DR. MEHMET HABERAL CADDESİ NO:8C",
+   "phone": "0464 612 2650",
+   "dutyStart": "2026-12-09T17:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 41.180717,
-   "lng": 40.886368
+   "lat": 41.180958,
+   "lng": 40.88802
   }
  ]
 }

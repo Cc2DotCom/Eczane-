@@ -2,20 +2,9 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-08",
- "updatedAt": "2026-12-08T18:11:40.732Z",
+ "updatedAt": "2026-12-08T21:19:17.387Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Gülden Eczanesi",
-   "address": "I.MURAT MAH. GÜNGÖR MAZLUM CAD.ZÜBEYDE HANIM SITESI A.BLOK NO:11 (AĞIZ VE DİŞ HASTANESİ YANI)",
-   "phone": "02842352800",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.663505,
-   "lng": 26.585282
-  },
   {
    "district": "Merkez",
    "name": "Derdiman Eczanesi",
