@@ -1,42 +1,53 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-07T19:09:49.957Z",
+ "dutyDay": "2026-12-08",
+ "updatedAt": "2026-12-08T18:14:06.851Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
+  {
+   "district": "Aralık",
+   "name": "Can Eczanesi",
+   "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
+   "phone": "0551 230 5253",
+   "dutyStart": "2026-12-08T18:00:00+03:00",
+   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.871346,
+   "lng": 44.514355
+  },
   {
    "district": "Aralık",
    "name": "Yavuz Eczanesi",
    "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
    "phone": "0476 227 7475",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "dutyStart": "2026-12-08T18:00:00+03:00",
+   "dutyEnd": "2026-12-09T08:00:00+03:00",
    "approved": true,
    "lat": 39.873154,
    "lng": 44.515427
   },
   {
    "district": "Merkez",
-   "name": "Işıl Eczanesi",
-   "address": "7 Kasım Mahallesi, İbrahim Bozyel Caddesi, Basın Sokak, No:5",
-   "phone": "0476 227 4222",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "name": "Tan Eczanesi",
+   "address": "Bağlar Mahallesi, Vali Konağı Caddesi, No: 48/A",
+   "phone": "0476 227 4371",
+   "dutyStart": "2026-12-08T18:00:00+03:00",
+   "dutyEnd": "2026-12-09T08:00:00+03:00",
    "approved": true,
-   "lat": 39.918713,
-   "lng": 44.043694
+   "lat": 39.924278,
+   "lng": 44.039356
   },
   {
    "district": "Tuzluca",
-   "name": "Aydin Eczanesi",
-   "address": "Cumhuriyet mahallesi , sağlık ocağı yolu sokak No: 14",
-   "phone": "0538 983 0845",
-   "dutyStart": "2026-12-07T18:00:00+03:00",
-   "dutyEnd": "2026-12-08T08:00:00+03:00",
+   "name": "Tuzluca Sağlık Eczanesi",
+   "address": "Cumhuriyet Mahallesi, Sağlık Ocağı Yolu, No:35/A",
+   "phone": "0476 311 2323",
+   "dutyStart": "2026-12-08T18:00:00+03:00",
+   "dutyEnd": "2026-12-09T08:00:00+03:00",
    "approved": true,
-   "lat": 40.040909,
-   "lng": 43.663303
+   "lat": 40.041077,
+   "lng": 43.663776
   }
  ]
 }

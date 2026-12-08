@@ -1,20 +1,20 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-08T05:06:34.622Z",
+ "dutyDay": "2026-12-08",
+ "updatedAt": "2026-12-08T18:14:13.854Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Köksal Eczanesi",
-   "address": "Doğan Güreşpaşa Mh.Kazımkarabekir Cd.N:25/C (ESKİ BEŞEVLER)",
-   "phone": "03488141488",
+   "name": "Mercimekler Eczanesi",
+   "address": "Karaali Mahallesi Türbedar Sokak No:4",
+   "phone": "05558904261",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 36.7126932,
-   "lng": 37.136546
+   "lat": null,
+   "lng": null
   }
  ],
  "sourceUrl": "https://www.gaziantepeo.org.tr/nobetci-eczaneler"

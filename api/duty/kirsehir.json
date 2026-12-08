@@ -1,10 +1,53 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-07",
- "updatedAt": "2026-12-08T05:06:17.850Z",
+ "dutyDay": "2026-12-08",
+ "updatedAt": "2026-12-08T18:12:40.434Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "pharmacies": [
+  {
+   "district": "Kaman",
+   "name": "Aran Eczanesi",
+   "address": "GAFFAR MAH.İSTİKLAL CAD. NO:1/A KAMAN / KIRŞEHİR",
+   "phone": "0386 712 8191",
+   "dutyStart": "2026-12-08T18:00:00+03:00",
+   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.35767,
+   "lng": 33.724609
+  },
+  {
+   "district": "Merkez",
+   "name": "Aşıkpaşa Eczanesi",
+   "address": "AŞIKPAŞA MAH. 1. SOK. KELEBEK APT NO:16/A MERKEZ KIRŞEHİR",
+   "phone": "0386 213 1522",
+   "dutyStart": "2026-12-08T18:00:00+03:00",
+   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.156715,
+   "lng": 34.161839
+  },
+  {
+   "district": "Merkez",
+   "name": "Genç Eczane Eczanesi",
+   "address": "AŞIKPAŞA MAH. 1.SOKAK ÇELEBİ APT.ALTI NO:1",
+   "phone": "0386 213 7117",
+   "dutyStart": "2026-12-08T18:00:00+03:00",
+   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.156815,
+   "lng": 34.161926
+  },
+  {
+   "district": "Mucur",
+   "name": "Kayış Eczanesi",
+   "address": "ENVERPAŞA CAD. NO:10 MUCUR / KIRŞEHİR",
+   "phone": "0386 812 3770",
+   "dutyStart": "2026-12-08T18:00:00+03:00",
+   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.063202,
+   "lng": 34.376335
+  }
+ ]
 }
