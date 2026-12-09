@@ -1,64 +1,64 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-08",
- "updatedAt": "2026-12-09T01:53:43.556Z",
+ "dutyDay": "2026-12-09",
+ "updatedAt": "2026-12-09T20:46:23.867Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Deva Eczanesi",
-   "address": "PEHLİVAN MAH.ÇÖLEMERİK CAD. ÇEVREYOLU YURTİÇİ KARGO YANI RÜYA PLAZA KARŞISI NO:39/B",
-   "phone": "04385020615",
+   "name": "Furkan Eczanesi",
+   "address": "PEHLİVAN MAH.ÇÖLEMERİK CAD.NO:20/D",
+   "phone": "04385020099",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.574994,
-   "lng": 43.731908
+   "lat": 37.576207,
+   "lng": 43.73184
   },
   {
    "district": "Yüksekova",
-   "name": "Hayat Eczanesi",
-   "address": "CENGİZ TOPEL CAD.AMED ÇARŞISI ALTI",
-   "phone": "04383518480",
+   "name": "Lokman Hekim Eczanesi",
+   "address": "GÜNGÖR MAH.CENGİZ TOPEL CAD.OTEL OSLO KARŞISI,ÇARŞI MERKEZİ NO:36/C",
+   "phone": "05325729122",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.568678,
-   "lng": 44.285666
+   "lat": 37.571096,
+   "lng": 44.282759
   },
   {
    "district": "Yüksekova",
-   "name": "Veysel Eczanesi",
-   "address": "İNANLI MAH.İNANLI CAD.NO:314/1A",
-   "phone": "04383513300",
+   "name": "Zerdali Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:314/1B HASTANE KARŞISI",
+   "phone": "05433510787",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.567384,
-   "lng": 44.228776
+   "lat": 37.56775,
+   "lng": 44.229582
   },
   {
    "district": "Şemdinli",
-   "name": "Navşar Eczanesi",
-   "address": "CUMHURİYET CAD.ULU CAMİ KARŞISI NO:111",
-   "phone": "04384120098",
+   "name": "Nehr-i Eczanesi",
+   "address": "KARŞIYAKA MAH. CUMHURİYET CADDESİ NO:153/B",
+   "phone": "04384113041",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.307384,
-   "lng": 44.571761
+   "lat": 37.309234,
+   "lng": 44.569724
   },
   {
    "district": "Şemdinli",
-   "name": "Derecik Eczanesi",
-   "address": "MERKEZ MAH.VATAN CAD.NO:19/A",
-   "phone": "05380443717",
+   "name": "Aki Eczanesi",
+   "address": "MERKEZ MAH. VATAN CADDESİ NO:12/A",
+   "phone": "04384613320",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.080721,
-   "lng": 44.310393
+   "lat": 37.080915,
+   "lng": 44.310193
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"

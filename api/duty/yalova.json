@@ -1,86 +1,75 @@
 {
  "city": "Yalova",
  "code": 77,
- "dutyDay": "2026-12-08",
- "updatedAt": "2026-12-08T18:14:08.569Z",
+ "dutyDay": "2026-12-09",
+ "updatedAt": "2026-12-09T20:48:21.865Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Altınova",
-   "name": "Çimen Eczanesi",
-   "address": "ŞEHİTLİK MAH. FATİH CAD. NO:15/B TAVŞANLI",
-   "phone": "0226 465 6567",
-   "dutyStart": "2026-12-08T19:00:00+03:00",
-   "dutyEnd": "2026-12-09T09:00:00+03:00",
+   "name": "Defne Eczanesi",
+   "address": "MERKEZ MAH. DEVLET KARAYOLU CAD. NO:134/C",
+   "phone": "0226 462 9230",
+   "dutyStart": "2026-12-09T19:00:00+03:00",
+   "dutyEnd": "2026-12-10T09:00:00+03:00",
    "approved": true,
-   "lat": 40.687157,
-   "lng": 29.453667
+   "lat": 40.696075,
+   "lng": 29.527868
   },
   {
    "district": "Armutlu",
-   "name": "İskele Eczanesi",
-   "address": "BAYIR MAH. ATATÜRK CAD. NO:123-C/12",
-   "phone": "0554 349 9338",
-   "dutyStart": "2026-12-08T19:00:00+03:00",
-   "dutyEnd": "2026-12-09T09:00:00+03:00",
+   "name": "Arda Eczanesi",
+   "address": "KARŞIYAKA MAH. OKUL CAD. NO:3/A",
+   "phone": "0226 531 2896",
+   "dutyStart": "2026-12-09T19:00:00+03:00",
+   "dutyEnd": "2026-12-10T09:00:00+03:00",
    "approved": true,
-   "lat": 40.509464,
-   "lng": 28.837183
+   "lat": 40.519695,
+   "lng": 28.827698
   },
   {
    "district": "Çınarcık",
-   "name": "Banu Eczanesi",
-   "address": "HARMANLAR MAH. VALİ AKI CAD.. NO:3/A",
-   "phone": "0226 246 0889",
-   "dutyStart": "2026-12-08T19:00:00+03:00",
-   "dutyEnd": "2026-12-09T09:00:00+03:00",
+   "name": "Tunç Eczanesi",
+   "address": "HARMANLAR MAH. 254. SOK. NO:2/8",
+   "phone": "0226 245 0700",
+   "dutyStart": "2026-12-09T19:00:00+03:00",
+   "dutyEnd": "2026-12-10T09:00:00+03:00",
    "approved": true,
-   "lat": 40.645473,
-   "lng": 29.118547
-  },
-  {
-   "district": "Çınarcık",
-   "name": "Kerem Eczanesi",
-   "address": "HARMANLAR MAH.BELEDİYE SOK.NO:6/A/13",
-   "phone": "0226 245 0090",
-   "dutyStart": "2026-12-08T19:00:00+03:00",
-   "dutyEnd": "2026-12-09T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.643513,
-   "lng": 29.119488
+   "lat": 40.642887,
+   "lng": 29.118397
   },
   {
    "district": "Çiftlikköy",
-   "name": "Deniz Eczanesi",
-   "address": "SAHİL MAH. YALI CAD. NO:22/7",
-   "phone": "0226 352 8017",
-   "dutyStart": "2026-12-08T19:00:00+03:00",
-   "dutyEnd": "2026-12-09T09:00:00+03:00",
+   "name": "Yakamoz Eczanesi",
+   "address": "ÇİFTLİK MAH. ATATÜRK CAD. NO:68/2",
+   "phone": "0226 352 5525",
+   "dutyStart": "2026-12-09T19:00:00+03:00",
+   "dutyEnd": "2026-12-10T09:00:00+03:00",
    "approved": true,
-   "lat": 40.664959,
-   "lng": 29.312466
+   "lat": 40.661396,
+   "lng": 29.324278
   },
   {
    "district": "Merkez",
-   "name": "Aksoy Eczanesi",
-   "address": "SÜLEYMAN BEY MAH. MİMAR SİNAN CAD. NO:131/A",
-   "phone": "0226 814 7887",
-   "dutyStart": "2026-12-08T19:00:00+03:00",
-   "dutyEnd": "2026-12-09T09:00:00+03:00",
+   "name": "Nergiz Eczanesi",
+   "address": "İSMET PAŞA MAH. UMUT SOK. NO:10/A-7",
+   "phone": "0226 813 4989",
+   "dutyStart": "2026-12-09T19:00:00+03:00",
+   "dutyEnd": "2026-12-10T09:00:00+03:00",
    "approved": true,
-   "lat": 40.658436,
-   "lng": 29.27879
+   "lat": 40.657757,
+   "lng": 29.302784
   },
   {
    "district": "Merkez",
-   "name": "Nazli Eczanesi",
-   "address": "DERE MAH. MEHMET DURMAN CAD. NO:68/A",
-   "phone": "0226 814 5677",
-   "dutyStart": "2026-12-08T19:00:00+03:00",
-   "dutyEnd": "2026-12-09T09:00:00+03:00",
+   "name": "Serhat Eczanesi",
+   "address": "BAHÇELİEVLER MAH. MARMARA CAD. NO:28/B",
+   "phone": "0226 811 0424",
+   "dutyStart": "2026-12-09T19:00:00+03:00",
+   "dutyEnd": "2026-12-10T09:00:00+03:00",
    "approved": true,
-   "lat": 40.646885,
-   "lng": 29.265486
+   "lat": 40.65374,
+   "lng": 29.255692
   }
  ]
 }

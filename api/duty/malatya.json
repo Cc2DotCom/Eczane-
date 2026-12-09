@@ -1,26 +1,15 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-08",
- "updatedAt": "2026-12-09T00:07:35.228Z",
+ "dutyDay": "2026-12-09",
+ "updatedAt": "2026-12-09T20:47:07.361Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Kübra Bakan Eczanesi",
-   "address": "AKPINAR MAH. ÇEVRE YOLU ÜZERİ MATİM KARŞISI BARBAROS İLKÖĞRETİM BİTİŞİĞİ",
-   "phone": "05353095555",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3531875,
-   "lng": 38.3209575
-  },
-  {
-   "district": "Merkez",
-   "name": "Park Eczanesi",
-   "address": "İNÖNÜ CAD. DOĞA CADDE KARŞISI. GÖZDE HASTANESİ YANI",
-   "phone": "04223233311",
+   "name": "Tolgahan Eczanesi",
+   "address": "ZAFER MAH. GÜNDOĞDU CD. FIRAT SAĞLIK OCAĞI ÜSTÜ. TURGUT ÖZAL CAMİSİ KARŞI ARA",
+   "phone": "05344840506",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -29,9 +18,9 @@
   },
   {
    "district": "Merkez",
-   "name": "Utku Eczanesi",
-   "address": "YAŞAM MERKEZİ ARKASI HAVA LOJMALARI GİRİŞİ NEŞVEM CAFE KARŞISI",
-   "phone": "04222385277",
+   "name": "Berat Eczanesi",
+   "address": "SARICIOĞLU MAH ESKİ ADLİYE İLERİSİ ESENLİK-ŞOK MARKET KARŞISI TAŞTEPE GİRİŞİ NUMUNE MANGAL KARŞISI",
+   "phone": "05062644475",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -40,25 +29,36 @@
   },
   {
    "district": "Merkez",
-   "name": "Sağlam Eczanesi",
-   "address": "HASANBEY CD. YIKILAN 4K SİTESİ İLE YIKILAN EKONOMİK PAZAR ARASI",
-   "phone": "05375252627",
+   "name": "Yiğit Eczanesi",
+   "address": "İNÖNÜ MAH. İSTASYON CD. KÖMÜRTEVZİ YOLU ESENLİK MARKET KARŞISI",
+   "phone": "05435370444",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": null,
-   "lng": null
+   "lat": 38.3515196,
+   "lng": 38.2839432
+  },
+  {
+   "district": "Merkez",
+   "name": "Tolga Eczanesi",
+   "address": "TECDE MAH. İSMET PAŞA CAD. NO:226/C TECDE",
+   "phone": "04223511918",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3137038,
+   "lng": 38.2719685
   },
   {
    "district": "Battalgazi",
-   "name": "Betül Eczanesi",
-   "address": "Alacakapı mah kırkgöz caddesi hasırcılar yolu opet devamı",
-   "phone": "05343428444",
+   "name": "Ari Eczanesi",
+   "address": "Alacakapı Mahallesi Kırkgöz Caddesi Eskimalatya semt polikliniği Karşısı",
+   "phone": "05346863703",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4293454,
-   "lng": 38.3625665
+   "lat": 38.4251199,
+   "lng": 38.3668399
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"

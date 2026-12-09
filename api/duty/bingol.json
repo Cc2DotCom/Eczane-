@@ -1,64 +1,75 @@
 {
  "city": "Bingöl",
  "code": 12,
- "dutyDay": "2026-12-08",
- "updatedAt": "2026-12-08T18:11:14.073Z",
+ "dutyDay": "2026-12-09",
+ "updatedAt": "2026-12-09T20:45:29.950Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Genç",
-   "name": "Genç Murat Eczanesi",
-   "address": "CUMHURİYET MAH CUMHURİYET CAD NO 14/B GENÇ/BİNGÖL",
-   "phone": "0426 411 3223",
-   "dutyStart": "2026-12-08T18:00:00+03:00",
-   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "name": "Yaşam Eczanesi",
+   "address": "CUMHURİYET MAH.CUMHURİYET CAD. NO:132 GENÇ/BİNGÖL",
+   "phone": "0426 411 2526",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 38.750912,
-   "lng": 40.559952
+   "lat": 38.751152,
+   "lng": 40.560444
   },
   {
    "district": "Karlıova",
-   "name": "Karliova Eczanesi",
-   "address": "Kanireş Mahallesi Hastanesi Caddesi No:18/A",
-   "phone": "0426 511 2499",
-   "dutyStart": "2026-12-08T18:00:00+03:00",
-   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "name": "Nadiroğlu Eczanesi",
+   "address": "Yeşilyurt Mahallesi Fatih Caddesi No:52/B",
+   "phone": "0426 511 2595",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 39.297707,
-   "lng": 41.012314
+   "lat": 39.296528,
+   "lng": 41.012615
   },
   {
    "district": "Merkez",
-   "name": "Bingöl Eczanesi",
-   "address": "YENİŞEHİR MAH. GENÇ CAD. NO.65",
-   "phone": "0426 213 4400",
-   "dutyStart": "2026-12-08T18:00:00+03:00",
-   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "name": "Bayram Eczanesi",
+   "address": "YENİŞEHİR MAH. CUMHURİYET CAD. NO:2/A",
+   "phone": "0426 213 2215",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 38.885777,
-   "lng": 40.496361
+   "lat": 38.883289,
+   "lng": 40.493088
   },
   {
    "district": "Merkez",
-   "name": "Tabiat Eczanesi",
-   "address": "Saray Mahallesi Hasan Basri Cad. No:60/19",
-   "phone": "0426 502 0059",
-   "dutyStart": "2026-12-08T18:00:00+03:00",
-   "dutyEnd": "2026-12-09T08:30:00+03:00",
+   "name": "Karşıyaka Eczanesi",
+   "address": "Şehit Mustafa Gündoğdu Mahallesi Begüm Sokak No:14/A",
+   "phone": "0426 213 3901",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:30:00+03:00",
    "approved": true,
-   "lat": 38.893063,
-   "lng": 40.511475
+   "lat": 38.905128,
+   "lng": 40.501167
+  },
+  {
+   "district": "Merkez",
+   "name": "Kültür Eczanesi",
+   "address": "Kültür Mahallesi Bağdüzü Caddesi No:42/A",
+   "phone": "0426 213 6083",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.884743,
+   "lng": 40.514668
   },
   {
    "district": "Solhan",
-   "name": "Vefa Eczanesi",
-   "address": "Yeni Mahalle Erbakan Caddesi No:3/C",
-   "phone": "0426 711 3344",
-   "dutyStart": "2026-12-08T18:00:00+03:00",
-   "dutyEnd": "2026-12-09T08:00:00+03:00",
+   "name": "Emre Eczanesi",
+   "address": "Yeni Mah. Erbakan Cad. no:30/c",
+   "phone": "0538 037 8611",
+   "dutyStart": "2026-12-09T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T08:00:00+03:00",
    "approved": true,
-   "lat": 38.968307,
-   "lng": 41.056675
+   "lat": 38.968151,
+   "lng": 41.05447
   }
  ]
 }
