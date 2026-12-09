@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:07:44.772Z",
+ "generatedAt": "2026-12-09T01:54:01.018Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -175,7 +175,7 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-08",
-   "updatedAt": "2026-12-09T00:07:13.970Z",
+   "updatedAt": "2026-12-09T01:53:36.451Z",
    "count": 10
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-08",
-   "updatedAt": "2026-12-08T21:19:26.283Z",
+   "updatedAt": "2026-12-09T01:53:43.556Z",
    "count": 5
   },
   {
@@ -303,7 +303,7 @@
    "slug": "kayseri",
    "code": 38,
    "dutyDay": "2026-12-08",
-   "updatedAt": "2026-12-09T00:07:27.059Z",
+   "updatedAt": "2026-12-09T01:53:48.889Z",
    "count": 5
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-08",
-   "updatedAt": "2026-12-09T00:07:40.000Z",
+   "updatedAt": "2026-12-09T01:53:57.576Z",
    "count": 6
   },
   {

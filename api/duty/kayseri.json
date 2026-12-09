@@ -2,20 +2,9 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-08",
- "updatedAt": "2026-12-09T00:07:27.059Z",
+ "updatedAt": "2026-12-09T01:53:48.889Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Kocasinan",
-   "name": "Sümeyye Eczanesi",
-   "address": "Şeker Mahallesi, Muhsin Yazıcıoğlu Bulvarı, 74/I",
-   "phone": "03522355580",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.770638,
-   "lng": 35.413187
-  },
   {
    "district": "Kocasinan",
    "name": "Beyazşehir Eczanesi",
@@ -26,17 +15,6 @@
    "approved": true,
    "lat": 38.784072,
    "lng": 35.586457
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Parlak Eczanesi",
-   "address": "Gevher Nesibe mah.Atatürk Bulvarı No 108 A (Devlet Hastanesi Acil karşısı)",
-   "phone": "05052823834",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.728046,
-   "lng": 35.479402
   },
   {
    "district": "Melikgazi",
@@ -59,6 +37,28 @@
    "approved": true,
    "lat": 38.722412,
    "lng": 35.480034
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Sümeyye Eczanesi",
+   "address": "Şeker Mahallesi, Muhsin Yazıcıoğlu Bulvarı, 74/I",
+   "phone": "03522355580",
+   "dutyStart": "2026-12-08T08:30:00+03:00",
+   "dutyEnd": "2026-12-09T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.770638,
+   "lng": 35.413187
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Parlak Eczanesi",
+   "address": "Gevher Nesibe mah.Atatürk Bulvarı No 108 A (Devlet Hastanesi Acil karşısı)",
+   "phone": "05052823834",
+   "dutyStart": "2026-12-08T08:30:00+03:00",
+   "dutyEnd": "2026-12-09T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.728046,
+   "lng": 35.479402
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
