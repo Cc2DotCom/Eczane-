@@ -2,19 +2,19 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-08",
- "updatedAt": "2026-12-08T21:19:36.616Z",
+ "updatedAt": "2026-12-09T00:07:27.059Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
   {
    "district": "Kocasinan",
-   "name": "Parlak Eczanesi",
-   "address": "Gevher Nesibe mah.Atatürk Bulvarı No 108 A (Devlet Hastanesi Acil karşısı)",
-   "phone": "05052823834",
+   "name": "Sümeyye Eczanesi",
+   "address": "Şeker Mahallesi, Muhsin Yazıcıoğlu Bulvarı, 74/I",
+   "phone": "03522355580",
    "dutyStart": "2026-12-08T08:30:00+03:00",
    "dutyEnd": "2026-12-09T08:30:00+03:00",
    "approved": true,
-   "lat": 38.728046,
-   "lng": 35.479402
+   "lat": 38.770638,
+   "lng": 35.413187
   },
   {
    "district": "Kocasinan",
@@ -26,6 +26,17 @@
    "approved": true,
    "lat": 38.784072,
    "lng": 35.586457
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Parlak Eczanesi",
+   "address": "Gevher Nesibe mah.Atatürk Bulvarı No 108 A (Devlet Hastanesi Acil karşısı)",
+   "phone": "05052823834",
+   "dutyStart": "2026-12-08T08:30:00+03:00",
+   "dutyEnd": "2026-12-09T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.728046,
+   "lng": 35.479402
   },
   {
    "district": "Melikgazi",
@@ -40,17 +51,6 @@
   },
   {
    "district": "Kocasinan",
-   "name": "Sümeyye Eczanesi",
-   "address": "Şeker Mahallesi, Muhsin Yazıcıoğlu Bulvarı, 74/I",
-   "phone": "03522355580",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.770638,
-   "lng": 35.413187
-  },
-  {
-   "district": "Kocasinan",
    "name": "Çöl Eczanesi",
    "address": "HACI SAKI MH.KENARCIK SK.ÖZAL APT.NO:6/E A BLOK",
    "phone": "03523200919",
@@ -59,105 +59,6 @@
    "approved": true,
    "lat": 38.722412,
    "lng": 35.480034
-  },
-  {
-   "district": "Talas",
-   "name": "Bahçelievler Yilmaz Gürbüz Eczanesi",
-   "address": "BAHÇELİEVLER MAH. MEVLANA CAD. NO:32/C",
-   "phone": "03524380138",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.687725,
-   "lng": 35.5444
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Payas Eczanesi",
-   "address": "Mimarsinan Mahallesi, Fuzuli Caddesi, No:30/B Kocasinan Kayseri",
-   "phone": "03522358812",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.730176,
-   "lng": 35.506202
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Mayis Eczanesi",
-   "address": "Selçuklu Mah. Alagöz Sk. 98/A",
-   "phone": "03523477000",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.694642,
-   "lng": 35.470011
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Ecem Eczanesi",
-   "address": "Yıldırım Beyazıt Mah. Fatih Cad. 152/A",
-   "phone": "03522242030",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.729509,
-   "lng": 35.541808
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Melahat Eczanesi",
-   "address": "Turgutreis Mah. 3327. Sok. No:2/A",
-   "phone": "03523397797",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.745086,
-   "lng": 35.455673
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Ayan Eczanesi",
-   "address": "Osman Kavuncu Mah. Girne Şehitler Cad. 1020 Sk. 43/B",
-   "phone": "03523332020",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.728854,
-   "lng": 35.445854
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Sahabiye Eczanesi",
-   "address": "Boylar sok. 38/A AKP İl başkanlığı altı Kocasinan/Kayseri",
-   "phone": "03522472020",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.726488,
-   "lng": 35.4908
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Cingil Eczanesi",
-   "address": "Sakarya Mahallesi, Eren Yıldırım Bulvarı, No:31/E",
-   "phone": "03523269489",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.74108,
-   "lng": 35.400613
-  },
-  {
-   "district": "Talas",
-   "name": "Sedef Eczanesi",
-   "address": "Mevlana Mah. Karasu Cad. 25/A",
-   "phone": "03523330607",
-   "dutyStart": "2026-12-08T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.710757,
-   "lng": 35.559938
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
