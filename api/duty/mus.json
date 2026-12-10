@@ -2,13 +2,13 @@
  "city": "Muş",
  "code": 49,
  "dutyDay": "2026-12-10",
- "updatedAt": "2026-12-10T06:19:32.513Z",
+ "updatedAt": "2026-12-10T22:30:41.414Z",
  "source": "Batman Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
    "name": "Songül Eczanesi",
-   "address": "SARY MAH. KOOPERATİF CAD. NO:19/A ESKİ EKO İNŞAT OKULU KARŞISI",
+   "address": "SARAY MAH.ESKİ EKO İNŞAT OKULU ALTI",
    "phone": "05522617388",
    "dutyStart": null,
    "dutyEnd": null,

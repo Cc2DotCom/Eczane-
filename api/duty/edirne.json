@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-10",
- "updatedAt": "2026-12-10T06:18:12.255Z",
+ "updatedAt": "2026-12-10T22:30:15.272Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -26,17 +26,6 @@
    "approved": true,
    "lat": 41.665234,
    "lng": 26.598688
-  },
-  {
-   "district": "Merkez",
-   "name": "Mehmet Ay Eczanesi",
-   "address": "ÇILINGIRLER CARSISI NO:74",
-   "phone": "02842251503",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.67431,
-   "lng": 26.553553
   },
   {
    "district": "Enez",
