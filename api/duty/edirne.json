@@ -2,20 +2,9 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-09",
- "updatedAt": "2026-12-09T20:45:58.222Z",
+ "updatedAt": "2026-12-10T00:00:55.266Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Edirne Yüksel Eczanesi",
-   "address": "FATİH MAH. ALPARSLAN TÜRKEŞ CAD. ALİVA RESİDANCE NO:14/74 SULTAN 1. MURAT DEV. HAST. KARŞISI",
-   "phone": "02845021128",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.652633,
-   "lng": 26.605255
-  },
   {
    "district": "Merkez",
    "name": "Ülkü Eczanesi",
