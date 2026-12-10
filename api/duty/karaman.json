@@ -1,8 +1,8 @@
 {
  "city": "Karaman",
  "code": 70,
- "dutyDay": "2026-12-09",
- "updatedAt": "2026-12-09T20:48:08.447Z",
+ "dutyDay": "2026-12-10",
+ "updatedAt": "2026-12-10T06:20:15.474Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,8 +10,8 @@
    "name": "Sila Eczanesi",
    "address": "Dede Mah. İstasyon Cad. No:2/D",
    "phone": "0338 411 2824",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T09:00:00+03:00",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T09:00:00+03:00",
    "approved": true,
    "lat": 37.362087,
    "lng": 33.689117
@@ -21,66 +21,66 @@
    "name": "Kiraz Eczanesi",
    "address": "Şirindere Mah. Cumhuriyet Cad. No:149/B",
    "phone": "0338 351 6180",
-   "dutyStart": "2026-12-09T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T18:00:00+03:00",
+   "dutyStart": "2026-12-10T08:30:00+03:00",
+   "dutyEnd": "2026-12-10T18:00:00+03:00",
    "approved": true,
    "lat": 36.751221,
    "lng": 32.68243
   },
   {
    "district": "Ermenek",
-   "name": "Çilingir Eczanesi",
-   "address": "Çınarlısu Mah. Cumhuriyet Cad. No:111/B",
-   "phone": "0338 716 1334",
-   "dutyStart": "2026-12-09T18:30:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "Taşbaşı Mah. Cumhuriyet Cad. Küçüksu Apt. No:99/B",
+   "phone": "0338 716 1800",
+   "dutyStart": "2026-12-10T18:30:00+03:00",
+   "dutyEnd": "2026-12-11T08:00:00+03:00",
    "approved": true,
-   "lat": 36.640129,
-   "lng": 32.887669
+   "lat": 36.63929,
+   "lng": 32.889313
   },
   {
    "district": "Kazımkarabekir",
    "name": "Kasaba Eczanesi",
    "address": "Pazar Mah. Kazım Karabekir Cad. No:3",
    "phone": "0338 311 2500",
-   "dutyStart": "2026-12-09T08:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "dutyStart": "2026-12-10T08:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:00:00+03:00",
    "approved": true,
    "lat": 37.226868,
    "lng": 32.959778
   },
   {
    "district": "Merkez",
-   "name": "Eke Eczanesi",
-   "address": "Gevher Hatun Mah. Şehit Ömer Halisdemir Cad. No:48/B",
-   "phone": "0338 217 6108",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-09T23:59:00+03:00",
+   "name": "Göksu Eczanesi",
+   "address": "Gevher Hatun Mah. Şehit Ömer Halisdemir Cad. No:48/A",
+   "phone": "0338 214 7666",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:00:00+03:00",
    "approved": true,
-   "lat": 37.165623,
-   "lng": 33.255089
+   "lat": 37.165649,
+   "lng": 33.25507
   },
   {
    "district": "Merkez",
-   "name": "İrem Eczanesi",
-   "address": "Ali Şahane Mah. Turgut Özal Cad. No:38/A Merkz/KARAMAN",
-   "phone": "0338 212 2828",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Pinar Eczanesi",
+   "address": "Zembilli Ali Efendi Mah. Ahmet Yesevi Cad. No:85/A",
+   "phone": "0338 212 9899",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-10T23:59:00+03:00",
    "approved": true,
-   "lat": 37.183361,
-   "lng": 33.209858
+   "lat": 37.175617,
+   "lng": 33.235294
   },
   {
    "district": "Sarıveliler",
-   "name": "Talay Eczanesi",
-   "address": "Küçükkarapınar Mah. İmamhatip Sk. No:5/Z4",
-   "phone": "0338 441 2513",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:30:00+03:00",
+   "name": "Cafer Eczanesi",
+   "address": "Küçükkarapınar Mah. İmamhatip Sk. No:6/D",
+   "phone": "0338 441 2795",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:30:00+03:00",
    "approved": true,
-   "lat": 36.692032,
-   "lng": 32.621677
+   "lat": 36.693085,
+   "lng": 32.621941
   }
  ]
 }

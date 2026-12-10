@@ -1,20 +1,20 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-09",
- "updatedAt": "2026-12-10T00:01:38.764Z",
+ "dutyDay": "2026-12-10",
+ "updatedAt": "2026-12-10T06:20:34.540Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Muhtaroglu Eczanesi",
-   "address": "ALB. İBRAHİM KARAOĞLANOĞLU MAH. ÖMER HALİS DEMİR CAD. 31/D (YENİ HASTANE YOLU) KİLİS",
-   "phone": "03488132232",
+   "name": "Kılıç Eczanesi",
+   "address": "Doğan Güreş Paşa Mahallesi Mustafa Eren Cad. No:52/A",
+   "phone": "03488139604",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": null,
-   "lng": null
+   "lat": 36.7126675,
+   "lng": 37.1378451
   }
  ],
  "sourceUrl": "https://www.gaziantepeo.org.tr/nobetci-eczaneler"

@@ -1,86 +1,86 @@
 {
  "city": "Kars",
  "code": 36,
- "dutyDay": "2026-12-09",
- "updatedAt": "2026-12-09T20:46:44.588Z",
+ "dutyDay": "2026-12-10",
+ "updatedAt": "2026-12-10T06:18:51.927Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Arpaçay",
-   "name": "Arpaçay Saffet Eczanesi",
-   "address": "YENİ MAH. DR. İBRAHİM GÖKÇE CAD. NO:53/A",
-   "phone": "0543 166 3636",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Esra Eczanesi",
+   "address": "ORTA MAH. İBRAHİM GÖKÇE CAD. NO:26/A",
+   "phone": "0474 281 2281",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:00:00+03:00",
    "approved": true,
-   "lat": 40.848274,
-   "lng": 43.328926
+   "lat": 40.849125,
+   "lng": 43.328697
   },
   {
    "district": "Digor",
-   "name": "Baran Eczanesi",
-   "address": "Musa Anter Cad. No:10",
-   "phone": "0474 311 2233",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:30:00+03:00",
+   "name": "Çiğdem Eczanesi",
+   "address": "Merkez Mah. Kavaklar Sk. No:2/0",
+   "phone": "0474 311 2436",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:30:00+03:00",
    "approved": true,
-   "lat": 40.376495,
-   "lng": 43.412502
+   "lat": 40.377205,
+   "lng": 43.412659
   },
   {
    "district": "Digor",
    "name": "Dağpınar Eczanesi",
    "address": "Merkez Mah. 1. Küme Evler Muzafferoğulları Apt. No:45/A Dağpınar",
    "phone": "0537 767 7202",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:30:00+03:00",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:30:00+03:00",
    "approved": true,
    "lat": 40.463486,
    "lng": 43.326115
   },
   {
    "district": "Kağızman",
-   "name": "Ataş Eczanesi",
-   "address": "Şahindere Mah.Milli Egemenlik Cad.No:30/B",
-   "phone": "0474 351 2160",
-   "dutyStart": "2026-12-09T17:00:00+03:00",
-   "dutyEnd": "2026-12-10T07:30:00+03:00",
+   "name": "Altun Eczanesi",
+   "address": "Şahindere Mah. Milli Egemenlik Cad. No:15/A",
+   "phone": "0474 351 8329",
+   "dutyStart": "2026-12-10T17:00:00+03:00",
+   "dutyEnd": "2026-12-11T07:30:00+03:00",
    "approved": true,
-   "lat": 40.141747,
-   "lng": 43.120522
+   "lat": 40.141998,
+   "lng": 43.12027
   },
   {
    "district": "Merkez",
-   "name": "Yaşam Eczanesi",
-   "address": "Yenişehir Mah. Ali Gaffar Okan Bulvarı Ayka Sitesi. No:67/AB",
-   "phone": "0474 223 3939",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:30:00+03:00",
+   "name": "Yetimoğlu Eczanesi",
+   "address": "Ortakapı Mah. G.A.M.P. Cad. No:112/C",
+   "phone": "0545 347 9991",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:30:00+03:00",
    "approved": true,
-   "lat": 40.587116,
-   "lng": 43.089527
+   "lat": 40.603481,
+   "lng": 43.096893
   },
   {
    "district": "Sarıkamış",
-   "name": "Eren Eczanesi",
-   "address": "Tepe Mahallesi Kemal Mutlu Cadde No:173/A",
-   "phone": "0474 413 4436",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:30:00+03:00",
+   "name": "Gerçek Eczanesi",
+   "address": "Cumhuriyet Mah. Ş.BN.Bedri Karabıyık Cad.No:46/A",
+   "phone": "0535 460 3904",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:30:00+03:00",
    "approved": true,
-   "lat": 40.333347,
-   "lng": 42.593136
+   "lat": 40.333897,
+   "lng": 42.588921
   },
   {
    "district": "Selim",
-   "name": "Sema Eczanesi",
-   "address": "Çarşı Mahallesi Halitpaşa Caddesi No:67/B",
-   "phone": "0536 499 3162",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Nayki Eczanesi",
+   "address": "Çarşı Mahallesi Kazımpaşa Caddesi No:169/A",
+   "phone": "0474 461 2636",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:00:00+03:00",
    "approved": true,
-   "lat": 40.467079,
-   "lng": 42.788391
+   "lat": 40.464329,
+   "lng": 42.790905
   }
  ]
 }

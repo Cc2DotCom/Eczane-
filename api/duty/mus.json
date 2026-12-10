@@ -1,75 +1,75 @@
 {
  "city": "Muş",
  "code": 49,
- "dutyDay": "2026-12-09",
- "updatedAt": "2026-12-10T04:11:41.107Z",
+ "dutyDay": "2026-12-10",
+ "updatedAt": "2026-12-10T06:19:32.513Z",
  "source": "Batman Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Ferhat Eczanesi",
-   "address": "HÜRRİYET CADDESİ SGK ÜSTÜ",
-   "phone": "05444909405",
+   "name": "Songül Eczanesi",
+   "address": "SARY MAH. KOOPERATİF CAD. NO:19/A ESKİ EKO İNŞAT OKULU KARŞISI",
+   "phone": "05522617388",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.742783,
-   "lng": 41.511827
+   "lat": 38.742304,
+   "lng": 41.507522
   },
   {
    "district": "Bulanık",
-   "name": "Yetişgin Eczanesi",
-   "address": "ZAFER MAH. HASTANE CAD. NO:28/A",
-   "phone": "04363115957",
+   "name": "Enes Eczanesi",
+   "address": "KÜLTÜR MAH. ŞEHİT ÜSTEĞMEN SUAT İSHAKOĞLU CAD. NO:10/C (BULANIK MERKEZ CAMİ KARŞISI BELEDİYE YANI)",
+   "phone": "04363112100",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.094803,
-   "lng": 42.274234
+   "lat": 39.092076,
+   "lng": 42.271749
   },
   {
    "district": "Hasköy",
-   "name": "İstanbul Eczanesi",
-   "address": "YENİ HASKÖY DEVLET HASTANESİ KARŞISI, ALPARSLAN ORTAOKULU YANINDA",
-   "phone": "04364113400",
+   "name": "Şifa Eczanesi",
+   "address": "SUNAY MAHALLESİ GAZİ CADDESİ NO:1/A",
+   "phone": "04364112425",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.683305,
-   "lng": 41.692534
+   "lat": 38.683646,
+   "lng": 41.689746
   },
   {
    "district": "Korkut",
-   "name": "Korkut Eczanesi",
-   "address": "BAHÇELİEVLER MAH.İKİNCİ CAD.NO:11/C",
-   "phone": "04366116026",
+   "name": "Şifa Eczanesi",
+   "address": "ADNAN MENDERES MAH.2 CAD. NO:51/J",
+   "phone": "04366116769",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.738225,
-   "lng": 41.782945
+   "lat": 38.734309,
+   "lng": 41.776712
   },
   {
    "district": "Malazgirt",
-   "name": "Halk Eczanesi",
-   "address": "YILANKIRAN CAD MERKEZ CAMİ KARŞISI",
-   "phone": "04365113199",
+   "name": "Meydan Eczanesi",
+   "address": "MENGÜÇGAZİ MAH 109 SOK. NO:8/H",
+   "phone": "05524534950",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.14721,
-   "lng": 42.542723
+   "lat": 39.145617,
+   "lng": 42.541915
   },
   {
    "district": "Varto",
-   "name": "Nergiz Eczanesi",
-   "address": "VARTO DEVLET HASTANESİ İLERİSİ TOKİ KARŞISI",
-   "phone": "05378546356",
+   "name": "Bizim Eczanesi",
+   "address": "GÜMGÜM MAH. MUŞ CAD. NO:101/2",
+   "phone": "04367112130",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.159528,
-   "lng": 41.449514
+   "lat": 39.167877,
+   "lng": 41.455363
   }
  ],
  "sourceUrl": "https://www.batmaneczaciodasi.org.tr/nobetci-eczaneler"

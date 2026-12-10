@@ -1,42 +1,42 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-09",
- "updatedAt": "2026-12-09T20:47:59.754Z",
+ "dutyDay": "2026-12-10",
+ "updatedAt": "2026-12-10T06:20:05.892Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Kaya Eczanesi",
-   "address": "KIŞLA MAH. İNÖNÜ CAD. DIŞ KAPI NO:9 İÇ KAPI NO:2",
-   "phone": "0533 487 4816",
-   "dutyStart": "2026-12-09T18:00:00+03:00",
-   "dutyEnd": "2026-12-10T10:00:00+03:00",
+   "name": "Ketmen Eczanesi",
+   "address": "Vanyolu Mah. Lütfi Güvenir Cad. Dış Kapı No:41B",
+   "phone": "0535 594 7073",
+   "dutyStart": "2026-12-10T18:00:00+03:00",
+   "dutyEnd": "2026-12-11T10:00:00+03:00",
    "approved": true,
-   "lat": 39.028076,
-   "lng": 43.358624
+   "lat": 39.024452,
+   "lng": 43.365456
   },
   {
    "district": "Gürpınar",
-   "name": "Nesli Eczanesi",
-   "address": "Cumhuriyet Mah. Cumhuriyet Cad. No:15A",
-   "phone": "0538 525 7289",
-   "dutyStart": "2026-12-09T16:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Çavuştepe Eczanesi",
+   "address": "Çavuştepe Mah. Çavuştepe Sok. No:136 Gürpınar/VAN",
+   "phone": "0538 061 6131",
+   "dutyStart": "2026-12-10T16:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:00:00+03:00",
    "approved": true,
-   "lat": 38.323776,
-   "lng": 43.407684
+   "lat": 38.351559,
+   "lng": 43.449959
   },
   {
    "district": "Muradiye",
-   "name": "Gönül Eczanesi",
-   "address": "Yenişehir Mah. Hastane Cd. No:53",
-   "phone": "0432 451 2787",
-   "dutyStart": "2026-12-09T17:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Hayat Eczanesi",
+   "address": "Yenişehir Mah. Hastane Cad. NO: 31",
+   "phone": "0432 451 2032",
+   "dutyStart": "2026-12-10T17:00:00+03:00",
+   "dutyEnd": "2026-12-11T08:00:00+03:00",
    "approved": true,
-   "lat": 38.989315,
-   "lng": 43.759918
+   "lat": 38.989517,
+   "lng": 43.760262
   }
  ]
 }
