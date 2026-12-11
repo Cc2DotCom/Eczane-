@@ -2,7 +2,7 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-11",
- "updatedAt": "2026-12-11T06:39:42.809Z",
+ "updatedAt": "2026-12-11T08:06:38.328Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
   {
@@ -17,15 +17,15 @@
    "lng": 35.481673
   },
   {
-   "district": "Kocasinan",
-   "name": "Bizim Eczanesi",
-   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulvarı No:74/G",
-   "phone": "03523265626",
+   "district": "Melikgazi",
+   "name": "Hande Eczanesi",
+   "address": "YEŞİLYURT MAHALLESİ 3220. CAD 8/2A",
+   "phone": "03525022012",
    "dutyStart": "2026-12-11T08:30:00+03:00",
    "dutyEnd": "2026-12-12T08:30:00+03:00",
    "approved": true,
-   "lat": 38.770569,
-   "lng": 35.413186
+   "lat": 38.792754,
+   "lng": 35.620991
   },
   {
    "district": "Kocasinan",
@@ -40,17 +40,6 @@
   },
   {
    "district": "Melikgazi",
-   "name": "Hande Eczanesi",
-   "address": "YEŞİLYURT MAHALLESİ 3220. CAD 8/2A",
-   "phone": "03525022012",
-   "dutyStart": "2026-12-11T08:30:00+03:00",
-   "dutyEnd": "2026-12-12T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.792754,
-   "lng": 35.620991
-  },
-  {
-   "district": "Melikgazi",
    "name": "Begüm Berk Eczanesi",
    "address": "Tacettin Veli Mahallesi, Lalezade Caddesi, 43/E",
    "phone": "03525040333",
@@ -62,69 +51,14 @@
   },
   {
    "district": "Kocasinan",
-   "name": "Emek Eczanesi",
-   "address": "MIMARSINAN MAH.BILLUR CAD.NO:75/A",
-   "phone": "03522236243",
+   "name": "Bizim Eczanesi",
+   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulvarı No:74/G",
+   "phone": "03523265626",
    "dutyStart": "2026-12-11T08:30:00+03:00",
-   "dutyEnd": "2026-12-12T01:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:30:00+03:00",
    "approved": true,
-   "lat": 38.733655,
-   "lng": 35.510632
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Zehra Eczanesi",
-   "address": "Yeniköy Mahallesi 1171. Sokak 2/C Melikgazi Kayseri",
-   "phone": "03523550909",
-   "dutyStart": "2026-12-11T08:30:00+03:00",
-   "dutyEnd": "2026-12-12T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.712524,
-   "lng": 35.455044
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Baykara Eczanesi",
-   "address": "KEYKUBAT MAH. ANAFARTALAR CAD. NO:133",
-   "phone": "03523361868",
-   "dutyStart": "2026-12-11T08:30:00+03:00",
-   "dutyEnd": "2026-12-12T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.743068,
-   "lng": 35.410067
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Alçılar Eczanesi",
-   "address": "MEVLANA MH.M.KEMAL PASA BULV.N0:117/D",
-   "phone": "03523380770",
-   "dutyStart": "2026-12-11T08:30:00+03:00",
-   "dutyEnd": "2026-12-12T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.739631,
-   "lng": 35.490587
-  },
-  {
-   "district": "Talas",
-   "name": "Turkuaz Eczanesi",
-   "address": "MEVLANA MAH. KARASU CAD. NO:17/1B",
-   "phone": "03525030403",
-   "dutyStart": "2026-12-11T08:30:00+03:00",
-   "dutyEnd": "2026-12-12T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.712237,
-   "lng": 35.558967
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Şükran Eczanesi",
-   "address": "CUMHURIYET MH.MILLET CD.N0:172/64",
-   "phone": "03522313573",
-   "dutyStart": "2026-12-11T08:30:00+03:00",
-   "dutyEnd": "2026-12-12T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.719628,
-   "lng": 35.48972
+   "lat": 38.770569,
+   "lng": 35.413186
   },
   {
    "district": "Melikgazi",
@@ -139,14 +73,58 @@
   },
   {
    "district": "Talas",
-   "name": "Selen Katartaş Eczanesi",
-   "address": "Bahçelievler Mah. Armağan Sk. No: 18",
-   "phone": "03525131330",
+   "name": "Turkuaz Eczanesi",
+   "address": "MEVLANA MAH. KARASU CAD. NO:17/1B",
+   "phone": "03525030403",
    "dutyStart": "2026-12-11T08:30:00+03:00",
    "dutyEnd": "2026-12-12T01:00:00+03:00",
    "approved": true,
-   "lat": 38.685544,
-   "lng": 35.545361
+   "lat": 38.712237,
+   "lng": 35.558967
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Baykara Eczanesi",
+   "address": "KEYKUBAT MAH. ANAFARTALAR CAD. NO:133",
+   "phone": "03523361868",
+   "dutyStart": "2026-12-11T08:30:00+03:00",
+   "dutyEnd": "2026-12-12T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.743068,
+   "lng": 35.410067
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Emek Eczanesi",
+   "address": "MIMARSINAN MAH.BILLUR CAD.NO:75/A",
+   "phone": "03522236243",
+   "dutyStart": "2026-12-11T08:30:00+03:00",
+   "dutyEnd": "2026-12-12T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.733655,
+   "lng": 35.510632
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Şükran Eczanesi",
+   "address": "CUMHURIYET MH.MILLET CD.N0:172/64",
+   "phone": "03522313573",
+   "dutyStart": "2026-12-11T08:30:00+03:00",
+   "dutyEnd": "2026-12-12T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.719628,
+   "lng": 35.48972
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Alçılar Eczanesi",
+   "address": "MEVLANA MH.M.KEMAL PASA BULV.N0:117/D",
+   "phone": "03523380770",
+   "dutyStart": "2026-12-11T08:30:00+03:00",
+   "dutyEnd": "2026-12-12T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.739631,
+   "lng": 35.490587
   },
   {
    "district": "Melikgazi",
@@ -158,6 +136,28 @@
    "approved": true,
    "lat": 38.726703,
    "lng": 35.515224
+  },
+  {
+   "district": "Talas",
+   "name": "Selen Katartaş Eczanesi",
+   "address": "Bahçelievler Mah. Armağan Sk. No: 18",
+   "phone": "03525131330",
+   "dutyStart": "2026-12-11T08:30:00+03:00",
+   "dutyEnd": "2026-12-12T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.685544,
+   "lng": 35.545361
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Zehra Eczanesi",
+   "address": "Yeniköy Mahallesi 1171. Sokak 2/C Melikgazi Kayseri",
+   "phone": "03523550909",
+   "dutyStart": "2026-12-11T08:30:00+03:00",
+   "dutyEnd": "2026-12-12T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.712524,
+   "lng": 35.455044
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
