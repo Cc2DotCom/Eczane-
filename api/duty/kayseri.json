@@ -2,31 +2,9 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-10",
- "updatedAt": "2026-12-10T22:30:28.943Z",
+ "updatedAt": "2026-12-11T02:33:22.851Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Melikgazi",
-   "name": "Erülgen Eczanesi",
-   "address": "Hunat Mah. Nuh Mehmet Baldöktü Sok. No5/D",
-   "phone": "03525047415",
-   "dutyStart": "2026-12-10T08:30:00+03:00",
-   "dutyEnd": "2026-12-11T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.717129,
-   "lng": 35.495596
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Köse Eczanesi",
-   "address": "Gevher Nesibe Mah. Atatürk Cad. No:110/B Devlet Hastanesi Acil karşısı)",
-   "phone": "03522226361",
-   "dutyStart": "2026-12-10T08:30:00+03:00",
-   "dutyEnd": "2026-12-11T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.72831,
-   "lng": 35.479134
-  },
   {
    "district": "Kocasinan",
    "name": "Ayyildiz Eczanesi",
@@ -40,6 +18,17 @@
   },
   {
    "district": "Melikgazi",
+   "name": "Erülgen Eczanesi",
+   "address": "Hunat Mah. Nuh Mehmet Baldöktü Sok. No5/D",
+   "phone": "03525047415",
+   "dutyStart": "2026-12-10T08:30:00+03:00",
+   "dutyEnd": "2026-12-11T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.717129,
+   "lng": 35.495596
+  },
+  {
+   "district": "Melikgazi",
    "name": "Funda Birol Eczanesi",
    "address": "Toki Demokrasi Mah. Cumhuriyet Cad. Şehit Hikmet Gülnar Sk. No: 24/D",
    "phone": "03529991896",
@@ -48,6 +37,17 @@
    "approved": true,
    "lat": 38.765894,
    "lng": 35.604351
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Köse Eczanesi",
+   "address": "Gevher Nesibe Mah. Atatürk Cad. No:110/B Devlet Hastanesi Acil karşısı)",
+   "phone": "03522226361",
+   "dutyStart": "2026-12-10T08:30:00+03:00",
+   "dutyEnd": "2026-12-11T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.72831,
+   "lng": 35.479134
   },
   {
    "district": "Kocasinan",
