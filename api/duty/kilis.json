@@ -1,20 +1,20 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-10",
- "updatedAt": "2026-12-11T02:33:39.739Z",
+ "dutyDay": "2026-12-11",
+ "updatedAt": "2026-12-11T06:41:30.207Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Kılıç Eczanesi",
-   "address": "Doğan Güreş Paşa Mahallesi Mustafa Eren Cad. No:52/A",
-   "phone": "03488139604",
+   "name": "Nur Eczanesi",
+   "address": "KAZIM KARABEKİR MAH. SENA SK NO 3/A (Çevre yolu Kilis il özel idare karşısı)",
+   "phone": "03488134271",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 36.7126675,
-   "lng": 37.1378451
+   "lat": null,
+   "lng": null
   }
  ],
  "sourceUrl": "https://www.gaziantepeo.org.tr/nobetci-eczaneler"

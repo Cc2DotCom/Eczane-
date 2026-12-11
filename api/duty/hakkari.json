@@ -1,64 +1,75 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-10",
- "updatedAt": "2026-12-11T02:33:18.233Z",
+ "dutyDay": "2026-12-11",
+ "updatedAt": "2026-12-11T06:39:12.728Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Güleryüz Eczanesi",
-   "address": "PEHLİVAN MAH. ÇÖLEMERİK CADDESİ NO:1c",
-   "phone": "04385021719",
+   "name": "Günes Eczanesi",
+   "address": "DAGGÖL MAH.HAKKARI VAN BULVAR CAD. 22/AHAKKKARI/MERKEZ",
+   "phone": "04382110040",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.578018,
-   "lng": 43.733753
+   "lat": 37.573564,
+   "lng": 43.733851
   },
   {
    "district": "Yüksekova",
-   "name": "Altan Eczanesi",
-   "address": "YENİ MAH.DAĞLICA YOLU CAD.46/A",
-   "phone": "05455328353",
+   "name": "Rojda Eczanesi",
+   "address": "Güngör mah.5 Nolu sağlık ocağı yanı Übeydullah Camisi arkası 902.SK.NO:8A",
+   "phone": "05301125830",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.560282,
-   "lng": 44.270552
+   "lat": 37.565384,
+   "lng": 44.284367
   },
   {
    "district": "Yüksekova",
-   "name": "Nefes Eczanesi",
-   "address": "Cengiz Topel Caddesi Şehremini Fırını Karşısı No:54",
-   "phone": "04385020932",
+   "name": "Bartin Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:317/D",
+   "phone": "04383513534",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.570505,
-   "lng": 44.283471
+   "lat": 37.567242,
+   "lng": 44.229403
+  },
+  {
+   "district": "Çukurca",
+   "name": "Çukurca Eczanesi",
+   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
+   "phone": "4385112666",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.247182,
+   "lng": 43.613637
   },
   {
    "district": "Şemdinli",
-   "name": "Şemdinli Eczanesi",
-   "address": "Karşıyaka Mah. Çevreyolu Cad.No:5/C",
-   "phone": "05461501130",
+   "name": "Yaşam Eczanesi",
+   "address": "Yeni Mah.Cumhuriyet Cad.No:70/B",
+   "phone": "04384113357",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.308407,
-   "lng": 44.570159
+   "lat": 37.307227,
+   "lng": 44.572463
   },
   {
    "district": "Şemdinli",
-   "name": "Bahar Eczanesi",
-   "address": "MERKEZ MAH. VATAN CAD.NO:17/A",
-   "phone": "04384613122",
+   "name": "Derecik Eczanesi",
+   "address": "MERKEZ MAH.VATAN CAD.NO:19/A",
+   "phone": "05380443717",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.306194,
-   "lng": 44.573294
+   "lat": 37.080721,
+   "lng": 44.310393
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"

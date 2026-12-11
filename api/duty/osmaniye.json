@@ -1,86 +1,86 @@
 {
  "city": "Osmaniye",
  "code": 80,
- "dutyDay": "2026-12-10",
- "updatedAt": "2026-12-10T06:20:40.515Z",
+ "dutyDay": "2026-12-11",
+ "updatedAt": "2026-12-11T06:41:34.710Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Bahçe",
-   "name": "Lokman Hekim Eczanesi",
-   "address": "Bahçelievler Mahallesi Dr. Devlet Bahçeli Bulvarı No:57/A",
-   "phone": "0328 861 2066",
-   "dutyStart": "2026-12-09T12:30:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Eylül Eczanesi",
+   "address": "Bahçelievler Mahallesi Devlet Bahçeli Bulvarı No: 11/B",
+   "phone": "0328 861 2728",
+   "dutyStart": "2026-12-11T12:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 37.197517,
-   "lng": 36.573917
+   "lat": 37.200565,
+   "lng": 36.577446
   },
   {
    "district": "Düziçi",
-   "name": "Aydın Eczanesi",
-   "address": "Yeşilova Mahallesi Aydınlar Caddesi No: 40",
-   "phone": "0541 203 8290",
-   "dutyStart": "2026-12-09T17:30:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Cansu Eczanesi",
+   "address": "Boğaziçi Mahallesi Hastane Sokak No:2/A",
+   "phone": "0328 876 6060",
+   "dutyStart": "2026-12-11T17:30:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 37.244717,
-   "lng": 36.453922
+   "lat": 37.243206,
+   "lng": 36.461277
   },
   {
    "district": "Kadirli",
-   "name": "Demir Eczanesi",
-   "address": "TUFANPAŞA MAH. ATATÜRK CAD. NO:162/1",
-   "phone": "0328 718 1271",
-   "dutyStart": "2026-12-09T12:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:30:00+03:00",
+   "name": "Gök Eczanesi",
+   "address": "Şehit Kansu Küçükateş Mahallesi Şehit Alper Öcay Sokak No: 35/A",
+   "phone": "0538 721 2167",
+   "dutyStart": "2026-12-11T12:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:30:00+03:00",
    "approved": true,
-   "lat": 37.376629,
-   "lng": 36.096844
+   "lat": 37.374973,
+   "lng": 36.070248
   },
   {
    "district": "Merkez",
-   "name": "Emre Eczanesi",
-   "address": "Ulaşlı Mahallesi 11507 SK. NO:8/A",
-   "phone": "0506 852 0927",
-   "dutyStart": "2026-12-09T12:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Hamedoğlu Eczanesi",
+   "address": "Alibeyli Mahallesi Palalı Süleyman Caddesi No: 23/A",
+   "phone": "0328 812 6535",
+   "dutyStart": "2026-12-11T12:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 37.055347,
-   "lng": 36.265514
+   "lat": 37.073837,
+   "lng": 36.249264
   },
   {
    "district": "Merkez",
-   "name": "Gül Eczanesi",
-   "address": "İstiklal Mahallesi Atatürk Caddesi No: 86/A",
-   "phone": "0328 813 9818",
-   "dutyStart": "2026-12-09T12:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Müderrisoğlu Eczanesi",
+   "address": "Gebeli Mah. 3625 Sok. No:15/D",
+   "phone": "0328 814 3598",
+   "dutyStart": "2026-12-11T12:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 37.074505,
-   "lng": 36.25629
+   "lat": 37.084091,
+   "lng": 36.276451
   },
   {
    "district": "Merkez",
-   "name": "Sarpkaya Eczanesi",
-   "address": "Kazım Karabekir Mahallesi 6502 Sokak No:9/B",
-   "phone": "0328 813 1513",
-   "dutyStart": "2026-12-09T12:00:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Pinar Eczanesi",
+   "address": "Mimar Sinan Mahallesi 8546 Sokak No: 4/A",
+   "phone": "0531 793 3193",
+   "dutyStart": "2026-12-11T12:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 37.083618,
-   "lng": 36.265751
+   "lat": 37.053024,
+   "lng": 36.243965
   },
   {
    "district": "Toprakkale",
-   "name": "Nurten Eczanesi",
-   "address": "Fatih Sultan Mehmet Mahallesi Çamlıbel Sokak No: 11",
-   "phone": "0328 633 3196",
-   "dutyStart": "2026-12-09T18:30:00+03:00",
-   "dutyEnd": "2026-12-10T08:00:00+03:00",
+   "name": "Arslantaş Eczanesi",
+   "address": "Fatih Sultan Mehmet Mah. Çamlıbel Sok. No:19/D",
+   "phone": "0545 628 6033",
+   "dutyStart": "2026-12-11T18:30:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 37.070889,
-   "lng": 36.143784
+   "lat": 37.070683,
+   "lng": 36.144207
   }
  ]
 }

@@ -1,86 +1,86 @@
 {
  "city": "Aksaray",
  "code": 68,
- "dutyDay": "2026-12-10",
- "updatedAt": "2026-12-10T06:20:11.872Z",
+ "dutyDay": "2026-12-11",
+ "updatedAt": "2026-12-11T06:41:04.026Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Ağaçören",
-   "name": "Sağlık Eczanesi",
-   "address": "AĞAÇÖREN İLÇESİ ZAFER MAH. ANKARA CADDESİ NO:23 AKSARAY",
-   "phone": "0382 331 3165",
-   "dutyStart": "2026-12-10T18:00:00+03:00",
-   "dutyEnd": "2026-12-11T08:00:00+03:00",
+   "name": "Panli Eczanesi",
+   "address": "ZAFER MAH. ANKARA CAD. NO:8/2",
+   "phone": "0532 051 2298",
+   "dutyStart": "2026-12-11T18:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 38.870136,
-   "lng": 33.914715
+   "lat": 38.86953,
+   "lng": 33.915363
   },
   {
    "district": "Eskil",
-   "name": "Akyol Eczanesi",
-   "address": "MERKEZ MAH. ATATÜRK CAD. NO:13",
-   "phone": "0382 411 4283",
-   "dutyStart": "2026-12-10T18:00:00+03:00",
-   "dutyEnd": "2026-12-11T08:00:00+03:00",
+   "name": "Eskil Eczanesi",
+   "address": "Merkez Mah. Şehit Recep Bozdağ Cad. No:8/A",
+   "phone": "0553 334 4267",
+   "dutyStart": "2026-12-11T18:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 38.401848,
-   "lng": 33.413246
+   "lat": 38.401844,
+   "lng": 33.412067
   },
   {
    "district": "Merkez",
-   "name": "İsaoğlu Eczanesi",
-   "address": "HACI HASANLI MAH.GÜNDOĞDU CAD.NO:10/D AKSARAY",
-   "phone": "0382 213 5269",
-   "dutyStart": "2026-12-10T18:00:00+03:00",
-   "dutyEnd": "2026-12-11T08:00:00+03:00",
+   "name": "Ata Eczanesi",
+   "address": "BAHÇELİ MAH. 79/KURTULUŞ CAD.NO:124/C",
+   "phone": "0543 859 0016",
+   "dutyStart": "2026-12-11T18:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 38.374756,
-   "lng": 34.029217
+   "lat": 38.366543,
+   "lng": 34.043327
   },
   {
    "district": "Merkez",
-   "name": "Tuğba Eczanesi",
-   "address": "Büyük Bölcek Mah. Büyük Bölcek Cad. No:50/C",
-   "phone": "0382 215 5505",
-   "dutyStart": "2026-12-10T18:00:00+03:00",
-   "dutyEnd": "2026-12-11T08:00:00+03:00",
+   "name": "Derviş Eczanesi",
+   "address": "TACİN MAH. 105. CAD. NO:9/47",
+   "phone": "0382 213 0181",
+   "dutyStart": "2026-12-11T18:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 38.373726,
-   "lng": 34.011906
+   "lat": 38.37019,
+   "lng": 33.982285
   },
   {
    "district": "Merkez",
-   "name": "Yeni Koç Eczanesi",
-   "address": "TAŞPAZAR MAHALLESİ 838. SOKAK NO: 7/1",
-   "phone": "0382 213 2600",
-   "dutyStart": "2026-12-10T18:00:00+03:00",
-   "dutyEnd": "2026-12-11T08:00:00+03:00",
+   "name": "Yilmaz Eczanesi",
+   "address": "ZİNCİRLİ MAH. 44/MEHMET ALTINSOY CAD. KÖMÜRCÜ MEHMET BAYSAL İŞHANI NO:61/A",
+   "phone": "0382 213 1262",
+   "dutyStart": "2026-12-11T18:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 38.366287,
-   "lng": 34.019314
+   "lat": 38.374294,
+   "lng": 34.027817
   },
   {
    "district": "Ortaköy",
-   "name": "Feyzanur Eczanesi",
-   "address": "Zafer Mahallesi 4035 Sokak No:13",
-   "phone": "0382 351 4068",
-   "dutyStart": "2026-12-10T17:30:00+03:00",
-   "dutyEnd": "2026-12-11T08:00:00+03:00",
+   "name": "Beyza Eczanesi",
+   "address": "Yeni Mah. Şehit Ersoy Cad. 38/AB-22",
+   "phone": "0382 502 5551",
+   "dutyStart": "2026-12-11T17:30:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 38.755249,
-   "lng": 34.070145
+   "lat": 38.742256,
+   "lng": 34.042747
   },
   {
    "district": "Sultanhanı",
-   "name": "Umut Eczanesi",
-   "address": "İSTİKAMET MAH. REİS FAHRİ SOLAK CAD. NO:61/A",
-   "phone": "0382 242 3343",
-   "dutyStart": "2026-12-10T18:00:00+03:00",
-   "dutyEnd": "2026-12-11T08:00:00+03:00",
+   "name": "Ayşegül Eczanesi",
+   "address": "TÜRKİSTAN MAH.REİS ALİ SOLAK SOKAK NO:2B",
+   "phone": "0530 481 1556",
+   "dutyStart": "2026-12-11T18:00:00+03:00",
+   "dutyEnd": "2026-12-12T08:00:00+03:00",
    "approved": true,
-   "lat": 38.245155,
-   "lng": 33.542992
+   "lat": 38.246521,
+   "lng": 33.558167
   }
  ]
 }

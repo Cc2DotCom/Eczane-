@@ -1,8 +1,8 @@
 {
  "city": "Trabzon",
  "code": 61,
- "dutyDay": "2026-12-10",
- "updatedAt": "2026-12-10T06:19:58.125Z",
+ "dutyDay": "2026-12-11",
+ "updatedAt": "2026-12-11T06:40:47.925Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,8 +10,8 @@
    "name": "Merkez Eczanesi",
    "address": "Orta Mah. Hürriyet Cad. No: 9A",
    "phone": "0541 479 2814",
-   "dutyStart": "2026-12-09T08:30:00+03:00",
-   "dutyEnd": "2026-12-09T18:30:00+03:00",
+   "dutyStart": "2026-12-11T08:30:00+03:00",
+   "dutyEnd": "2026-12-11T18:30:00+03:00",
    "approved": true,
    "lat": 40.873417,
    "lng": 39.425621
