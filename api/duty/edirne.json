@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-12T08:15:35.431Z",
+ "updatedAt": "2026-12-12T22:00:08.426Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -15,17 +15,6 @@
    "approved": true,
    "lat": 41.669869,
    "lng": 26.566392
-  },
-  {
-   "district": "Merkez",
-   "name": "Gölet Eczanesi",
-   "address": "Şükrüpaşa Mah.Bülent Ecevit Bulvarı Uzun Kardeşler Sit.B-Blok No:15/B",
-   "phone": "02842352023",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.669257,
-   "lng": 26.591075
   },
   {
    "district": "Merkez",

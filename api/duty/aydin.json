@@ -2,7 +2,7 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-12T08:15:18.236Z",
+ "updatedAt": "2026-12-12T21:59:54.061Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
   {
@@ -290,17 +290,6 @@
    "approved": true,
    "lat": 37.556435,
    "lng": 27.835686
-  },
-  {
-   "district": "Köşk",
-   "name": "Büşra Eczanesi",
-   "address": "ÇARŞI MAH. OSMAN AKÇA SOK. NO:15/1 DAİ:1",
-   "phone": "02564611006",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.855583,
-   "lng": 28.060922
   },
   {
    "district": "Köşk",
