@@ -1,42 +1,53 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-11",
- "updatedAt": "2026-12-11T06:40:58.454Z",
+ "dutyDay": "2026-12-12",
+ "updatedAt": "2026-12-12T08:16:13.328Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Hekimoğlu Eczanesi",
-   "address": "VANYOLU MAH. KARA YUSUF BEY BULVARI DIŞKAPI NO:102F",
-   "phone": "0539 893 4206",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-12T10:00:00+03:00",
+   "name": "Hayat Eczanesi",
+   "address": "Kışla Mah. Çınarlı Cad. 1038 Sok. No:93/3",
+   "phone": "0432 351 7672",
+   "dutyStart": "2026-12-12T13:00:00+03:00",
+   "dutyEnd": "2026-12-13T10:00:00+03:00",
    "approved": true,
-   "lat": 39.024395,
-   "lng": 43.369846
+   "lat": 39.017025,
+   "lng": 43.352211
+  },
+  {
+   "district": "Erciş",
+   "name": "Mervan Eczanesi",
+   "address": "Kışla Mah. Şehitler Cad. Dış Kapı No: 43AD",
+   "phone": "0541 624 1269",
+   "dutyStart": "2026-12-12T13:00:00+03:00",
+   "dutyEnd": "2026-12-13T10:00:00+03:00",
+   "approved": true,
+   "lat": 39.023251,
+   "lng": 43.355724
   },
   {
    "district": "Gürpınar",
-   "name": "Güleşce Eczanesi",
-   "address": "Cumhuriyet Mah. Cumhuriyet Cad. No:12B",
-   "phone": "0552 932 6392",
-   "dutyStart": "2026-12-11T16:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:00:00+03:00",
+   "name": "Güzelsu Eczanesi",
+   "address": "Akpınar Mah. Mezbaha Cad. No:1",
+   "phone": "0531 701 7064",
+   "dutyStart": "2026-12-12T08:00:00+03:00",
+   "dutyEnd": "2026-12-13T08:00:00+03:00",
    "approved": true,
-   "lat": 38.323879,
-   "lng": 43.405628
+   "lat": 38.335182,
+   "lng": 43.411015
   },
   {
    "district": "Muradiye",
-   "name": "Merkez Eczanesi",
-   "address": "Yenişehir Mah. Hastane Cad. Dış Kapı No: 39-41",
-   "phone": "0552 076 4944",
-   "dutyStart": "2026-12-11T17:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:00:00+03:00",
+   "name": "Yuva Eczanesi",
+   "address": "Yenişehir Mah. 117. Sok. 7-9A",
+   "phone": "0536 784 2330",
+   "dutyStart": "2026-12-12T08:00:00+03:00",
+   "dutyEnd": "2026-12-13T08:00:00+03:00",
    "approved": true,
-   "lat": 38.989384,
-   "lng": 43.76009
+   "lat": 38.989006,
+   "lng": 43.760014
   }
  ]
 }

@@ -2,30 +2,19 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-12T06:36:03.315Z",
+ "updatedAt": "2026-12-12T08:15:51.153Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
   {
    "district": "Melikgazi",
-   "name": "Yeşilyurt Eczanesi",
-   "address": "YEŞİLYURT MAH. 3220. CAD. NO:8/2D",
-   "phone": "03525132288",
+   "name": "İrmak Eczanesi",
+   "address": "GAVREMOGLU MH.N.NACI YAZGAN CD.N0:13/D",
+   "phone": "03522228264",
    "dutyStart": "2026-12-12T08:30:00+03:00",
    "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 38.792786,
-   "lng": 35.621207
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Enar Eczanesi",
-   "address": "HACI SAKI MAH.KENARCIK SOKAK N0:8/E",
-   "phone": "03523364025",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.722356,
-   "lng": 35.480235
+   "lat": 38.718961,
+   "lng": 35.493331
   },
   {
    "district": "Kocasinan",
@@ -39,15 +28,15 @@
    "lng": 35.479702
   },
   {
-   "district": "Kocasinan",
-   "name": "Şimşek Eczanesi",
-   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulv. No:74",
-   "phone": "03523304878",
+   "district": "Melikgazi",
+   "name": "Yeşilyurt Eczanesi",
+   "address": "YEŞİLYURT MAH. 3220. CAD. NO:8/2D",
+   "phone": "03525132288",
    "dutyStart": "2026-12-12T08:30:00+03:00",
    "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 38.770314,
-   "lng": 35.413245
+   "lat": 38.792786,
+   "lng": 35.621207
   },
   {
    "district": "Melikgazi",
@@ -61,6 +50,17 @@
    "lng": 35.581702
   },
   {
+   "district": "Kocasinan",
+   "name": "Enar Eczanesi",
+   "address": "HACI SAKI MAH.KENARCIK SOKAK N0:8/E",
+   "phone": "03523364025",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.722356,
+   "lng": 35.480235
+  },
+  {
    "district": "Melikgazi",
    "name": "Ömer Faruk Eczanesi",
    "address": "Demokrasi Mah. Şehit. Hikmet Gülnar Sk. 24/A",
@@ -72,15 +72,70 @@
    "lng": 35.604179
   },
   {
-   "district": "Melikgazi",
-   "name": "İrmak Eczanesi",
-   "address": "GAVREMOGLU MH.N.NACI YAZGAN CD.N0:13/D",
-   "phone": "03522228264",
+   "district": "Kocasinan",
+   "name": "Şimşek Eczanesi",
+   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulv. No:74",
+   "phone": "03523304878",
    "dutyStart": "2026-12-12T08:30:00+03:00",
    "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 38.718961,
-   "lng": 35.493331
+   "lat": 38.770314,
+   "lng": 35.413245
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Fenercioğlu Eczanesi",
+   "address": "Erkilet Osmangazi Mah. 49. Sk. No:10/A Osmanlı Camii - Sağlık Ocağı Yanı",
+   "phone": "03524088838",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.789186,
+   "lng": 35.45639
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Lokman Eczanesi",
+   "address": "Köşk Mahallesi, Köşk Caddesi, 53/A",
+   "phone": "03522351520",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.719404,
+   "lng": 35.512246
+  },
+  {
+   "district": "Talas",
+   "name": "Sevinç Eczanesi",
+   "address": "BAHÇELİEVLER MAH. TEPEBAĞLAR CAD. NO 44/D TALAS/KAYSERİ",
+   "phone": "03524377264",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.686123,
+   "lng": 35.546565
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Hanımeli Eczanesi",
+   "address": "Fevziçakmak Mah. Mustafa Kemal Paşa Bulv. 122/C",
+   "phone": "03524085551",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.728849,
+   "lng": 35.496752
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Bünyan Şifa Eczanesi",
+   "address": "Erciyesevler Mah. Şehit Yüzbaşı Levent Çetinkaya Sok. No:15/B",
+   "phone": "03529998048",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.734551,
+   "lng": 35.528078
   },
   {
    "district": "Melikgazi",
@@ -105,39 +160,6 @@
    "lng": 35.475269
   },
   {
-   "district": "Kocasinan",
-   "name": "Fenercioğlu Eczanesi",
-   "address": "Erkilet Osmangazi Mah. 49. Sk. No:10/A Osmanlı Camii - Sağlık Ocağı Yanı",
-   "phone": "03524088838",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.789186,
-   "lng": 35.45639
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Bünyan Şifa Eczanesi",
-   "address": "Erciyesevler Mah. Şehit Yüzbaşı Levent Çetinkaya Sok. No:15/B",
-   "phone": "03529998048",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.734551,
-   "lng": 35.528078
-  },
-  {
-   "district": "Talas",
-   "name": "Sevinç Eczanesi",
-   "address": "BAHÇELİEVLER MAH. TEPEBAĞLAR CAD. NO 44/D TALAS/KAYSERİ",
-   "phone": "03524377264",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.686123,
-   "lng": 35.546565
-  },
-  {
    "district": "Melikgazi",
    "name": "Enes Güler Eczanesi",
    "address": "Tınaztepe Mah. 302. Sk. No:97",
@@ -147,28 +169,6 @@
    "approved": true,
    "lat": 38.735309,
    "lng": 35.382564
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Lokman Eczanesi",
-   "address": "Köşk Mahallesi, Köşk Caddesi, 53/A",
-   "phone": "03522351520",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.719404,
-   "lng": 35.512246
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Hanımeli Eczanesi",
-   "address": "Fevziçakmak Mah. Mustafa Kemal Paşa Bulv. 122/C",
-   "phone": "03524085551",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.728849,
-   "lng": 35.496752
   },
   {
    "district": "Talas",
