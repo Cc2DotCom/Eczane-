@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:20:27.197Z",
+ "generatedAt": "2026-12-12T02:24:59.373Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -303,8 +303,8 @@
    "slug": "kayseri",
    "code": 38,
    "dutyDay": "2026-12-11",
-   "updatedAt": "2026-12-11T08:06:38.328Z",
-   "count": 14
+   "updatedAt": "2026-12-12T02:24:37.318Z",
+   "count": 5
   },
   {
    "city": "Kırklareli",
@@ -335,7 +335,7 @@
    "slug": "konya",
    "code": 42,
    "dutyDay": "2026-12-11",
-   "updatedAt": "2026-12-11T08:06:42.565Z",
+   "updatedAt": "2026-12-12T02:24:42.410Z",
    "count": 0
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-11",
-   "updatedAt": "2026-12-11T08:06:45.985Z",
+   "updatedAt": "2026-12-12T02:24:46.243Z",
    "count": 5
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-11",
-   "updatedAt": "2026-12-11T08:06:50.414Z",
+   "updatedAt": "2026-12-12T02:24:51.512Z",
    "count": 6
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-11",
-   "updatedAt": "2026-12-11T23:20:23.209Z",
+   "updatedAt": "2026-12-12T02:24:56.842Z",
    "count": 1
   },
   {
