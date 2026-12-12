@@ -1,86 +1,86 @@
 {
  "city": "Kırıkkale",
  "code": 71,
- "dutyDay": "2026-12-11",
- "updatedAt": "2026-12-11T06:41:09.808Z",
+ "dutyDay": "2026-12-12",
+ "updatedAt": "2026-12-12T06:37:15.589Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Balışeyh",
-   "name": "Feyza Eczanesi",
-   "address": "YENİ MAH. SAMSUN CAD. NO:21/A BALIŞEYH/KIRIKKALE",
-   "phone": "0536 292 6648",
-   "dutyStart": "2026-12-11T18:30:00+03:00",
-   "dutyEnd": "2026-12-12T08:30:00+03:00",
+   "name": "Balışeyh Eczanesi",
+   "address": "Yeni Mah. 43. Sok. No:14/B Balışeyh/KIRIKKALE",
+   "phone": "0541 953 2755",
+   "dutyStart": "2026-12-12T18:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 39.909851,
-   "lng": 33.717113
+   "lat": 39.916218,
+   "lng": 33.715801
   },
   {
    "district": "Delice",
    "name": "Delice Eczanesi",
    "address": "CUMHURİYET MAH. ATATÜRK BULVARI NO:6/C DELİCE/KIRIKKALE",
    "phone": "0530 433 2265",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-11T22:00:00+03:00",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-12T22:00:00+03:00",
    "approved": true,
    "lat": 39.94426,
    "lng": 34.032265
   },
   {
    "district": "Karakeçili",
-   "name": "Metin Eczanesi",
-   "address": "KURTULUŞ MAH.İNÖNÜ CAD. NO:1/C KARAKEÇİLİ/KIRIKKALE",
-   "phone": "0318 474 3033",
-   "dutyStart": "2026-12-11T18:30:00+03:00",
-   "dutyEnd": "2026-12-12T08:30:00+03:00",
+   "name": "Karakeçili Eczanesi",
+   "address": "Fatih Sultan Mehmet Mahallesi Hürriyet Caddesi No:4/A Karakeçili / Kırıkkale",
+   "phone": "0505 681 7381",
+   "dutyStart": "2026-12-12T18:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 39.59354,
-   "lng": 33.378311
+   "lat": 39.593029,
+   "lng": 33.378559
   },
   {
    "district": "Keskin",
-   "name": "Rana Eczanesi",
-   "address": "BOZKURT MAH.MERT SOK:NO:36 KESKİN/KIRIKKALE",
-   "phone": "3 185 153 257_",
-   "dutyStart": "2026-12-11T18:30:00+03:00",
-   "dutyEnd": "2026-12-12T08:30:00+03:00",
+   "name": "Keskin Merkez Eczanesi",
+   "address": "YENİCE MAH. PROF. DR. BEŞİR ATALAY CADDESİ NO.18/A KESKİN/KIRIKKALE",
+   "phone": "0533 425 0405",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 39.67366,
-   "lng": 33.615814
+   "lat": 39.673607,
+   "lng": 33.615318
   },
   {
    "district": "Merkez",
-   "name": "Kirikkale Eczanesi",
-   "address": "TEPEBAŞI MAH.RAUF DENKTAŞ BUL.NO:50/B KIRIKKALE",
-   "phone": "0318 256 6692",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:30:00+03:00",
+   "name": "Üçerler Eczanesi",
+   "address": "ZAFER CAD. NO:4/B MERKEZ/KIRIKKALE",
+   "phone": "0318 225 0264",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 39.846203,
-   "lng": 33.508022
+   "lat": 39.840191,
+   "lng": 33.505581
   },
   {
    "district": "Merkez",
-   "name": "Şeyma Eczanesi",
-   "address": "YAYLACIK MAH. 367.SOK. NO:1/A KIRIKKALE",
-   "phone": "0318 224 0346",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:30:00+03:00",
+   "name": "Volkan Eczanesi",
+   "address": "BAĞLARBAŞI MAH.DR.AHMET AY CAD. NO:6/B MERKEZ/KIRIKKALE",
+   "phone": "0318 233 7942",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 39.842731,
-   "lng": 33.498112
+   "lat": 39.861691,
+   "lng": 33.480446
   },
   {
    "district": "Yahşihan",
-   "name": "Hayat Eczanesi",
-   "address": "YENİŞEHİR MAH. 260.SOK. NO:2/D YAHŞİHAN/KIRIKKALE",
-   "phone": "0318 224 0660",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:30:00+03:00",
+   "name": "Erdal Eczanesi",
+   "address": "ALAATTİN MAH.60.SOK. NO:3/A YAHŞİHAN/KIRIKKALE",
+   "phone": "0543 833 0316",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 39.869762,
-   "lng": 33.455738
+   "lat": 39.848072,
+   "lng": 33.452366
   }
  ]
 }

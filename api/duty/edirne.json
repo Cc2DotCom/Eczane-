@@ -1,97 +1,97 @@
 {
  "city": "Edirne",
  "code": 22,
- "dutyDay": "2026-12-11",
- "updatedAt": "2026-12-11T08:06:24.941Z",
+ "dutyDay": "2026-12-12",
+ "updatedAt": "2026-12-12T06:35:13.019Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Akin Eczanesi",
-   "address": "SARAÇLAR CAD.NO:26",
-   "phone": "2842123906",
+   "name": "Ayşekadın Eczanesi",
+   "address": "ABDURRAHMAN MAH. ATATÜRK BULVARI NO:273 İÇ KAPI NO:16",
+   "phone": "02846060609",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.676233,
-   "lng": 26.552803
+   "lat": 41.669869,
+   "lng": 26.566392
   },
   {
    "district": "Merkez",
-   "name": "Korkut Eczanesi",
-   "address": "EDİRNE ESKİ DEVLET HASTANESİ KARŞISI SARICAPAŞA MAH.ÇUKURÇEŞME SOK.NO:17",
-   "phone": "02842255999",
+   "name": "Gölet Eczanesi",
+   "address": "Şükrüpaşa Mah.Bülent Ecevit Bulvarı Uzun Kardeşler Sit.B-Blok No:15/B",
+   "phone": "02842352023",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.674858,
-   "lng": 26.561623
+   "lat": 41.669257,
+   "lng": 26.591075
   },
   {
    "district": "Merkez",
-   "name": "Edirne Yüksel Eczanesi",
-   "address": "FATİH MAH. ALPARSLAN TÜRKEŞ CAD. ALİVA RESİDANCE NO:14/74 SULTAN 1. MURAT DEV. HAST. KARŞISI",
-   "phone": "02845021128",
+   "name": "Eren Savaşçı Eczanesi",
+   "address": "1. MURAT MAH. GÜNAYDIN SOK. ÇAKIR1 APT.NO:10(MARGİ OUTLET YANI) EDİRNE",
+   "phone": "02842366364",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.652633,
-   "lng": 26.605255
+   "lat": 41.661304,
+   "lng": 26.582536
   },
   {
    "district": "Enez",
-   "name": "Hayat Eczanesi",
-   "address": "YENI MAH.MILLI EGEMENLIK CAD. NO:9/A",
-   "phone": "2848116564",
+   "name": "Saglik Eczanesi",
+   "address": "KALE CAD. NO:9/A",
+   "phone": "2848116090",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.724876,
-   "lng": 26.086899
+   "lat": 40.724737,
+   "lng": 26.084178
   },
   {
    "district": "Havsa",
-   "name": "Derman Eczanesi",
-   "address": "23 KASIM CAD.NO:4/D",
-   "phone": "2843361549",
+   "name": "Yavuz Eczanesi",
+   "address": "UZUNKÖPRÜ CAD. NO:5/B",
+   "phone": "2843362473",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.549707,
-   "lng": 26.822156
+   "lat": 41.548864,
+   "lng": 26.821615
   },
   {
    "district": "İpsala",
-   "name": "Çitil Eczanesi",
-   "address": "KAPUCU MAH. KURTULUŞ CAD. NO:167/B İPSALA",
-   "phone": "02846164040",
+   "name": "Coskun Eczanesi",
+   "address": "BAYRAMBEY MAH.ENEZ CAD NO:2",
+   "phone": "2846161050",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.928146,
-   "lng": 26.391578
+   "lat": 40.922143,
+   "lng": 26.383545
   },
   {
    "district": "Keşan",
-   "name": "Uysal Eczanesi",
-   "address": "YUKARI ZAFERİYE MAH. ŞEHİT UZAMAN ÇAVUŞ CAHİT ERGİN SOK. NO:32/A",
-   "phone": "02847149020",
+   "name": "Toker Eczanesi",
+   "address": "YUKARI ZAFERIYE MAH.NECATI ISCAN CAD.NO:1",
+   "phone": "2847143565",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.848652,
-   "lng": 26.637734
+   "lat": 40.850297,
+   "lng": 26.637509
   },
   {
    "district": "Lalapaşa",
-   "name": "Yaren Eczanesi",
-   "address": "MERKEZ MAH. ŞEHİT ER AHMET BİNGÖL SOK. NO:1/D LALAPAŞA",
-   "phone": "02843214082",
+   "name": "Sevil Eczanesi",
+   "address": "CUMHURIYET CAD.NO:36/B",
+   "phone": "2843214032",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.839159,
-   "lng": 26.735825
+   "lat": 41.839311,
+   "lng": 26.732826
   },
   {
    "district": "Meriç",
@@ -106,14 +106,14 @@
   },
   {
    "district": "Uzunköprü",
-   "name": "Sözer Eczanesi",
-   "address": "GAZI CAD.NO:48",
-   "phone": "2845137833",
+   "name": "Günes Eczanesi",
+   "address": "GAZI CAD.TELLİ ÇESME MEYDANI NO:50",
+   "phone": "02845136750",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.268454,
-   "lng": 26.685268
+   "lat": 41.268416,
+   "lng": 26.685299
   },
   {
    "district": "Süloğlu",

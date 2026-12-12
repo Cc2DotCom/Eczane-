@@ -1,8 +1,8 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-11",
- "updatedAt": "2026-12-11T06:41:22.146Z",
+ "dutyDay": "2026-12-12",
+ "updatedAt": "2026-12-12T06:37:24.749Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,44 +10,44 @@
    "name": "Can Eczanesi",
    "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
    "phone": "0551 230 5253",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:00:00+03:00",
+   "dutyStart": "2026-12-12T13:00:00+03:00",
+   "dutyEnd": "2026-12-13T08:00:00+03:00",
    "approved": true,
    "lat": 39.871346,
    "lng": 44.514355
   },
   {
    "district": "Aralık",
-   "name": "Yavuz Eczanesi",
-   "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
-   "phone": "0476 227 7475",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:00:00+03:00",
+   "name": "Özlem Eczanesi",
+   "address": "Köprüler Mahallesi, Atatürk Caddesi, No: 29/A",
+   "phone": "0476 411 2244",
+   "dutyStart": "2026-12-12T13:00:00+03:00",
+   "dutyEnd": "2026-12-13T08:00:00+03:00",
    "approved": true,
-   "lat": 39.873154,
-   "lng": 44.515427
+   "lat": 39.874458,
+   "lng": 44.515343
   },
   {
    "district": "Merkez",
-   "name": "Güneş Eczanesi",
-   "address": "Söğütlü mah. Şamil cad. No:5/A",
-   "phone": "0476 227 4849",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:00:00+03:00",
+   "name": "Merkez Eczanesi",
+   "address": "Söğütlü Mah. Atatürk Cad. No:44",
+   "phone": "0476 227 8008",
+   "dutyStart": "2026-12-12T13:00:00+03:00",
+   "dutyEnd": "2026-12-13T08:00:00+03:00",
    "approved": true,
-   "lat": 39.923435,
-   "lng": 44.047108
+   "lat": 39.923088,
+   "lng": 44.045925
   },
   {
    "district": "Tuzluca",
-   "name": "İrem Eczanesi",
-   "address": "Cumhuriyet Mh. Yakup Ulutaş Cd. No:6/4",
-   "phone": "0507 714 4357",
-   "dutyStart": "2026-12-11T18:00:00+03:00",
-   "dutyEnd": "2026-12-12T08:00:00+03:00",
+   "name": "Aydin Eczanesi",
+   "address": "Cumhuriyet mahallesi , sağlık ocağı yolu sokak No: 14",
+   "phone": "0538 983 0845",
+   "dutyStart": "2026-12-12T13:00:00+03:00",
+   "dutyEnd": "2026-12-13T08:00:00+03:00",
    "approved": true,
-   "lat": 40.040417,
-   "lng": 43.662785
+   "lat": 40.040909,
+   "lng": 43.663303
   }
  ]
 }

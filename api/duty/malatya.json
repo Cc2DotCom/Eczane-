@@ -1,15 +1,15 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-11",
- "updatedAt": "2026-12-12T02:24:46.243Z",
+ "dutyDay": "2026-12-12",
+ "updatedAt": "2026-12-12T06:36:19.467Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Yildirim Eczanesi",
-   "address": "HAMİDİYE MAH. EMEKSİZ CD. ALT GEÇİT ÜSTÜ BEDEN MAĞAZASI 30M. ÜSTÜ",
-   "phone": "04223237077",
+   "name": "Samet Eczanesi",
+   "address": "CEVHERİZADE MAH. ÖZDEN SOK. AİLE VE SOSYAL HİZM. İL MÜD. KARŞISI NO:40/A",
+   "phone": "04223234404",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -18,47 +18,47 @@
   },
   {
    "district": "Merkez",
-   "name": "Esma Eczanesi",
-   "address": "GÖZTEPE MH. FEVZİ ÇAKMAK CD. SULTANLAR SARAYI KIZ YURDU AŞAGISI GÖZTEPE SAĞLIK OCAĞI KARŞISI",
-   "phone": "04223218135",
+   "name": "Başak Eczanesi",
+   "address": "HASTANE CAD. BATTALGAZİ DEVLET HASTANESİ KARŞ.",
+   "phone": "05333252024",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3593479,
-   "lng": 38.3431236
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Merkez",
-   "name": "Annem Eczanesi",
-   "address": "İNÖNÜ MAH. İSTASYON CAD. İSTASYON CAMİ YANI KÖMÜR TEVZİ YOLU",
-   "phone": "05459230544",
+   "name": "İpek Begüm Eczanesi",
+   "address": "İNÖNÜ MAH.ABDULKADİR ERİŞ CAD .NO :25/A (Tektut kebap ilerisi İstasyon Asm karşısı)",
+   "phone": "05077885545",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3514958,
-   "lng": 38.2849893
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Merkez",
-   "name": "Özcan Eczanesi",
-   "address": "KARAKAVAK MAH. ESKİ FEN LİSESİ ARKASI KARAKAVAK SAĞLIK OCAĞI KARŞISI",
-   "phone": "04225045577",
+   "name": "Limon Eczanesi",
+   "address": "Özalper mah. Gülümser cad. Fahri kayahan il sağlık müdürlüğü arkası",
+   "phone": "04222128953",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.338765,
-   "lng": 38.2594628
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Battalgazi",
-   "name": "Aksu Eczanesi",
-   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. 15/B BATTALGAZİ SEMT POLİKLİNİĞİ KARŞISI BATTALGAZİ/MALATYA",
-   "phone": "05064433444",
+   "name": "Menengiç Eczanesi",
+   "address": "Meydanbaşı Mah. Osman ATEŞ Cad . No:85 Menengiç Eczanesi Battalgazi/MALATYA",
+   "phone": "04229991023",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4265267,
-   "lng": 38.3666997
+   "lat": 38.4138473,
+   "lng": 38.363356
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
