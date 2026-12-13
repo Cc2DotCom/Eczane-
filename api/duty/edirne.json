@@ -1,64 +1,97 @@
 {
  "city": "Edirne",
  "code": 22,
- "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T05:14:31.751Z",
+ "dutyDay": "2026-12-13",
+ "updatedAt": "2026-12-13T06:29:12.288Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Ayşekadın Eczanesi",
-   "address": "ABDURRAHMAN MAH. ATATÜRK BULVARI NO:273 İÇ KAPI NO:16",
-   "phone": "02846060609",
+   "name": "İncinur Eczanesi",
+   "address": "KIYIK CAD.NO:160",
+   "phone": "2842251435",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.669869,
-   "lng": 26.566392
+   "lat": 41.678487,
+   "lng": 26.569509
   },
   {
    "district": "Merkez",
-   "name": "Eren Savaşçı Eczanesi",
-   "address": "1. MURAT MAH. GÜNAYDIN SOK. ÇAKIR1 APT.NO:10(MARGİ OUTLET YANI) EDİRNE",
-   "phone": "02842366364",
+   "name": "Pirko Eczanesi",
+   "address": "MİTHATPAŞA MAH. BALIKPAZARI CAD.NO:30/C EDİRNE",
+   "phone": "02842255838",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.661304,
-   "lng": 26.582536
+   "lat": 41.674236,
+   "lng": 26.550912
+  },
+  {
+   "district": "Merkez",
+   "name": "Altierler Eczanesi",
+   "address": "KOCASİNAN MAHALLESİ MUAMMER AKSOY CADDESİ KARABIÇAK AYÇA APT. NO:31 1 NOLU DÜKKAN MERKEZ EDİRNE",
+   "phone": "02842362209",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.652833,
+   "lng": 26.595436
+  },
+  {
+   "district": "Enez",
+   "name": "Saygin Eczanesi",
+   "address": "GAZI ÖMERBEY MAH. KALE CAD. NO:11",
+   "phone": "2848116147",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 40.724814,
+   "lng": 26.084344
   },
   {
    "district": "Havsa",
-   "name": "Yavuz Eczanesi",
-   "address": "UZUNKÖPRÜ CAD. NO:5/B",
-   "phone": "2843362473",
+   "name": "Gün Eczanesi",
+   "address": "HACI ISA MAH.23 KASIM CAD. NO:22/F",
+   "phone": "05334610130",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.548864,
-   "lng": 26.821615
+   "lat": 41.549489,
+   "lng": 26.821152
+  },
+  {
+   "district": "İpsala",
+   "name": "İpsala Taş Eczanesi",
+   "address": "bayrambey mah. dr sadık ahmet caddesı 75/b",
+   "phone": "02846162284",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 40.917259,
+   "lng": 26.380692
   },
   {
    "district": "Keşan",
-   "name": "Toker Eczanesi",
-   "address": "YUKARI ZAFERIYE MAH.NECATI ISCAN CAD.NO:1",
-   "phone": "2847143565",
+   "name": "Banguoglu Eczanesi",
+   "address": "MUSTAFA KEMAL PAŞA MAH. RASİM ERGENE CAD. ENSA APT.NO:103/20",
+   "phone": "02847140000",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.850297,
-   "lng": 26.637509
+   "lat": 40.852364,
+   "lng": 26.639418
   },
   {
    "district": "Lalapaşa",
-   "name": "Sevil Eczanesi",
-   "address": "CUMHURIYET CAD.NO:36/B",
-   "phone": "2843214032",
+   "name": "Yaren Eczanesi",
+   "address": "MERKEZ MAH. ŞEHİT ER AHMET BİNGÖL SOK. NO:1/D LALAPAŞA",
+   "phone": "02843214082",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.839311,
-   "lng": 26.732826
+   "lat": 41.839159,
+   "lng": 26.735825
   },
   {
    "district": "Meriç",
@@ -73,14 +106,14 @@
   },
   {
    "district": "Uzunköprü",
-   "name": "Günes Eczanesi",
-   "address": "GAZI CAD.TELLİ ÇESME MEYDANI NO:50",
-   "phone": "02845136750",
+   "name": "Bizim Eczanesi",
+   "address": "KAVAK MAH.BÜLENT ÇAKIR CAD.NO:52/1",
+   "phone": "2845131756",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.268416,
-   "lng": 26.685299
+   "lat": 41.271051,
+   "lng": 26.703906
   },
   {
    "district": "Süloğlu",

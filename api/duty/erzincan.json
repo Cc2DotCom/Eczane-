@@ -1,8 +1,8 @@
 {
  "city": "Erzincan",
  "code": 24,
- "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-12T06:35:19.095Z",
+ "dutyDay": "2026-12-13",
+ "updatedAt": "2026-12-13T06:29:18.497Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,8 +10,8 @@
    "name": "Çayırlı Eczanesi",
    "address": "ATATÜRK MAHALLESİ HÜKÜMET CADDESİ NO:19 ÇAYIRLI/ ERZİNCAN",
    "phone": "0446 311 3257",
-   "dutyStart": "2026-12-12T14:30:00+03:00",
-   "dutyEnd": "2026-12-13T08:30:00+03:00",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
    "approved": true,
    "lat": 39.807289,
    "lng": 40.037506
@@ -21,66 +21,66 @@
    "name": "Altinkent Eczanesi",
    "address": "ABDULLAHPAŞA MAH. HÜKÜMET CAD. AK PLAZA ZEMİN KAT NO: 1 İLİÇ/ERZİNCAN",
    "phone": "0446 711 2400",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T08:30:00+03:00",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
    "approved": true,
    "lat": 39.456501,
    "lng": 38.564213
   },
   {
    "district": "Merkez",
-   "name": "Can Firat Eczanesi",
-   "address": "ATATÜRK MAHALLESİ ALİ KEMALİ CADDESİ NO:29/C ERZİNCAN",
-   "phone": "0446 212 0077",
-   "dutyStart": "2026-12-12T18:00:00+03:00",
-   "dutyEnd": "2026-12-13T00:00:00+03:00",
+   "name": "Mengüceli Eczanesi",
+   "address": "KARAAĞAÇ MAHALLESİ FEVZİPAŞA CAD. NO:60/A",
+   "phone": "0446 226 6626",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
    "approved": true,
-   "lat": 39.75172,
-   "lng": 39.495659
+   "lat": 39.746094,
+   "lng": 39.498375
   },
   {
    "district": "Merkez",
-   "name": "Dünya Eczanesi",
-   "address": "TAKSİM MAHALLESİ 13 ŞUBAT CADDESİ NO:58/B",
-   "phone": "0446 228 5447",
-   "dutyStart": "2026-12-12T18:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:30:00+03:00",
+   "name": "Şebnem Eczanesi",
+   "address": "ATATÜRK MAHALLESİ FEVZİPAŞA CADDESİ NO:41/A",
+   "phone": "0446 223 2051",
+   "dutyStart": "2026-12-13T10:00:00+03:00",
+   "dutyEnd": "2026-12-14T00:00:00+03:00",
    "approved": true,
-   "lat": 39.737679,
-   "lng": 39.48872
+   "lat": 39.746487,
+   "lng": 39.497921
   },
   {
    "district": "Refahiye",
-   "name": "Kübra Nur Eczanesi",
-   "address": "HÖKÜMET MAHALLESİ ŞEHİT METİN DAĞ SOKAK NO:4/B",
-   "phone": "0446 611 3238",
-   "dutyStart": "2026-12-12T18:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:30:00+03:00",
+   "name": "Lokman Hekim Eczanesi",
+   "address": "KEMALİYE MAH. ERZİNCAN CAD. NO:8 REFAHİYE / ERZİNCAN",
+   "phone": "0446 611 2201",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
    "approved": true,
-   "lat": 39.89917,
-   "lng": 38.768185
+   "lat": 39.899727,
+   "lng": 38.768826
   },
   {
    "district": "Tercan",
-   "name": "Yeni Barış Eczanesi",
-   "address": "KAZIM KARABEKİR MAH. KERVANSARAY CAD. NO:13/C TERCAN/ERZİNCAN",
-   "phone": "0505 429 8717",
-   "dutyStart": "2026-12-12T12:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:00:00+03:00",
+   "name": "Emrah Eczanesi",
+   "address": "KAZIM KARABEKİR MAH. KERVANSARAY CAD. NO:41/B TERCAN/ERZİNCAN",
+   "phone": "0446 441 2425",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
    "approved": true,
-   "lat": 39.778606,
-   "lng": 40.380493
+   "lat": 39.778683,
+   "lng": 40.380032
   },
   {
    "district": "Üzümlü",
-   "name": "Üzümlü Eczanesi",
-   "address": "FATİH MAH. ERZİNCAN BULVARI NO:112/B ÜZÜMLÜ / ERZİNCAN",
-   "phone": "0530 662 5624",
-   "dutyStart": "2026-12-12T18:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:30:00+03:00",
+   "name": "Nur Eczanesi",
+   "address": "FATİH MAHALLESİ ERZİNCAN BULVARI 114/C ÜZÜMLÜ/ERZİNCAN",
+   "phone": "0446 502 4445",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
    "approved": true,
-   "lat": 39.697853,
-   "lng": 39.683887
+   "lat": 39.697678,
+   "lng": 39.683681
   }
  ]
 }

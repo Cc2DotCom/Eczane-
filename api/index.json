@@ -1,653 +1,653 @@
 {
- "generatedAt": "2026-12-13T05:15:04.774Z",
+ "generatedAt": "2026-12-13T06:31:49.754Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
    "city": "Adana",
    "slug": "adana",
    "code": 1,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:08.104Z",
-   "count": 37
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:09.157Z",
+   "count": 34
   },
   {
    "city": "Adıyaman",
    "slug": "adiyaman",
    "code": 2,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:09.836Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:10.932Z",
    "count": 9
   },
   {
    "city": "Afyonkarahisar",
    "slug": "afyonkarahisar",
    "code": 3,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:11.548Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:12.719Z",
    "count": 15
   },
   {
    "city": "Ağrı",
    "slug": "agri",
    "code": 4,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:13.250Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:14.539Z",
    "count": 9
   },
   {
    "city": "Amasya",
    "slug": "amasya",
    "code": 5,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:14.971Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:16.293Z",
    "count": 7
   },
   {
    "city": "Ankara",
    "slug": "ankara",
    "code": 6,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:25.832Z",
-   "count": 48
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:23.302Z",
+   "count": 50
   },
   {
    "city": "Antalya",
    "slug": "antalya",
    "code": 7,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:30.643Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:26.841Z",
    "count": 35
   },
   {
    "city": "Artvin",
    "slug": "artvin",
    "code": 8,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:12.165Z",
-   "count": 0
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:30.335Z",
+   "count": 9
   },
   {
    "city": "Aydın",
    "slug": "aydin",
    "code": 9,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:16.944Z",
-   "count": 9
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:36.699Z",
+   "count": 33
   },
   {
    "city": "Balıkesir",
    "slug": "balikesir",
    "code": 10,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:47.855Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:46.840Z",
    "count": 30
   },
   {
    "city": "Bilecik",
    "slug": "bilecik",
    "code": 11,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:49.597Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:48.625Z",
    "count": 5
   },
   {
    "city": "Bingöl",
    "slug": "bingol",
    "code": 12,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:51.309Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:50.397Z",
    "count": 5
   },
   {
    "city": "Bitlis",
    "slug": "bitlis",
    "code": 13,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:53.039Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:52.169Z",
    "count": 8
   },
   {
    "city": "Bolu",
    "slug": "bolu",
    "code": 14,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:34:54.775Z",
-   "count": 7
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:53.943Z",
+   "count": 8
   },
   {
    "city": "Burdur",
    "slug": "burdur",
    "code": 15,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:28.294Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:57.463Z",
    "count": 0
   },
   {
    "city": "Bursa",
    "slug": "bursa",
    "code": 16,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:01.054Z",
-   "count": 35
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:28:59.833Z",
+   "count": 36
   },
   {
    "city": "Çanakkale",
    "slug": "canakkale",
    "code": 17,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:02.783Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:01.617Z",
    "count": 15
   },
   {
    "city": "Çankırı",
    "slug": "cankiri",
    "code": 18,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:04.486Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:03.400Z",
    "count": 13
   },
   {
    "city": "Çorum",
    "slug": "corum",
    "code": 19,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:06.200Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:05.177Z",
    "count": 16
   },
   {
    "city": "Denizli",
    "slug": "denizli",
    "code": 20,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:07.940Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:06.941Z",
    "count": 23
   },
   {
    "city": "Diyarbakır",
    "slug": "diyarbakir",
    "code": 21,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:09.634Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:08.741Z",
    "count": 23
   },
   {
    "city": "Edirne",
    "slug": "edirne",
    "code": 22,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:31.751Z",
-   "count": 8
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:12.288Z",
+   "count": 11
   },
   {
    "city": "Elazığ",
    "slug": "elazig",
    "code": 23,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:16.321Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:15.650Z",
    "count": 9
   },
   {
    "city": "Erzincan",
    "slug": "erzincan",
    "code": 24,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:19.095Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:18.497Z",
    "count": 7
   },
   {
    "city": "Erzurum",
    "slug": "erzurum",
    "code": 25,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:20.828Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:20.285Z",
    "count": 20
   },
   {
    "city": "Eskişehir",
    "slug": "eskisehir",
    "code": 26,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:36.367Z",
-   "count": 12
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:23.790Z",
+   "count": 16
   },
   {
    "city": "Gaziantep",
    "slug": "gaziantep",
    "code": 27,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:31.502Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:31.884Z",
    "count": 19
   },
   {
    "city": "Giresun",
    "slug": "giresun",
    "code": 28,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:33.773Z",
-   "count": 17
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:33.802Z",
+   "count": 14
   },
   {
    "city": "Gümüşhane",
    "slug": "gumushane",
    "code": 29,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:35.504Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:35.562Z",
    "count": 6
   },
   {
    "city": "Hakkari",
    "slug": "hakkari",
    "code": 30,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:40.829Z",
-   "count": 2
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:39.117Z",
+   "count": 5
   },
   {
    "city": "Hatay",
    "slug": "hatay",
    "code": 31,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:42.137Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:42.488Z",
    "count": 27
   },
   {
    "city": "Isparta",
    "slug": "isparta",
    "code": 32,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:43.835Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:44.246Z",
    "count": 9
   },
   {
    "city": "Mersin",
    "slug": "mersin",
    "code": 33,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:46.670Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:48.178Z",
    "count": 25
   },
   {
    "city": "İstanbul",
    "slug": "istanbul",
    "code": 34,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:52.387Z",
-   "count": 118
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:57.473Z",
+   "count": 138
   },
   {
    "city": "İzmir",
    "slug": "izmir",
    "code": 35,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:55.856Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:29:59.270Z",
    "count": 67
   },
   {
    "city": "Kars",
    "slug": "kars",
    "code": 36,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:58.148Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:01.034Z",
    "count": 7
   },
   {
    "city": "Kastamonu",
    "slug": "kastamonu",
    "code": 37,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:35:59.886Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:02.823Z",
    "count": 23
   },
   {
    "city": "Kayseri",
    "slug": "kayseri",
    "code": 38,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:45.379Z",
-   "count": 7
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:06.381Z",
+   "count": 14
   },
   {
    "city": "Kırklareli",
    "slug": "kirklareli",
    "code": 39,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:05.993Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:09.072Z",
    "count": 11
   },
   {
    "city": "Kırşehir",
    "slug": "kirsehir",
    "code": 40,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:08.284Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:12.017Z",
    "count": 4
   },
   {
    "city": "Kocaeli",
    "slug": "kocaeli",
    "code": 41,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:10.874Z",
-   "count": 34
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:14.869Z",
+   "count": 25
   },
   {
    "city": "Konya",
    "slug": "konya",
    "code": 42,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:49.756Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:18.401Z",
    "count": 0
   },
   {
    "city": "Kütahya",
    "slug": "kutahya",
    "code": 43,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:16.033Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:20.185Z",
    "count": 13
   },
   {
    "city": "Malatya",
    "slug": "malatya",
    "code": 44,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:53.233Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:23.747Z",
    "count": 5
   },
   {
    "city": "Manisa",
    "slug": "manisa",
    "code": 45,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:23.455Z",
-   "count": 30
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:29.924Z",
+   "count": 23
   },
   {
    "city": "Kahramanmaraş",
    "slug": "kahramanmaras",
    "code": 46,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:25.223Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:31.683Z",
    "count": 18
   },
   {
    "city": "Mardin",
    "slug": "mardin",
    "code": 47,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:28.007Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:33.428Z",
    "count": 12
   },
   {
    "city": "Muğla",
    "slug": "mugla",
    "code": 48,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:30.321Z",
-   "count": 36
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:35.205Z",
+   "count": 35
   },
   {
    "city": "Muş",
    "slug": "mus",
    "code": 49,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:14:57.572Z",
-   "count": 0
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:38.721Z",
+   "count": 7
   },
   {
    "city": "Nevşehir",
    "slug": "nevsehir",
    "code": 50,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:36.648Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:41.545Z",
    "count": 9
   },
   {
    "city": "Niğde",
    "slug": "nigde",
    "code": 51,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:38.363Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:43.307Z",
    "count": 7
   },
   {
    "city": "Ordu",
    "slug": "ordu",
    "code": 52,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:41.200Z",
-   "count": 22
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:45.681Z",
+   "count": 19
   },
   {
    "city": "Rize",
    "slug": "rize",
    "code": 53,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:42.911Z",
-   "count": 8
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:47.462Z",
+   "count": 6
   },
   {
    "city": "Sakarya",
    "slug": "sakarya",
    "code": 54,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:44.621Z",
-   "count": 18
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:49.829Z",
+   "count": 20
   },
   {
    "city": "Samsun",
    "slug": "samsun",
    "code": 55,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:46.917Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:52.186Z",
    "count": 22
   },
   {
    "city": "Siirt",
    "slug": "siirt",
    "code": 56,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:48.664Z",
-   "count": 9
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:53.928Z",
+   "count": 6
   },
   {
    "city": "Sinop",
    "slug": "sinop",
    "code": 57,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:50.371Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:55.690Z",
    "count": 7
   },
   {
    "city": "Sivas",
    "slug": "sivas",
    "code": 58,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:52.092Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:57.440Z",
    "count": 12
   },
   {
    "city": "Tekirdağ",
    "slug": "tekirdag",
    "code": 59,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T08:16:08.207Z",
-   "count": 28
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:30:59.799Z",
+   "count": 24
   },
   {
    "city": "Tokat",
    "slug": "tokat",
    "code": 60,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T08:16:10.133Z",
-   "count": 12
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:02.181Z",
+   "count": 11
   },
   {
    "city": "Trabzon",
    "slug": "trabzon",
    "code": 61,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:57.249Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:03.939Z",
    "count": 1
   },
   {
    "city": "Tunceli",
    "slug": "tunceli",
    "code": 62,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:36:58.958Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:05.717Z",
    "count": 3
   },
   {
    "city": "Şanlıurfa",
    "slug": "sanliurfa",
    "code": 63,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:01.828Z",
-   "count": 18
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:11.582Z",
+   "count": 17
   },
   {
    "city": "Uşak",
    "slug": "usak",
    "code": 64,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:03.527Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:13.370Z",
    "count": 8
   },
   {
    "city": "Van",
    "slug": "van",
    "code": 65,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T08:16:13.328Z",
-   "count": 4
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:15.696Z",
+   "count": 3
   },
   {
    "city": "Yozgat",
    "slug": "yozgat",
    "code": 66,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:06.961Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:17.449Z",
    "count": 14
   },
   {
    "city": "Zonguldak",
    "slug": "zonguldak",
    "code": 67,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T08:16:15.231Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:19.229Z",
    "count": 19
   },
   {
    "city": "Aksaray",
    "slug": "aksaray",
    "code": 68,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:10.436Z",
-   "count": 8
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:21.002Z",
+   "count": 7
   },
   {
    "city": "Bayburt",
    "slug": "bayburt",
    "code": 69,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:12.138Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:22.789Z",
    "count": 3
   },
   {
    "city": "Karaman",
    "slug": "karaman",
    "code": 70,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T08:16:17.138Z",
-   "count": 8
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:24.557Z",
+   "count": 7
   },
   {
    "city": "Kırıkkale",
    "slug": "kirikkale",
    "code": 71,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:15.589Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:26.325Z",
    "count": 7
   },
   {
    "city": "Batman",
    "slug": "batman",
    "code": 72,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:17.306Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:28.671Z",
    "count": 9
   },
   {
    "city": "Şırnak",
    "slug": "sirnak",
    "code": 73,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:19.044Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:30.426Z",
    "count": 6
   },
   {
    "city": "Bartın",
    "slug": "bartin",
    "code": 74,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:20.745Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:32.189Z",
    "count": 6
   },
   {
    "city": "Ardahan",
    "slug": "ardahan",
    "code": 75,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:22.461Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:33.971Z",
    "count": 4
   },
   {
    "city": "Iğdır",
    "slug": "igdir",
    "code": 76,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:24.749Z",
-   "count": 4
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:35.749Z",
+   "count": 5
   },
   {
    "city": "Yalova",
    "slug": "yalova",
    "code": 77,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:26.523Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:37.648Z",
    "count": 6
   },
   {
    "city": "Karabük",
    "slug": "karabuk",
    "code": 78,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:28.267Z",
-   "count": 7
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:39.422Z",
+   "count": 6
   },
   {
    "city": "Kilis",
    "slug": "kilis",
    "code": 79,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-13T05:15:02.189Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:42.942Z",
    "count": 2
   },
   {
    "city": "Osmaniye",
    "slug": "osmaniye",
    "code": 80,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:38.161Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:47.972Z",
    "count": 8
   },
   {
    "city": "Düzce",
    "slug": "duzce",
    "code": 81,
-   "dutyDay": "2026-12-12",
-   "updatedAt": "2026-12-12T06:37:40.460Z",
+   "dutyDay": "2026-12-13",
+   "updatedAt": "2026-12-13T06:31:49.739Z",
    "count": 11
   }
  ]

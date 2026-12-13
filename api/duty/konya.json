@@ -1,10 +1,10 @@
 {
  "city": "Konya",
  "code": 42,
- "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T05:14:49.756Z",
+ "dutyDay": "2026-12-13",
+ "updatedAt": "2026-12-13T06:30:18.401Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [],
  "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hakk"
 }

@@ -1,10 +1,109 @@
 {
  "city": "Artvin",
  "code": 8,
- "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T05:14:12.165Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "dutyDay": "2026-12-13",
+ "updatedAt": "2026-12-13T06:28:30.335Z",
+ "source": "Trabzon Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Aylin Keskin Eczanesi",
+   "address": "ÇARŞI MAH.İNÖNÜ CAD.NO:63 PTT NİN YANI MERKEZ DOLMUŞ DURAĞININ KARŞISI",
+   "phone": "04662121015",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.180488,
+   "lng": 41.820114
+  },
+  {
+   "district": "Ardanuç",
+   "name": "Deniz Eczanesi",
+   "address": "MERKEZ MAH. 7 MART CAD. ÖMER NOYAN SOK. NO:21/F",
+   "phone": "04666114219",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.121758,
+   "lng": 42.065987
+  },
+  {
+   "district": "Arhavi",
+   "name": "Bayraktar Eczanesi",
+   "address": "MUSAZADE MAH. ŞHT. ÜSTĞ. GÖKHAN YAVUZ CAD. NO:2A ARHAVİ",
+   "phone": "04663124320",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.352281,
+   "lng": 41.30724
+  },
+  {
+   "district": "Borçka",
+   "name": "Cebeci Eczanesi",
+   "address": "CUMHURİYET MEYDANI NO:2",
+   "phone": "04664152589",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.362078,
+   "lng": 41.676784
+  },
+  {
+   "district": "Hopa",
+   "name": "Mihrap Eczanesi",
+   "address": "SUNDURA MAHALLESİ LİSE CADDESİ NO:68/A",
+   "phone": "04663513553",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.38706,
+   "lng": 41.42036
+  },
+  {
+   "district": "Murgul",
+   "name": "Göktaş Eczanesi",
+   "address": "İSRAFİL KIŞLA CAD. NO 117-Z01",
+   "phone": "04667113740",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.278474,
+   "lng": 41.56313
+  },
+  {
+   "district": "Şavşat",
+   "name": "Özışık Eczanesi",
+   "address": "YENİKÖY MAH.HÜKÜMET CAD.NO:2/B",
+   "phone": "04665173200",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.252283,
+   "lng": 42.357178
+  },
+  {
+   "district": "Yusufeli",
+   "name": "Koçak Eczanesi",
+   "address": "KAZIM KARABEKİR MAH. RECEP TAYYİP ERDOĞAN CAD. NO:15/A",
+   "phone": "04668113634",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.80945,
+   "lng": 41.523817
+  },
+  {
+   "district": "Kemalpaşa",
+   "name": "Ayça Eczanesi",
+   "address": "UZUNYALI MAH. İNÖNÜ CAD. NO:98/A",
+   "phone": "04662122220",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.486228,
+   "lng": 41.529156
+  }
+ ],
+ "sourceUrl": "https://www.trabzoneczaciodasi.org.tr/nobetci-eczaneler/8"
 }

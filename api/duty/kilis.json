@@ -1,15 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T05:15:02.189Z",
+ "dutyDay": "2026-12-13",
+ "updatedAt": "2026-12-13T06:31:42.942Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Neba Eczanesi",
-   "address": "İsmet Paşa Mahallesi Doğan Güreş Paşa Bulvarı No :42/A (İslahiye Yolu Üzeri)",
-   "phone": "03488138585",
+   "name": "Belgin Eczanesi",
+   "address": "KARTALBEY MAH.MUSTAFA BAYTAZ CAD. NO: 27/A (KİLİS LİSESİ CİVARI)",
+   "phone": "03488132741",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -18,9 +18,9 @@
   },
   {
    "district": "Merkez",
-   "name": "Şekeroğlu Eczanesi",
-   "address": "KARA ALİ MAH. TÜRBEDAR SOK. NO:1/A (AKCURUN CİVARI)",
-   "phone": "03488138383",
+   "name": "Gamze Eczanesi- Kilis Eczanesi",
+   "address": "MEHMET RIFAT KAZANCIOĞLU MAHALLESİ SABİT ERENTÜRK CAD. NO:26/A (KAYABAŞ CAMİ ARKASI)",
+   "phone": "03488142474",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

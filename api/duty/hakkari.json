@@ -1,31 +1,64 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T05:14:40.829Z",
+ "dutyDay": "2026-12-13",
+ "updatedAt": "2026-12-13T06:29:39.117Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Derman Eczanesi Eczanesi",
-   "address": "PEHLİVAN MAH. HASTANE CAD. 814. SK TAHİR EĞE APT. 1 NO:1 MERKEZ HAKKARİ",
-   "phone": "04382118084",
+   "name": "Beyaz Eczanesi",
+   "address": "DAĞGÖL MAH.RECEP TAYİP ERDOĞAN BULVARI MUSA PALA BLOK NO:22C/1",
+   "phone": "05411153972",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.572955,
-   "lng": 43.73206
+   "lat": 37.573517,
+   "lng": 43.734631
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Yakut Eczanesi",
+   "address": "Cengiz Topel caddesi zagros iş merkezi yanı no: 86/C",
+   "phone": "04383515357",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.56958,
+   "lng": 44.2846
+  },
+  {
+   "district": "Çukurca",
+   "name": "Çukurca Eczanesi",
+   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
+   "phone": "4385112666",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.247182,
+   "lng": 43.613637
   },
   {
    "district": "Şemdinli",
-   "name": "Bahar Eczanesi",
-   "address": "MERKEZ MAH. VATAN CAD.NO:17/A",
-   "phone": "04384613122",
+   "name": "Mavi Eczanesi",
+   "address": "BEŞEVLER MAH.CUMHURİYET CAD.NO:96/A",
+   "phone": "05312972080",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.306194,
-   "lng": 44.573294
+   "lat": 37.308802,
+   "lng": 44.570835
+  },
+  {
+   "district": "Şemdinli",
+   "name": "Aki Eczanesi",
+   "address": "MERKEZ MAH. VATAN CADDESİ NO:12/A",
+   "phone": "04384613320",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.080915,
+   "lng": 44.310193
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"

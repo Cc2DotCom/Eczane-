@@ -1,53 +1,64 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-12T06:37:24.749Z",
+ "dutyDay": "2026-12-13",
+ "updatedAt": "2026-12-13T06:31:35.749Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
-  {
-   "district": "Aralık",
-   "name": "Can Eczanesi",
-   "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
-   "phone": "0551 230 5253",
-   "dutyStart": "2026-12-12T13:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:00:00+03:00",
-   "approved": true,
-   "lat": 39.871346,
-   "lng": 44.514355
-  },
   {
    "district": "Aralık",
    "name": "Özlem Eczanesi",
    "address": "Köprüler Mahallesi, Atatürk Caddesi, No: 29/A",
    "phone": "0476 411 2244",
-   "dutyStart": "2026-12-12T13:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:00:00+03:00",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
    "approved": true,
    "lat": 39.874458,
    "lng": 44.515343
   },
   {
-   "district": "Merkez",
-   "name": "Merkez Eczanesi",
-   "address": "Söğütlü Mah. Atatürk Cad. No:44",
-   "phone": "0476 227 8008",
-   "dutyStart": "2026-12-12T13:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:00:00+03:00",
+   "district": "Aralık",
+   "name": "Yavuz Eczanesi",
+   "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
+   "phone": "0476 227 7475",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
    "approved": true,
-   "lat": 39.923088,
-   "lng": 44.045925
+   "lat": 39.873154,
+   "lng": 44.515427
+  },
+  {
+   "district": "Merkez",
+   "name": "Iğdır Eczanesi",
+   "address": "Cumhuriyet Mahallesi Millet Caddesi No:26/A Merkez/IĞDIR",
+   "phone": "0553 930 1357",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.91861,
+   "lng": 44.046013
+  },
+  {
+   "district": "Merkez",
+   "name": "Yusufoğlu Eczanesi",
+   "address": "Emek Mah.Fatih CAD.14/D Merkez",
+   "phone": "0535 831 3604",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.919003,
+   "lng": 44.039597
   },
   {
    "district": "Tuzluca",
-   "name": "Aydin Eczanesi",
-   "address": "Cumhuriyet mahallesi , sağlık ocağı yolu sokak No: 14",
-   "phone": "0538 983 0845",
-   "dutyStart": "2026-12-12T13:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:00:00+03:00",
+   "name": "Tuzluca Sağlık Eczanesi",
+   "address": "Cumhuriyet Mahallesi, Sağlık Ocağı Yolu, No:35/A",
+   "phone": "0476 311 2323",
+   "dutyStart": "2026-12-13T08:00:00+03:00",
+   "dutyEnd": "2026-12-14T08:00:00+03:00",
    "approved": true,
-   "lat": 40.040909,
-   "lng": 43.663303
+   "lat": 40.041077,
+   "lng": 43.663776
   }
  ]
 }
