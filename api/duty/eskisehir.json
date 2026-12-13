@@ -2,7 +2,7 @@
  "city": "Eskişehir",
  "code": 26,
  "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T01:06:53.809Z",
+ "updatedAt": "2026-12-13T05:14:36.367Z",
  "source": "Eskişehir Eczacı Odası",
  "pharmacies": [
   {
@@ -94,17 +94,6 @@
    "lng": 30.967621
   },
   {
-   "district": "Beylikova",
-   "name": "Beylikova Eczanesi",
-   "address": "YENI MH.INÖNÜ CD.NO:75/7 YENİ MAHALLE İNÖNÜ CADDESİ NO: 75/G",
-   "phone": "02225313258",
-   "dutyStart": "2026-12-12T08:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:00:00+03:00",
-   "approved": true,
-   "lat": 39.690636,
-   "lng": 31.205262
-  },
-  {
    "district": "Çifteler",
    "name": "Saraç Eczanesi",
    "address": "ADALAR MAH. 1. HALIÇI SOK.35/A ÇIFTELER",
@@ -136,17 +125,6 @@
    "approved": true,
    "lat": 39.86643,
    "lng": 31.495924
-  },
-  {
-   "district": "Seyitgazi",
-   "name": "Can Eczanesi",
-   "address": "YUNUS MAH. KAZIM SAKARYA CAD. NO:15/C",
-   "phone": "02226712001",
-   "dutyStart": "2026-12-12T08:00:00+03:00",
-   "dutyEnd": "2026-12-13T08:00:00+03:00",
-   "approved": true,
-   "lat": 39.445704,
-   "lng": 30.696069
   },
   {
    "district": "Sivrihisar",

@@ -2,7 +2,7 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T01:06:58.928Z",
+ "updatedAt": "2026-12-13T05:14:40.829Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
@@ -15,39 +15,6 @@
    "approved": true,
    "lat": 37.572955,
    "lng": 43.73206
-  },
-  {
-   "district": "Yüksekova",
-   "name": "Sanat Eczanesi",
-   "address": "Çarşı merkez Cengiz Topel cad. İran pasajı karşısı no:26/b",
-   "phone": "04383512222",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.571519,
-   "lng": 44.282142
-  },
-  {
-   "district": "Yüksekova",
-   "name": "Bulutlar Eczanesi",
-   "address": "YÜKSEKOVA DEVLET HAST.KARŞ.NO:1/1",
-   "phone": "",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.56754,
-   "lng": 44.229473
-  },
-  {
-   "district": "Şemdinli",
-   "name": "Derman Eczanesi",
-   "address": "KARŞIYAKA MAH. ÇEVREYOLU CAD. NO:60/4-E",
-   "phone": "04384113274",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.3087,
-   "lng": 44.569983
   },
   {
    "district": "Şemdinli",

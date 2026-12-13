@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T01:06:48.648Z",
+ "updatedAt": "2026-12-13T05:14:31.751Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -28,17 +28,6 @@
    "lng": 26.582536
   },
   {
-   "district": "Enez",
-   "name": "Saglik Eczanesi",
-   "address": "KALE CAD. NO:9/A",
-   "phone": "2848116090",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 40.724737,
-   "lng": 26.084178
-  },
-  {
    "district": "Havsa",
    "name": "Yavuz Eczanesi",
    "address": "UZUNKÖPRÜ CAD. NO:5/B",
@@ -48,17 +37,6 @@
    "approved": true,
    "lat": 41.548864,
    "lng": 26.821615
-  },
-  {
-   "district": "İpsala",
-   "name": "Coskun Eczanesi",
-   "address": "BAYRAMBEY MAH.ENEZ CAD NO:2",
-   "phone": "2846161050",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 40.922143,
-   "lng": 26.383545
   },
   {
    "district": "Keşan",

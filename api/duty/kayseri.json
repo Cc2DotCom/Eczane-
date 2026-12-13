@@ -2,19 +2,30 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-12",
- "updatedAt": "2026-12-13T01:07:04.216Z",
+ "updatedAt": "2026-12-13T05:14:45.379Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
   {
-   "district": "Melikgazi",
-   "name": "Yeşilyurt Eczanesi",
-   "address": "YEŞİLYURT MAH. 3220. CAD. NO:8/2D",
-   "phone": "03525132288",
+   "district": "Kocasinan",
+   "name": "Şimşek Eczanesi",
+   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulv. No:74",
+   "phone": "03523304878",
    "dutyStart": "2026-12-12T08:30:00+03:00",
    "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 38.792786,
-   "lng": 35.621207
+   "lat": 38.770314,
+   "lng": 35.413245
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Ömer Faruk Eczanesi",
+   "address": "Demokrasi Mah. Şehit. Hikmet Gülnar Sk. 24/A",
+   "phone": "03522480002",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.765917,
+   "lng": 35.604179
   },
   {
    "district": "Melikgazi",
@@ -29,6 +40,17 @@
   },
   {
    "district": "Melikgazi",
+   "name": "Yeşilyurt Eczanesi",
+   "address": "YEŞİLYURT MAH. 3220. CAD. NO:8/2D",
+   "phone": "03525132288",
+   "dutyStart": "2026-12-12T08:30:00+03:00",
+   "dutyEnd": "2026-12-13T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.792786,
+   "lng": 35.621207
+  },
+  {
+   "district": "Melikgazi",
    "name": "İrmak Eczanesi",
    "address": "GAVREMOGLU MH.N.NACI YAZGAN CD.N0:13/D",
    "phone": "03522228264",
@@ -40,14 +62,14 @@
   },
   {
    "district": "Kocasinan",
-   "name": "Şimşek Eczanesi",
-   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulv. No:74",
-   "phone": "03523304878",
+   "name": "Enar Eczanesi",
+   "address": "HACI SAKI MAH.KENARCIK SOKAK N0:8/E",
+   "phone": "03523364025",
    "dutyStart": "2026-12-12T08:30:00+03:00",
    "dutyEnd": "2026-12-13T08:30:00+03:00",
    "approved": true,
-   "lat": 38.770314,
-   "lng": 35.413245
+   "lat": 38.722356,
+   "lng": 35.480235
   },
   {
    "district": "Kocasinan",
@@ -59,28 +81,6 @@
    "approved": true,
    "lat": 38.725452,
    "lng": 35.479702
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Ömer Faruk Eczanesi",
-   "address": "Demokrasi Mah. Şehit. Hikmet Gülnar Sk. 24/A",
-   "phone": "03522480002",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.765917,
-   "lng": 35.604179
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Enar Eczanesi",
-   "address": "HACI SAKI MAH.KENARCIK SOKAK N0:8/E",
-   "phone": "03523364025",
-   "dutyStart": "2026-12-12T08:30:00+03:00",
-   "dutyEnd": "2026-12-13T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.722356,
-   "lng": 35.480235
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
