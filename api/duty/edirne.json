@@ -2,20 +2,9 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-13",
- "updatedAt": "2026-12-13T06:29:12.288Z",
+ "updatedAt": "2026-12-13T21:23:48.669Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "İncinur Eczanesi",
-   "address": "KIYIK CAD.NO:160",
-   "phone": "2842251435",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.678487,
-   "lng": 26.569509
-  },
   {
    "district": "Merkez",
    "name": "Pirko Eczanesi",
