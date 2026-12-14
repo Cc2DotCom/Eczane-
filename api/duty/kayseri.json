@@ -2,31 +2,9 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-13",
- "updatedAt": "2026-12-14T00:48:31.196Z",
+ "updatedAt": "2026-12-14T04:25:35.107Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Kocasinan",
-   "name": "Korkmaz Eczanesi",
-   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulvarı No:74/J",
-   "phone": "03523266262",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.7707,
-   "lng": 35.413167
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Çınarım Eczanesi",
-   "address": "BEYAZŞEHİR MAH. 4096 SK. NO:12",
-   "phone": "03522221075",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.785087,
-   "lng": 35.590161
-  },
   {
    "district": "Melikgazi",
    "name": "Cıngıllıoğlu Eczanesi",
@@ -37,6 +15,17 @@
    "approved": true,
    "lat": 38.719028,
    "lng": 35.493403
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Korkmaz Eczanesi",
+   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulvarı No:74/J",
+   "phone": "03523266262",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.7707,
+   "lng": 35.413167
   },
   {
    "district": "Kocasinan",
@@ -59,6 +48,17 @@
    "approved": true,
    "lat": 38.728294,
    "lng": 35.479856
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Çınarım Eczanesi",
+   "address": "BEYAZŞEHİR MAH. 4096 SK. NO:12",
+   "phone": "03522221075",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.785087,
+   "lng": 35.590161
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
