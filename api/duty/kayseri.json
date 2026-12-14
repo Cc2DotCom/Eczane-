@@ -2,9 +2,42 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-13",
- "updatedAt": "2026-12-13T21:24:02.922Z",
+ "updatedAt": "2026-12-14T00:48:31.196Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
+  {
+   "district": "Kocasinan",
+   "name": "Korkmaz Eczanesi",
+   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulvarı No:74/J",
+   "phone": "03523266262",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.7707,
+   "lng": 35.413167
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Çınarım Eczanesi",
+   "address": "BEYAZŞEHİR MAH. 4096 SK. NO:12",
+   "phone": "03522221075",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.785087,
+   "lng": 35.590161
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Cıngıllıoğlu Eczanesi",
+   "address": "Hunat Mah. Nuh Naci Yazgan Cad. No:13/B İbni Sina Hastanesi Yanı Geriatri Merkezi (İl Sağlık Müdürlüğü-Eski Verem Hastanesi) Karşısı",
+   "phone": "03522316331",
+   "dutyStart": "2026-12-13T08:30:00+03:00",
+   "dutyEnd": "2026-12-14T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.719028,
+   "lng": 35.493403
+  },
   {
    "district": "Kocasinan",
    "name": "Polat Eczanesi",
@@ -26,138 +59,6 @@
    "approved": true,
    "lat": 38.728294,
    "lng": 35.479856
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Çınarım Eczanesi",
-   "address": "BEYAZŞEHİR MAH. 4096 SK. NO:12",
-   "phone": "03522221075",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.785087,
-   "lng": 35.590161
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Korkmaz Eczanesi",
-   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulvarı No:74/J",
-   "phone": "03523266262",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.7707,
-   "lng": 35.413167
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Cıngıllıoğlu Eczanesi",
-   "address": "Hunat Mah. Nuh Naci Yazgan Cad. No:13/B İbni Sina Hastanesi Yanı Geriatri Merkezi (İl Sağlık Müdürlüğü-Eski Verem Hastanesi) Karşısı",
-   "phone": "03522316331",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.719028,
-   "lng": 35.493403
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Lidya Eczanesi",
-   "address": "DANİŞMENTGAZİ MAH. REŞADİYE SOKAK NO:30/D",
-   "phone": "",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.675389,
-   "lng": 35.474662
-  },
-  {
-   "district": "Talas",
-   "name": "Vardir Bir Hikmeti Eczanesi",
-   "address": "Mevlana Mah. Karasu Cad. 17/1",
-   "phone": "03525031331",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.712212,
-   "lng": 35.558861
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Huzur Eczanesi",
-   "address": "Altınoluk MAh. Sakar Cad. 16/B",
-   "phone": "03523553200",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.701172,
-   "lng": 35.444055
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Savaşer Eczanesi",
-   "address": "Sahabiye Mah. Ahmet Paşa Cad. No:69/ 1 C",
-   "phone": "03525132180",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.728449,
-   "lng": 35.491249
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Erdoğmuş Eczanesi",
-   "address": "Ertuğrul Gazi Mahallesi Hakikat Caddesi, 35/E",
-   "phone": "03525047454",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.793142,
-   "lng": 35.448764
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Fatih Eczanesi",
-   "address": "30 AGUSTOS MH.HASAN ESAT IŞIK BULV. 22/B",
-   "phone": "03523269935",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.746292,
-   "lng": 35.391721
-  },
-  {
-   "district": "Talas",
-   "name": "Soncan Eczanesi",
-   "address": "HARMAN MAH. ERHAN CAD. NO: 96",
-   "phone": "3524379365",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.682458,
-   "lng": 35.561796
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Kayseripark Meltem Zenger Eczanesi",
-   "address": "ALPARSLAN MAH. KIZILIRMAK CAD. NO: 120/A",
-   "phone": "03522355552",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.726895,
-   "lng": 35.517193
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Yildirim Beyazit Eczanesi",
-   "address": "YILDIRIM BEYAZIT MAH.FATIH CAD.YUNUS APT.NO:5",
-   "phone": "3522241948",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.729151,
-   "lng": 35.542413
   }
  ],
  "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
