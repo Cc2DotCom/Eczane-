@@ -1,53 +1,42 @@
 {
  "city": "Muş",
  "code": 49,
- "dutyDay": "2026-12-13",
- "updatedAt": "2026-12-14T00:48:45.111Z",
+ "dutyDay": "2026-12-14",
+ "updatedAt": "2026-12-14T06:31:53.318Z",
  "source": "Batman Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Tutku Eczanesi",
-   "address": "HÜRRİYET CAD. SGK KARŞISI",
-   "phone": "04362126466",
+   "name": "Demir Eczanesi",
+   "address": "CUMHURİYET CAD. TÜRK TELEKOM BİNASI KARŞISI",
+   "phone": "04362121383",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.743121,
-   "lng": 41.513126
-  },
-  {
-   "district": "Merkez",
-   "name": "Furkan Eczanesi",
-   "address": "SSK CADDESİ KARŞISI,SARAY ASM KARŞISI,LACİVERT SİTESİ ALTI",
-   "phone": "04365023434",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.742937,
-   "lng": 41.512716
+   "lat": 38.732367,
+   "lng": 41.491668
   },
   {
    "district": "Bulanık",
-   "name": "Enes Eczanesi",
-   "address": "KÜLTÜR MAH. ŞEHİT ÜSTEĞMEN SUAT İSHAKOĞLU CAD. NO:10/C (BULANIK MERKEZ CAMİ KARŞISI BELEDİYE YANI)",
-   "phone": "04363112100",
+   "name": "Hamide Eczanesi",
+   "address": "ÖZMAR MARKET ÇAPRAZI. İMAM ŞAFİ CAMİ ÇAPRAZI. ESKİ BİM YOLU ÜZERİ.",
+   "phone": "04363112030",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.092076,
-   "lng": 42.271749
+   "lat": 39.094179,
+   "lng": 42.269779
   },
   {
    "district": "Hasköy",
-   "name": "Yenıhasköy Eczanesi",
-   "address": "KÜLTÜR MAH HASTANE CAD NO:24",
-   "phone": "4364113020",
+   "name": "Derman Eczanesi",
+   "address": "VATAN MAH. SEFA DEMİRYÜREK CAD. NO:48/B",
+   "phone": "04364112323",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.683363,
-   "lng": 41.692677
+   "lat": 38.683236,
+   "lng": 41.691762
   },
   {
    "district": "Korkut",
@@ -62,25 +51,25 @@
   },
   {
    "district": "Malazgirt",
-   "name": "Derman Eczanesi",
-   "address": "SALTUKGAZİ MAH.HÜKÜMET KONAĞICAD.NO:1/F",
-   "phone": "04365114540",
+   "name": "Yaşam Eczanesi",
+   "address": "SELÇUKLU MAH.HASTANE CAD.NO:70/B MALAZGİRT/MUŞ",
+   "phone": "04365113601",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.14657,
-   "lng": 42.541759
+   "lat": 39.151962,
+   "lng": 42.550245
   },
   {
    "district": "Varto",
-   "name": "Derman Eczanesi",
-   "address": "GÜMGÜM MAH NO:101",
-   "phone": "04367112679",
+   "name": "Han Eczanesi",
+   "address": "GÜMGÜM MAH. SAĞLIK SOKAK NO:5/2A BLOK",
+   "phone": "04365024969",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.171343,
-   "lng": 41.455128
+   "lat": 39.170486,
+   "lng": 41.455843
   }
  ],
  "sourceUrl": "https://www.batmaneczaciodasi.org.tr/nobetci-eczaneler"

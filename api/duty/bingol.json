@@ -1,64 +1,86 @@
 {
  "city": "Bingöl",
  "code": 12,
- "dutyDay": "2026-12-13",
- "updatedAt": "2026-12-13T06:28:50.397Z",
+ "dutyDay": "2026-12-14",
+ "updatedAt": "2026-12-14T06:29:44.973Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Genç",
-   "name": "Kültür Eczanesi",
-   "address": "Kültür mah. bingöl cad. no:151/1 11E",
-   "phone": "0426 411 2505",
-   "dutyStart": "2026-12-13T08:00:00+03:00",
-   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "name": "Duru Eczanesi",
+   "address": "Kültür Mah. Bingöl Cad. No:28CA",
+   "phone": "0426 502 5858",
+   "dutyStart": "2026-12-14T18:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:00:00+03:00",
    "approved": true,
-   "lat": 38.749275,
-   "lng": 40.548634
+   "lat": 38.749226,
+   "lng": 40.550331
   },
   {
    "district": "Karlıova",
-   "name": "Ruken Eczanesi",
-   "address": "Kanireş mah. hastane cad. No18/1A",
-   "phone": "0538 256 6712",
-   "dutyStart": "2026-12-13T08:00:00+03:00",
-   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "name": "Karliova Eczanesi",
+   "address": "Kanireş Mahallesi Hastanesi Caddesi No:18/A",
+   "phone": "0426 511 2499",
+   "dutyStart": "2026-12-14T18:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:00:00+03:00",
    "approved": true,
-   "lat": 39.297661,
-   "lng": 41.012283
+   "lat": 39.297707,
+   "lng": 41.012314
   },
   {
    "district": "Merkez",
-   "name": "Erdem Eczanesi",
-   "address": "Yenişehir Mah. Hastane Cad. NO:11/A",
-   "phone": "0426 213 7733",
-   "dutyStart": "2026-12-13T08:00:00+03:00",
-   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "name": "Düzağaç Eczanesi",
+   "address": "SARAY MAHALLESİ SAĞLIK CADDESİ NO:26/B",
+   "phone": "0426 216 0054",
+   "dutyStart": "2026-12-14T18:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:30:00+03:00",
    "approved": true,
-   "lat": 38.884041,
-   "lng": 40.495255
+   "lat": 38.895943,
+   "lng": 40.514736
   },
   {
    "district": "Merkez",
-   "name": "Volkan Eczanesi",
-   "address": "İnalı Mahallesi Belediye Meclis Üyesi Ahmet Kaya Caddesi Moda Kültür Evleri No:14/1B",
-   "phone": "0426 213 1636",
-   "dutyStart": "2026-12-13T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T08:30:00+03:00",
+   "name": "Onur Eczanesi",
+   "address": "YENİŞEHİR MAH. İNÖNÜ CAD. NO:16/E",
+   "phone": "0426 213 7404",
+   "dutyStart": "2026-12-14T18:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:00:00+03:00",
    "approved": true,
-   "lat": 38.877338,
-   "lng": 40.52298
+   "lat": 38.885105,
+   "lng": 40.495972
   },
   {
    "district": "Solhan",
-   "name": "Yildiz Eczanesi",
-   "address": "Yeni Mahalle 345.Sokak No:6/B",
-   "phone": "0426 711 3737",
-   "dutyStart": "2026-12-13T08:00:00+03:00",
-   "dutyEnd": "2026-12-14T08:00:00+03:00",
+   "name": "Solhan Eczanesi",
+   "address": "YENİ MAH.345.SOK. NO:2/A",
+   "phone": "0426 711 2066",
+   "dutyStart": "2026-12-14T18:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:00:00+03:00",
    "approved": true,
-   "lat": 38.959042,
-   "lng": 41.039303
+   "lat": 38.959194,
+   "lng": 41.039173
+  },
+  {
+   "district": "Solhan",
+   "name": "Şifa Eczanesi",
+   "address": "YENİ MAHALLE HASTANE CAD. ULU CAMİİ PASAJI .NO.6 SOLHAN/BİNGÖL",
+   "phone": "0426 711 2474",
+   "dutyStart": "2026-12-14T18:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "approved": true,
+   "lat": 38.968002,
+   "lng": 41.055191
+  },
+  {
+   "district": "Solhan",
+   "name": "Şifa Eczanesi",
+   "address": "YENİ MAHALLE HASTANE CAD. ULU CAMİİ PASAJI .NO.6 SOLHAN/BİNGÖL",
+   "phone": "0426 711 2474",
+   "dutyStart": "2026-12-14T18:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "approved": true,
+   "lat": 38.968002,
+   "lng": 41.055191
   }
  ]
 }

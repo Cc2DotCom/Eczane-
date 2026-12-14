@@ -1,42 +1,42 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-13",
- "updatedAt": "2026-12-13T06:31:15.696Z",
+ "dutyDay": "2026-12-14",
+ "updatedAt": "2026-12-14T06:32:29.773Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Onur Eczanesi",
-   "address": "Latifiye Mah. İnönü Cad. Dış Kapı No:10C",
-   "phone": "0531 687 3754",
-   "dutyStart": "2026-12-13T10:00:00+03:00",
-   "dutyEnd": "2026-12-14T10:00:00+03:00",
+   "name": "Lokman Hekim Eczanesi",
+   "address": "KIŞLA MAHALLESİ ŞEHİTLER CADDESİ YENİ HASTANE KARŞISI NO:95/1 ERCİŞ/VAN",
+   "phone": "0432 351 3580",
+   "dutyStart": "2026-12-14T18:00:00+03:00",
+   "dutyEnd": "2026-12-15T10:00:00+03:00",
    "approved": true,
-   "lat": 39.028702,
-   "lng": 43.358791
+   "lat": 39.0172,
+   "lng": 43.352276
   },
   {
-   "district": "Erciş",
-   "name": "Öz Sevgi Eczanesi",
-   "address": "KIŞLA MAH. ÇINARLI CAD. NO:93/2",
-   "phone": "0432 351 9977",
-   "dutyStart": "2026-12-13T10:00:00+03:00",
-   "dutyEnd": "2026-12-14T10:00:00+03:00",
+   "district": "Gürpınar",
+   "name": "Gürpınar Eczanesi",
+   "address": "Akpınar Mahallesi Milli Egemenlik Caddesi No:7A",
+   "phone": "0542 489 7536",
+   "dutyStart": "2026-12-14T16:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:00:00+03:00",
    "approved": true,
-   "lat": 39.017437,
-   "lng": 43.352383
+   "lat": 38.325523,
+   "lng": 43.408688
   },
   {
    "district": "Muradiye",
-   "name": "Doğa Eczanesi",
-   "address": "Yenişehir Mahallesi Hastane Caddesi Dış Kapı No:37",
-   "phone": "0532 477 4998",
-   "dutyStart": "2026-12-13T08:00:00+03:00",
-   "dutyEnd": "2026-12-14T17:00:00+03:00",
+   "name": "Muradiye Eczanesi",
+   "address": "HASTANE CAD. NO:51/A",
+   "phone": "0432 451 2798",
+   "dutyStart": "2026-12-14T17:00:00+03:00",
+   "dutyEnd": "2026-12-15T08:00:00+03:00",
    "approved": true,
-   "lat": 38.989407,
-   "lng": 43.760136
+   "lat": 38.989254,
+   "lng": 43.759796
   }
  ]
 }
