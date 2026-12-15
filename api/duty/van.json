@@ -1,42 +1,42 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-14",
- "updatedAt": "2026-12-14T06:32:29.773Z",
+ "dutyDay": "2026-12-15",
+ "updatedAt": "2026-12-15T06:35:53.572Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Lokman Hekim Eczanesi",
-   "address": "KIŞLA MAHALLESİ ŞEHİTLER CADDESİ YENİ HASTANE KARŞISI NO:95/1 ERCİŞ/VAN",
-   "phone": "0432 351 3580",
-   "dutyStart": "2026-12-14T18:00:00+03:00",
-   "dutyEnd": "2026-12-15T10:00:00+03:00",
+   "name": "Mervan Eczanesi",
+   "address": "Kışla Mah. Şehitler Cad. Dış Kapı No: 43AD",
+   "phone": "0541 624 1269",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T10:00:00+03:00",
    "approved": true,
-   "lat": 39.0172,
-   "lng": 43.352276
+   "lat": 39.023251,
+   "lng": 43.355724
   },
   {
    "district": "Gürpınar",
-   "name": "Gürpınar Eczanesi",
-   "address": "Akpınar Mahallesi Milli Egemenlik Caddesi No:7A",
-   "phone": "0542 489 7536",
-   "dutyStart": "2026-12-14T16:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Güzelsu Eczanesi",
+   "address": "Akpınar Mah. Mezbaha Cad. No:1",
+   "phone": "0531 701 7064",
+   "dutyStart": "2026-12-15T16:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 38.325523,
-   "lng": 43.408688
+   "lat": 38.335182,
+   "lng": 43.411015
   },
   {
    "district": "Muradiye",
-   "name": "Muradiye Eczanesi",
-   "address": "HASTANE CAD. NO:51/A",
-   "phone": "0432 451 2798",
-   "dutyStart": "2026-12-14T17:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Şelale Eczanesi",
+   "address": "Yenişehir Mah. Vanyolu Cad. Dış Kapı No:80A",
+   "phone": "0505 091 2640",
+   "dutyStart": "2026-12-15T17:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 38.989254,
-   "lng": 43.759796
+   "lat": 38.988628,
+   "lng": 43.763264
   }
  ]
 }

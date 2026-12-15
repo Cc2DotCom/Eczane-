@@ -1,15 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-14",
- "updatedAt": "2026-12-15T01:27:57.245Z",
+ "dutyDay": "2026-12-15",
+ "updatedAt": "2026-12-15T06:36:22.009Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Ömür Eczanesi",
-   "address": "KANUNI SULTAN SÜLEYMAN MAHALLESI SÖRHABIL CADDESI NO:94",
-   "phone": "03488132053",
+   "name": "Öndeş Eczanesi",
+   "address": "Atatürk Mahallesi Atasoy Sokağı No:4/3 (ÇENGEL 112 CİVARI)",
+   "phone": "03488139962",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

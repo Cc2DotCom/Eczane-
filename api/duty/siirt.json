@@ -1,86 +1,86 @@
 {
  "city": "Siirt",
  "code": 56,
- "dutyDay": "2026-12-14",
- "updatedAt": "2026-12-14T06:32:09.649Z",
+ "dutyDay": "2026-12-15",
+ "updatedAt": "2026-12-15T06:35:37.354Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Baykan",
-   "name": "Volkan Eczanesi",
-   "address": "İnönü Mahallesi Turgut Özal Caddesi No:29/C",
-   "phone": "0543 870 3490",
-   "dutyStart": "2026-12-14T18:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Dilan Eczanesi",
+   "address": "İnönü Mahallesi 106. Sokak 4/4A",
+   "phone": "0543 498 7513",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 38.16217,
-   "lng": 41.783367
+   "lat": 38.161961,
+   "lng": 41.782089
   },
   {
    "district": "Eruh",
-   "name": "Çelik Eczanesi",
-   "address": "Fatih Mah. 105. Sokak. No: 9",
-   "phone": "0534 929 7416",
-   "dutyStart": "2026-12-14T18:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Derman Eczanesi",
+   "address": "Fatih Mahallesi 105. Sok. 3/A",
+   "phone": "0535 011 4035",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 37.747822,
-   "lng": 42.178753
+   "lat": 37.747746,
+   "lng": 42.179176
   },
   {
    "district": "Kurtalan",
-   "name": "Huzur Eczanesi",
-   "address": "Cumhuriyet Mah. 206. Sok. No: 3/B",
-   "phone": "0484 411 3366",
-   "dutyStart": "2026-12-14T18:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Yeni Kurtalan Eczanesi",
+   "address": "Fırat Mah. Beykent Cad. 25/A",
+   "phone": "0484 411 2223",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 37.927559,
-   "lng": 41.694046
+   "lat": 37.925495,
+   "lng": 41.700497
   },
   {
    "district": "Merkez",
-   "name": "Ela Eczanesi",
-   "address": "Kooperatif Mah. 1760. Sok. No: 16",
-   "phone": "0484 224 7722",
-   "dutyStart": "2026-12-14T18:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Nas Eczanesi",
+   "address": "KOOPERATİF MAH. HZ. FAKİRULLAH CAD. 149/17 SİİRT",
+   "phone": "0484 224 0880",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 37.928211,
-   "lng": 41.941536
+   "lat": 37.941261,
+   "lng": 41.936005
   },
   {
    "district": "Merkez",
-   "name": "Spor Eczanesi",
-   "address": "Bahçelievler Mahallesi Gaffar Okan Caddesi No:57/B",
-   "phone": "0545 773 9337",
-   "dutyStart": "2026-12-14T18:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Peker Eczanesi",
+   "address": "HZ.FAKİRULLAH CAD.NO:101/A SİİRT",
+   "phone": "0484 223 4279",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 37.929466,
-   "lng": 41.941513
+   "lat": 37.935463,
+   "lng": 41.93951
   },
   {
    "district": "Pervari",
-   "name": "Doğu Eczanesi",
-   "address": "AYDIN MAH.BEYAZID CAD.NO:7",
-   "phone": "0484 361 3042",
-   "dutyStart": "2026-12-14T18:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "AYDIN MAH.BEYAZIT CAD. NO: 5/A PERVARİ",
+   "phone": "0484 361 2270",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 37.933105,
-   "lng": 42.547466
+   "lat": 37.93322,
+   "lng": 42.547058
   },
   {
    "district": "Şirvan",
-   "name": "Aykut Eczanesi",
-   "address": "Küfre Mahallesi Şehit Yüzbaşı Hakkı Akyüz Caddesi No:23/A",
-   "phone": "0543 545 7547",
-   "dutyStart": "2026-12-14T18:00:00+03:00",
-   "dutyEnd": "2026-12-15T08:00:00+03:00",
+   "name": "Sudem Eczanesi",
+   "address": "Hakkı Akyüz Cad. No: 31/C",
+   "phone": "0484 511 2107",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
    "approved": true,
-   "lat": 38.062256,
-   "lng": 42.029587
+   "lat": 38.062077,
+   "lng": 42.029873
   }
  ]
 }

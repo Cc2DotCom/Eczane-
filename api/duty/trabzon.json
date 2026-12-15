@@ -1,20 +1,31 @@
 {
  "city": "Trabzon",
  "code": 61,
- "dutyDay": "2026-12-14",
- "updatedAt": "2026-12-14T06:32:19.607Z",
+ "dutyDay": "2026-12-15",
+ "updatedAt": "2026-12-15T06:35:46.235Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Düzköy",
-   "name": "Pinar Eczanesi",
-   "address": "Orta Mah. Hürriyet Cad. No:6/E",
-   "phone": "0462 811 2146",
-   "dutyStart": "2026-12-14T08:30:00+03:00",
-   "dutyEnd": "2026-12-14T18:30:00+03:00",
+   "name": "Merkez Eczanesi",
+   "address": "Orta Mah. Hürriyet Cad. No: 9A",
+   "phone": "0541 479 2814",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-15T18:30:00+03:00",
    "approved": true,
-   "lat": 40.873741,
-   "lng": 39.425568
+   "lat": 40.873417,
+   "lng": 39.425621
+  },
+  {
+   "district": "Ortahisar",
+   "name": "İnanır Eczanesi",
+   "address": "KALKINMA MAH.FARABİ CAD.NO:39A",
+   "phone": "0462 325 9172",
+   "dutyStart": "2026-12-15T18:00:00+03:00",
+   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.995468,
+   "lng": 39.764694
   }
  ]
 }

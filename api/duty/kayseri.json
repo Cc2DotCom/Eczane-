@@ -1,10 +1,164 @@
 {
  "city": "Kayseri",
  "code": 38,
- "dutyDay": "2026-12-14",
- "updatedAt": "2026-12-15T01:27:09.769Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "dutyDay": "2026-12-15",
+ "updatedAt": "2026-12-15T06:34:48.947Z",
+ "source": "Kayseri Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Melikgazi",
+   "name": "Yağcı Eczanesi",
+   "address": "TACETTIN VELI MAH.DELIKLITAS CAD. N0:23/A",
+   "phone": "03522258301",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.712284,
+   "lng": 35.493096
+  },
+  {
+   "district": "Kocasinan",
+   "name": "İrfan Eczanesi",
+   "address": "Devlet Hastanesi Poliklinik Karşısı",
+   "phone": "03523208263",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.726159,
+   "lng": 35.479348
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Marmara Eczanesi",
+   "address": "ŞEKER MAH. MUHSİN YAZICIOĞLU BULV. NO:74/L",
+   "phone": "03523362515",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.770805,
+   "lng": 35.413164
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Vitamin Eczanesi",
+   "address": "Gevhernesibe Mah. Gök Geçidi No: 13",
+   "phone": "03522316383",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.725206,
+   "lng": 35.481169
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Merhem Eczanesi",
+   "address": "GESİ CUMHURİYET MAH. ALPARSLAN TÜRKEŞ BULVARI YAVUZ SULTAN SELİM CAD. ALTINPARK KONT.D BLOK 17/A",
+   "phone": "05512382625",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.785725,
+   "lng": 35.618101
+  },
+  {
+   "district": "Talas",
+   "name": "Faralya Eczanesi",
+   "address": "Mevlana Mahallesi, Zafer Bayburtluoğlu Caddesi, 5/B",
+   "phone": "05434885665",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.702992,
+   "lng": 35.553044
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Hisar Eczanesi",
+   "address": "Hürriyet Mah. Üsküdar Cad. 20/B",
+   "phone": "03522220906",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.717211,
+   "lng": 35.458887
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Sakarya Eczanesi",
+   "address": "SAKARYA MAH. DOĞANYURT CAD. NO:26/2",
+   "phone": "03525132786",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.735823,
+   "lng": 35.40914
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Mithatpaşa Eczanesi",
+   "address": "MİTHATPAŞA MAH. ÖGÜN CAD. GÜVEN SOKAK NO:19/A",
+   "phone": "03522229920",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.755071,
+   "lng": 35.466549
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Yakut Eczanesi",
+   "address": "YAKUT MAHALLESİ AKMESCİT CADDESİ 3843.SOKAK NO:17/B",
+   "phone": "03522223015",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.741892,
+   "lng": 35.49451
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Başak Aksoy Eczanesi",
+   "address": "Yıldırım Beyazıt Mahallesi Şht. Ütğm. Mustafa Şimşek Bulvarı No:140/B",
+   "phone": "03524371888",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.729206,
+   "lng": 35.530759
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Nilgün Eczanesi",
+   "address": "Osmanlı Mah. Edip Çıkmaz Sk. No:1",
+   "phone": "03523470844",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.689708,
+   "lng": 35.475269
+  },
+  {
+   "district": "Talas",
+   "name": "Taşkın Eczanesi",
+   "address": "BAHÇELIEVLER MAH.MEVLANA CAD.SEDA SIT.B-BLOK N0:34",
+   "phone": "03524380484",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.686765,
+   "lng": 35.545288
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Akin Eczanesi",
+   "address": "HOCA AHMET YESEVİ MAH. MEHMET CANTÜRK SOK. NO:30 KOCASİNAN/KAYSERİ",
+   "phone": "03523366260",
+   "dutyStart": "2026-12-15T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.749417,
+   "lng": 35.488757
+  }
+ ],
+ "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
 }

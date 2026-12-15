@@ -1,10 +1,76 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-14",
- "updatedAt": "2026-12-15T01:26:55.187Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "dutyDay": "2026-12-15",
+ "updatedAt": "2026-12-15T06:34:21.357Z",
+ "source": "Van Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "İkizler Eczanesi",
+   "address": "Pehlivan Mah.Bulvar Cad.Hadi Besi İşhanı No:2",
+   "phone": "04382114976",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.577897,
+   "lng": 43.734857
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Su Eczanesi",
+   "address": "Büyük Cami Çaprazı Eczaneler Sokağı Emniyet İlçe Müdürlüğü Yanı Çarşı Merkez",
+   "phone": "04383514443",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.57157,
+   "lng": 44.281684
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Canan Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.YÜKSEKOVA DEVLET HASTANESİ KARŞISI NO:317/A",
+   "phone": "04383512464",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.568107,
+   "lng": 44.229767
+  },
+  {
+   "district": "Çukurca",
+   "name": "Çukurca Eczanesi",
+   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
+   "phone": "4385112666",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.247182,
+   "lng": 43.613637
+  },
+  {
+   "district": "Şemdinli",
+   "name": "Nehr-i Eczanesi",
+   "address": "KARŞIYAKA MAH. CUMHURİYET CADDESİ NO:153/B",
+   "phone": "04384113041",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.309234,
+   "lng": 44.569724
+  },
+  {
+   "district": "Şemdinli",
+   "name": "Aki Eczanesi",
+   "address": "MERKEZ MAH. VATAN CADDESİ NO:12/A",
+   "phone": "04384613320",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.080915,
+   "lng": 44.310193
+  }
+ ],
+ "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"
 }
