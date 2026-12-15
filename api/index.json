@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:36:27.937Z",
+ "generatedAt": "2026-12-15T10:51:15.052Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:33:09.874Z",
+   "updatedAt": "2026-12-15T10:50:19.850Z",
    "count": 9
   },
   {
@@ -71,7 +71,7 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:33:14.660Z",
+   "updatedAt": "2026-12-15T10:50:24.828Z",
    "count": 32
   },
   {
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:33:36.816Z",
+   "updatedAt": "2026-12-15T10:50:36.286Z",
    "count": 0
   },
   {
@@ -175,7 +175,7 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:33:55.391Z",
+   "updatedAt": "2026-12-15T10:50:39.775Z",
    "count": 11
   },
   {
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:34:08.749Z",
+   "updatedAt": "2026-12-15T10:50:44.287Z",
    "count": 14
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:34:21.357Z",
+   "updatedAt": "2026-12-15T10:50:48.758Z",
    "count": 6
   },
   {
@@ -303,7 +303,7 @@
    "slug": "kayseri",
    "code": 38,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:34:48.947Z",
+   "updatedAt": "2026-12-15T10:50:53.145Z",
    "count": 14
   },
   {
@@ -335,7 +335,7 @@
    "slug": "konya",
    "code": 42,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:35:01.822Z",
+   "updatedAt": "2026-12-15T10:50:57.396Z",
    "count": 0
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:35:07.135Z",
+   "updatedAt": "2026-12-15T10:51:00.898Z",
    "count": 5
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:35:21.659Z",
+   "updatedAt": "2026-12-15T10:51:05.203Z",
    "count": 6
   },
   {
@@ -502,16 +502,16 @@
    "city": "Şanlıurfa",
    "slug": "sanliurfa",
    "code": 63,
-   "dutyDay": "2026-12-14",
-   "updatedAt": "2026-12-14T06:32:24.748Z",
-   "count": 15
+   "dutyDay": "2026-12-15",
+   "updatedAt": "2026-12-15T10:51:09.031Z",
+   "count": 24
   },
   {
    "city": "Uşak",
    "slug": "usak",
    "code": 64,
-   "dutyDay": "2026-12-14",
-   "updatedAt": "2026-12-14T06:32:26.633Z",
+   "dutyDay": "2026-12-15",
+   "updatedAt": "2026-12-15T10:51:10.775Z",
    "count": 8
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-15T06:36:22.009Z",
+   "updatedAt": "2026-12-15T10:51:14.193Z",
    "count": 1
   },
   {
