@@ -2,64 +2,9 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-14",
- "updatedAt": "2026-12-14T06:31:34.122Z",
- "source": "Malatya Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Sihhat Eczanesi",
-   "address": "EMEKSİZ CAD. NO:3/1 ALTGEÇİT YANI BEDEN MAĞAZASI YANI",
-   "phone": "04223222759",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3479292,
-   "lng": 38.314881
-  },
-  {
-   "district": "Merkez",
-   "name": "Oktay Eczanesi",
-   "address": "BüyükHüseyinbey Mah.Atatürk Cad.No:49/B BATTALGAZİ/MALATYA",
-   "phone": "05060215644",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Önen Eczanesi",
-   "address": "Büyükşehir Belediyesi Yanı, Sümer Camiisi Arkası, Malatya Merkez Geçici Ticaret Alanı",
-   "phone": "05464336637",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Melike Eczanesi",
-   "address": "FAHRİ KAYAHAN BULV. ÇARŞI MARKET KARŞISI MİGROS YANI",
-   "phone": "04225021005",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Battalgazi",
-   "name": "Ari Eczanesi",
-   "address": "Alacakapı Mahallesi Kırkgöz Caddesi Eskimalatya semt polikliniği Karşısı",
-   "phone": "05346863703",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.4251199,
-   "lng": 38.3668399
-  }
- ],
- "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
+ "updatedAt": "2026-12-15T01:27:28.070Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }
