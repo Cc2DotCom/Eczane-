@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-15",
- "updatedAt": "2026-12-15T12:45:16.613Z",
+ "updatedAt": "2026-12-16T02:14:33.080Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -15,17 +15,6 @@
    "approved": true,
    "lat": 41.659314,
    "lng": 26.595252
-  },
-  {
-   "district": "Merkez",
-   "name": "Şifa Eczanesi",
-   "address": "ÇAVUŞBEY MAH. ATATÜRK BULVARI NO:342/8 EDİRNE",
-   "phone": "02842254636",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.677022,
-   "lng": 26.551144
   },
   {
    "district": "Merkez",
