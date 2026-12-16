@@ -2,20 +2,9 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-16",
- "updatedAt": "2026-12-16T19:25:21.733Z",
+ "updatedAt": "2026-12-16T21:46:17.737Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Begüm Eczanesi",
-   "address": "FATİH MAH. ÜMRAN AKKAN CAD. NO:28B/A",
-   "phone": "02842250730",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.660652,
-   "lng": 26.596115
-  },
   {
    "district": "Merkez",
    "name": "Ezgi Engin Eczanesi",
