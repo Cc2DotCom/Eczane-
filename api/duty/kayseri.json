@@ -1,65 +1,10 @@
 {
  "city": "Kayseri",
  "code": 38,
- "dutyDay": "2026-12-15",
- "updatedAt": "2026-12-16T02:14:46.511Z",
- "source": "Kayseri Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Kocasinan",
-   "name": "İrfan Eczanesi",
-   "address": "Devlet Hastanesi Poliklinik Karşısı",
-   "phone": "03523208263",
-   "dutyStart": "2026-12-15T08:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.726159,
-   "lng": 35.479348
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Merhem Eczanesi",
-   "address": "GESİ CUMHURİYET MAH. ALPARSLAN TÜRKEŞ BULVARI YAVUZ SULTAN SELİM CAD. ALTINPARK KONT.D BLOK 17/A",
-   "phone": "05512382625",
-   "dutyStart": "2026-12-15T08:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.785725,
-   "lng": 35.618101
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Vitamin Eczanesi",
-   "address": "Gevhernesibe Mah. Gök Geçidi No: 13",
-   "phone": "03522316383",
-   "dutyStart": "2026-12-15T08:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.725206,
-   "lng": 35.481169
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Yağcı Eczanesi",
-   "address": "TACETTIN VELI MAH.DELIKLITAS CAD. N0:23/A",
-   "phone": "03522258301",
-   "dutyStart": "2026-12-15T08:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.712284,
-   "lng": 35.493096
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Marmara Eczanesi",
-   "address": "ŞEKER MAH. MUHSİN YAZICIOĞLU BULV. NO:74/L",
-   "phone": "03523362515",
-   "dutyStart": "2026-12-15T08:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.770805,
-   "lng": 35.413164
-  }
- ],
- "sourceUrl": "https://www.kayserieo.org.tr/nobetci-eczaneler"
+ "dutyDay": "2026-12-16",
+ "updatedAt": "2026-12-16T06:37:48.776Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

@@ -1,65 +1,10 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-15",
- "updatedAt": "2026-12-16T04:17:08.036Z",
- "source": "Malatya Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Denizer Eczanesi",
-   "address": "FIRAT MAH. İPEK CAD. İPEK ASM YANI",
-   "phone": "04223220079",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3440137,
-   "lng": 38.3286767
-  },
-  {
-   "district": "Merkez",
-   "name": "Nezih Eczanesi",
-   "address": "SITMAPINARI GÖZDE HASTANESİ ACİL KARŞISI",
-   "phone": "04223214493",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3472998,
-   "lng": 38.3053176
-  },
-  {
-   "district": "Merkez",
-   "name": "Serkan Eczanesi",
-   "address": "EMNİYET MÜD. ALTI TCDD 5. BÖLGE MÜD. KARŞISI İSTASYON CAD.",
-   "phone": "04222121355",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3511409,
-   "lng": 38.2841177
-  },
-  {
-   "district": "Merkez",
-   "name": "Malatya Büyük Eczanesi",
-   "address": "ANKARA ASVALTI 6.KM GÖZDE AKADEMİ HASTANESİ ARKASI NO:3",
-   "phone": "05077074400",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Battalgazi",
-   "name": "Atalan Eczanesi",
-   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. NO 15/A ESKİMALATYA SEMT POLK. KARŞISI BATTALGAZİ/MALATYA",
-   "phone": "05343370444",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.4267751,
-   "lng": 38.3668196
-  }
- ],
- "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
+ "dutyDay": "2026-12-16",
+ "updatedAt": "2026-12-16T06:38:24.962Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hakk"
 }

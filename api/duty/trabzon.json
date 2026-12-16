@@ -1,31 +1,119 @@
 {
  "city": "Trabzon",
  "code": 61,
- "dutyDay": "2026-12-15",
- "updatedAt": "2026-12-15T06:35:46.235Z",
+ "dutyDay": "2026-12-16",
+ "updatedAt": "2026-12-16T06:39:21.900Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Düzköy",
-   "name": "Merkez Eczanesi",
-   "address": "Orta Mah. Hürriyet Cad. No: 9A",
-   "phone": "0541 479 2814",
-   "dutyStart": "2026-12-15T08:30:00+03:00",
-   "dutyEnd": "2026-12-15T18:30:00+03:00",
+   "district": "Akçaabat",
+   "name": "Sağlık Eczanesi",
+   "address": "Dürbinar Mahallesi Çınarlı Sokak Akkaya Kurbet Apartmanı No:3B",
+   "phone": "0462 228 4601",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 40.873417,
-   "lng": 39.425621
+   "lat": 41.021492,
+   "lng": 39.57058
+  },
+  {
+   "district": "Araklı",
+   "name": "Merkez Eczanesi",
+   "address": "Merkez Mahallesi Şht. Murat ALTUNTAŞ Caddesi No: 10A",
+   "phone": "0462 711 2061",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.937962,
+   "lng": 40.055897
+  },
+  {
+   "district": "Arsin",
+   "name": "Güldeniz Eczanesi",
+   "address": "Yalı Mah. Şehit Ast. Halil ALBAYRAK Cad. No:114/A",
+   "phone": "0462 711 1600",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.95623,
+   "lng": 39.943592
+  },
+  {
+   "district": "Beşikdüzü",
+   "name": "Seher Eczanesi",
+   "address": "Cumhuriyet Mahallesi Sabri Dilek Caddesi No:34/A",
+   "phone": "0462 871 3148",
+   "dutyStart": "2026-12-16T17:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.052399,
+   "lng": 39.2299
+  },
+  {
+   "district": "Çarşıbaşı",
+   "name": "Çağlar Eczanesi",
+   "address": "Burunbaşı Mah. Burunbaşı Yalı Sok. No:7A",
+   "phone": "0462 821 3122",
+   "dutyStart": "2026-12-16T17:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "approved": true,
+   "lat": 41.080715,
+   "lng": 39.374069
+  },
+  {
+   "district": "Çaykara",
+   "name": "Bilge Eczanesi",
+   "address": "Işıklı Mahallesi Değirmen1 Sokak No:1B",
+   "phone": "0462 502 5545",
+   "dutyStart": "2026-12-16T17:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.748497,
+   "lng": 40.242374
+  },
+  {
+   "district": "Düzköy",
+   "name": "Pinar Eczanesi",
+   "address": "Orta Mah. Hürriyet Cad. No:6/E",
+   "phone": "0462 811 2146",
+   "dutyStart": "2026-12-16T08:30:00+03:00",
+   "dutyEnd": "2026-12-16T18:30:00+03:00",
+   "approved": true,
+   "lat": 40.873741,
+   "lng": 39.425568
+  },
+  {
+   "district": "Maçka",
+   "name": "Kaya Eczanesi",
+   "address": "FATİH MAH. ATATÜRK CAD. NO:32A",
+   "phone": "0462 512 4016",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.809475,
+   "lng": 39.613995
   },
   {
    "district": "Ortahisar",
-   "name": "İnanır Eczanesi",
-   "address": "KALKINMA MAH.FARABİ CAD.NO:39A",
-   "phone": "0462 325 9172",
-   "dutyStart": "2026-12-15T18:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "name": "Boztepe Eczanesi",
+   "address": "BOZTEPE MAHALLESİ İRAN CADDESİ NO:55/B",
+   "phone": "0462 326 8119",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 40.995468,
-   "lng": 39.764694
+   "lat": 40.996944,
+   "lng": 39.726513
+  },
+  {
+   "district": "Ortahisar",
+   "name": "Fakülte Eczanesi",
+   "address": "Kalkınma Mah. Farabi Cad. No:43/A",
+   "phone": "0462 325 0217",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "approved": true,
+   "lat": 40.995289,
+   "lng": 39.764858
   }
  ]
 }

@@ -1,20 +1,20 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-15",
- "updatedAt": "2026-12-16T02:15:03.486Z",
+ "dutyDay": "2026-12-16",
+ "updatedAt": "2026-12-16T06:39:58.615Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Öndeş Eczanesi",
-   "address": "Atatürk Mahallesi Atasoy Sokağı No:4/3 (ÇENGEL 112 CİVARI)",
-   "phone": "03488139962",
+   "name": "Özkaptan Eczanesi",
+   "address": "7 ARALIK MAHALLESI TOPALOGLU CADDESI NO:29/B",
+   "phone": "03488132040",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": null,
-   "lng": null
+   "lat": 36.7164397,
+   "lng": 37.112551
   }
  ],
  "sourceUrl": "https://www.gaziantepeo.org.tr/nobetci-eczaneler"

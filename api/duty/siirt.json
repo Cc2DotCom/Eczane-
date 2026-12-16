@@ -1,86 +1,86 @@
 {
  "city": "Siirt",
  "code": 56,
- "dutyDay": "2026-12-15",
- "updatedAt": "2026-12-15T06:35:37.354Z",
+ "dutyDay": "2026-12-16",
+ "updatedAt": "2026-12-16T06:39:12.679Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Baykan",
-   "name": "Dilan Eczanesi",
-   "address": "İnönü Mahallesi 106. Sokak 4/4A",
-   "phone": "0543 498 7513",
-   "dutyStart": "2026-12-15T18:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "name": "Okay Eczanesi",
+   "address": "İnönü Mahallesi Turgut Özal Bulvarı No:18/C",
+   "phone": "0536 038 0768",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 38.161961,
-   "lng": 41.782089
+   "lat": 38.161415,
+   "lng": 41.782448
   },
   {
    "district": "Eruh",
-   "name": "Derman Eczanesi",
-   "address": "Fatih Mahallesi 105. Sok. 3/A",
-   "phone": "0535 011 4035",
-   "dutyStart": "2026-12-15T18:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "name": "Sena Eczanesi",
+   "address": "Fatih Mahallesi Şırnak Caddesi No:101/A",
+   "phone": "0505 111 8942",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 37.747746,
-   "lng": 42.179176
+   "lat": 37.747589,
+   "lng": 42.179611
   },
   {
    "district": "Kurtalan",
-   "name": "Yeni Kurtalan Eczanesi",
-   "address": "Fırat Mah. Beykent Cad. 25/A",
-   "phone": "0484 411 2223",
-   "dutyStart": "2026-12-15T18:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "name": "Tabiat Eczanesi",
+   "address": "YENİDOĞAN MAH.BEYKENT CADDESİ NO:129/A",
+   "phone": "0546 290 2799",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 37.925495,
-   "lng": 41.700497
+   "lat": 37.921913,
+   "lng": 41.701927
   },
   {
    "district": "Merkez",
-   "name": "Nas Eczanesi",
-   "address": "KOOPERATİF MAH. HZ. FAKİRULLAH CAD. 149/17 SİİRT",
-   "phone": "0484 224 0880",
-   "dutyStart": "2026-12-15T18:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "name": "Parlak Eczanesi",
+   "address": "HZ.FAKİRULLAH CAD.NO:101/G",
+   "phone": "0546 226 8178",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 37.941261,
-   "lng": 41.936005
+   "lat": 37.935631,
+   "lng": 41.939362
   },
   {
    "district": "Merkez",
-   "name": "Peker Eczanesi",
-   "address": "HZ.FAKİRULLAH CAD.NO:101/A SİİRT",
-   "phone": "0484 223 4279",
-   "dutyStart": "2026-12-15T18:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "name": "Şehir Eczanesi",
+   "address": "Hz. Fakirullah Cad. No: 11/B",
+   "phone": "0484 223 1542",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 37.935463,
-   "lng": 41.93951
+   "lat": 37.927986,
+   "lng": 41.943073
   },
   {
    "district": "Pervari",
-   "name": "Sağlık Eczanesi",
-   "address": "AYDIN MAH.BEYAZIT CAD. NO: 5/A PERVARİ",
-   "phone": "0484 361 2270",
-   "dutyStart": "2026-12-15T18:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "name": "Emre Eczanesi",
+   "address": "Aydın Mahallesi Beyazıt Caddesi No:20/A",
+   "phone": "0545 402 4389",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 37.93322,
-   "lng": 42.547058
+   "lat": 37.933094,
+   "lng": 42.546547
   },
   {
    "district": "Şirvan",
-   "name": "Sudem Eczanesi",
-   "address": "Hakkı Akyüz Cad. No: 31/C",
-   "phone": "0484 511 2107",
-   "dutyStart": "2026-12-15T18:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:00:00+03:00",
+   "name": "Sena Eczanesi",
+   "address": "Küfre Mahallesi PTT Caddesi No:8/B",
+   "phone": "0541 264 6298",
+   "dutyStart": "2026-12-16T18:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:00:00+03:00",
    "approved": true,
-   "lat": 38.062077,
-   "lng": 42.029873
+   "lat": 38.060928,
+   "lng": 42.029327
   }
  ]
 }

@@ -1,86 +1,86 @@
 {
  "city": "Niğde",
  "code": 51,
- "dutyDay": "2026-12-15",
- "updatedAt": "2026-12-15T06:35:27.101Z",
+ "dutyDay": "2026-12-16",
+ "updatedAt": "2026-12-16T06:39:02.228Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Altunhisar",
-   "name": "Nazli Eczanesi",
-   "address": "İstiklal Mah. Şehit Abdulkadir Tanık Cad. No:13/1",
-   "phone": "0388 611 2121",
-   "dutyStart": "2026-12-15T17:00:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "name": "Akinci Eczanesi",
+   "address": "İstiklal Mah. Şehit Abdulkadir Tanık Cad. No:9B",
+   "phone": "0388 611 3183",
+   "dutyStart": "2026-12-16T17:00:00+03:00",
+   "dutyEnd": "2026-12-17T08:30:00+03:00",
    "approved": true,
-   "lat": 37.984203,
-   "lng": 34.373482
+   "lat": 37.983162,
+   "lng": 34.373711
   },
   {
    "district": "Bor",
-   "name": "Özerkil Eczanesi",
-   "address": "Yeni Harım Mah. Sakarya Cad. No:98",
-   "phone": "0388 311 4586",
-   "dutyStart": "2026-12-15T18:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "name": "Özay Eczanesi",
+   "address": "Ahmet Kuddusi Mah. Doğan Baran Cad. No:57B",
+   "phone": "0388 311 7521",
+   "dutyStart": "2026-12-16T18:30:00+03:00",
+   "dutyEnd": "2026-12-17T08:30:00+03:00",
    "approved": true,
-   "lat": 37.876984,
-   "lng": 34.557041
+   "lat": 37.912712,
+   "lng": 34.560135
   },
   {
    "district": "Çamardı",
-   "name": "Çamardı Eczanesi",
-   "address": "Bereketli Mah. 100.Yıl Cad. No:16A",
-   "phone": "0388 711 2407",
-   "dutyStart": "2026-12-15T18:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "name": "Uygun Eczanesi",
+   "address": "Bereketli Mah. 100. Yıl Cad. No:21",
+   "phone": "0388 279 4251",
+   "dutyStart": "2026-12-16T18:30:00+03:00",
+   "dutyEnd": "2026-12-17T08:30:00+03:00",
    "approved": true,
-   "lat": 37.833298,
-   "lng": 34.986794
+   "lat": 37.833641,
+   "lng": 34.986618
   },
   {
    "district": "Çiftlik",
-   "name": "Başaran Eczanesi",
-   "address": "Çarşı Mahallesi 2.Sokak No:3B",
-   "phone": "0388 411 2525",
-   "dutyStart": "2026-12-15T18:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "name": "Deniz Eczanesi",
+   "address": "Çiftçi Mah. Cumhuriyet Cad. No:84/1",
+   "phone": "0388 411 2640",
+   "dutyStart": "2026-12-16T18:30:00+03:00",
+   "dutyEnd": "2026-12-17T08:30:00+03:00",
    "approved": true,
-   "lat": 38.175941,
-   "lng": 34.484047
+   "lat": 38.183945,
+   "lng": 34.485748
   },
   {
    "district": "Merkez",
-   "name": "Murat Eczanesi",
-   "address": "Efendibey Mah. Şefik Soyer Meydanı No:1/2F",
-   "phone": "0388 232 6464",
-   "dutyStart": "2026-12-15T18:30:00+03:00",
-   "dutyEnd": "2026-12-15T23:59:00+03:00",
+   "name": "Ali Önder Eczanesi",
+   "address": "Kale Mah. Selçuklu Cad. No:17/F",
+   "phone": "0388 233 8833",
+   "dutyStart": "2026-12-16T18:30:00+03:00",
+   "dutyEnd": "2026-12-16T23:59:00+03:00",
    "approved": true,
-   "lat": 37.972923,
-   "lng": 34.680038
+   "lat": 37.9645,
+   "lng": 34.674744
   },
   {
    "district": "Merkez",
-   "name": "Yöre Eczanesi",
-   "address": "Kumluca Mah. Hastaneler Cad. No:21/B",
-   "phone": "0388 502 2022",
-   "dutyStart": "2026-12-15T18:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "name": "Doğanyiğit Eczanesi",
+   "address": "Kumluca Mah. Hastaneler Cad. No:15/D",
+   "phone": "0388 221 0205",
+   "dutyStart": "2026-12-16T18:30:00+03:00",
+   "dutyEnd": "2026-12-17T08:30:00+03:00",
    "approved": true,
-   "lat": 37.969967,
-   "lng": 34.64423
+   "lat": 37.96917,
+   "lng": 34.643875
   },
   {
    "district": "Ulukışla",
-   "name": "Sinem Eczanesi",
-   "address": "Kemalpaşa Mah. İsmet İnönü Cad. No:56A",
-   "phone": "0388 511 3131",
-   "dutyStart": "2026-12-15T18:30:00+03:00",
-   "dutyEnd": "2026-12-16T08:30:00+03:00",
+   "name": "Ulukışla Eczanesi",
+   "address": "Alpagut Mah. İsmet İnönü Cad. No:19C",
+   "phone": "0388 511 8463",
+   "dutyStart": "2026-12-16T18:30:00+03:00",
+   "dutyEnd": "2026-12-17T08:30:00+03:00",
    "approved": true,
-   "lat": 37.546455,
-   "lng": 34.484184
+   "lat": 37.546631,
+   "lng": 34.483589
   }
  ]
 }
