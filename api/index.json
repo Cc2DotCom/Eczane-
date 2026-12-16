@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:15:04.516Z",
+ "generatedAt": "2026-12-16T04:17:15.909Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -335,7 +335,7 @@
    "slug": "konya",
    "code": 42,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-16T02:14:50.923Z",
+   "updatedAt": "2026-12-16T04:17:04.608Z",
    "count": 0
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-15",
-   "updatedAt": "2026-12-16T02:14:54.410Z",
+   "updatedAt": "2026-12-16T04:17:08.036Z",
    "count": 5
   },
   {
