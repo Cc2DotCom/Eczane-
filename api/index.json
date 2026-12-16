@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:46:48.219Z",
+ "generatedAt": "2026-12-16T23:06:16.744Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-16",
-   "updatedAt": "2026-12-16T21:45:58.509Z",
+   "updatedAt": "2026-12-16T23:05:39.307Z",
    "count": 9
   },
   {
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-16",
-   "updatedAt": "2026-12-16T21:46:22.383Z",
+   "updatedAt": "2026-12-16T23:05:54.138Z",
    "count": 14
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-16",
-   "updatedAt": "2026-12-16T19:25:30.676Z",
+   "updatedAt": "2026-12-16T23:05:58.571Z",
    "count": 5
   },
   {
