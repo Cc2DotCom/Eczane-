@@ -2,31 +2,9 @@
  "city": "Kayseri",
  "code": 38,
  "dutyDay": "2026-12-16",
- "updatedAt": "2026-12-16T17:06:23.348Z",
+ "updatedAt": "2026-12-16T19:25:35.133Z",
  "source": "Kayseri Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Kocasinan",
-   "name": "Özden Eczanesi",
-   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulv. 72/M",
-   "phone": "03523268511",
-   "dutyStart": "2026-12-16T08:30:00+03:00",
-   "dutyEnd": "2026-12-17T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.770069,
-   "lng": 35.413198
-  },
-  {
-   "district": "Kocasinan",
-   "name": "Deniz Eczanesi",
-   "address": "HACI SAKI MAH. KENARCIK SOK. ÖZAL SITESI. B/BLOK NO: 23",
-   "phone": "03523362160",
-   "dutyStart": "2026-12-16T08:30:00+03:00",
-   "dutyEnd": "2026-12-17T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.722338,
-   "lng": 35.48027
-  },
   {
    "district": "Kocasinan",
    "name": "Selen Beğendik Eczanesi",
@@ -37,6 +15,17 @@
    "approved": true,
    "lat": 38.767464,
    "lng": 35.585901
+  },
+  {
+   "district": "Kocasinan",
+   "name": "Özden Eczanesi",
+   "address": "Şeker Mah. Muhsin Yazıcıoğlu Bulv. 72/M",
+   "phone": "03523268511",
+   "dutyStart": "2026-12-16T08:30:00+03:00",
+   "dutyEnd": "2026-12-17T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.770069,
+   "lng": 35.413198
   },
   {
    "district": "Melikgazi",
@@ -61,15 +50,26 @@
    "lng": 35.479967
   },
   {
-   "district": "Melikgazi",
-   "name": "Tuğba Eczanesi",
-   "address": "OSMANLI MAH. EDIP GEÇIDI N0:5",
-   "phone": "03523474030",
+   "district": "Kocasinan",
+   "name": "Deniz Eczanesi",
+   "address": "HACI SAKI MAH. KENARCIK SOK. ÖZAL SITESI. B/BLOK NO: 23",
+   "phone": "03523362160",
+   "dutyStart": "2026-12-16T08:30:00+03:00",
+   "dutyEnd": "2026-12-17T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.722338,
+   "lng": 35.48027
+  },
+  {
+   "district": "Talas",
+   "name": "Neşem Eczanesi",
+   "address": "MEVLANA MAHALLESİ ZAFER BAYBURTOĞLU CADDESİ NO:2/C",
+   "phone": "03525010949",
    "dutyStart": "2026-12-16T08:30:00+03:00",
    "dutyEnd": "2026-12-17T01:00:00+03:00",
    "approved": true,
-   "lat": 38.689621,
-   "lng": 35.475615
+   "lat": 38.702519,
+   "lng": 35.55304
   },
   {
    "district": "Talas",
@@ -81,28 +81,6 @@
    "approved": true,
    "lat": 38.686215,
    "lng": 35.545562
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Sultan Eczanesi",
-   "address": "Keykubat Mah. Anafartalar Cad. No: 125/A",
-   "phone": "03526006030",
-   "dutyStart": "2026-12-16T08:30:00+03:00",
-   "dutyEnd": "2026-12-17T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.743001,
-   "lng": 35.410754
-  },
-  {
-   "district": "Melikgazi",
-   "name": "Ulutaş Eczanesi",
-   "address": "KAZIM KARABEKİR MAH. ESKİBAĞ CAD. NO: 33 / B",
-   "phone": "03522227643",
-   "dutyStart": "2026-12-16T08:30:00+03:00",
-   "dutyEnd": "2026-12-17T01:00:00+03:00",
-   "approved": true,
-   "lat": 38.720587,
-   "lng": 35.448422
   },
   {
    "district": "Melikgazi",
@@ -127,15 +105,26 @@
    "lng": 35.49222
   },
   {
-   "district": "Talas",
-   "name": "Neşem Eczanesi",
-   "address": "MEVLANA MAHALLESİ ZAFER BAYBURTOĞLU CADDESİ NO:2/C",
-   "phone": "03525010949",
+   "district": "Melikgazi",
+   "name": "Sultan Eczanesi",
+   "address": "Keykubat Mah. Anafartalar Cad. No: 125/A",
+   "phone": "03526006030",
    "dutyStart": "2026-12-16T08:30:00+03:00",
    "dutyEnd": "2026-12-17T01:00:00+03:00",
    "approved": true,
-   "lat": 38.702519,
-   "lng": 35.55304
+   "lat": 38.743001,
+   "lng": 35.410754
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Tuğba Eczanesi",
+   "address": "OSMANLI MAH. EDIP GEÇIDI N0:5",
+   "phone": "03523474030",
+   "dutyStart": "2026-12-16T08:30:00+03:00",
+   "dutyEnd": "2026-12-17T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.689621,
+   "lng": 35.475615
   },
   {
    "district": "Kocasinan",
@@ -147,6 +136,17 @@
    "approved": true,
    "lat": 38.745557,
    "lng": 35.501394
+  },
+  {
+   "district": "Melikgazi",
+   "name": "Ulutaş Eczanesi",
+   "address": "KAZIM KARABEKİR MAH. ESKİBAĞ CAD. NO: 33 / B",
+   "phone": "03522227643",
+   "dutyStart": "2026-12-16T08:30:00+03:00",
+   "dutyEnd": "2026-12-17T01:00:00+03:00",
+   "approved": true,
+   "lat": 38.720587,
+   "lng": 35.448422
   },
   {
    "district": "Kocasinan",
