@@ -2,9 +2,64 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-16",
- "updatedAt": "2026-12-16T07:43:44.007Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-16T17:06:31.154Z",
+ "source": "Malatya Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Begüm Eczanesi",
+   "address": "POLİS EVİ KARŞISI SITMAPINARI",
+   "phone": "04223211360",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Gürsoy Eczanesi",
+   "address": "B. Hüseyin Bey Mh Kışla cd. LCW binası bitişiği no:27/B Battalgazi Malatya",
+   "phone": "05323593869",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3495447,
+   "lng": 38.3211603
+  },
+  {
+   "district": "Merkez",
+   "name": "İstasyon Eczanesi",
+   "address": "İSTASYON CAD. TEKTUD KEBAP İLERİSİ KÖMÜR TEVZİ YOLU",
+   "phone": "04222110944",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.352101,
+   "lng": 38.2883233
+  },
+  {
+   "district": "Merkez",
+   "name": "Güngör Eczanesi",
+   "address": "GÜNGÖR CD. ÇEVREYOLU FAHRİ KAYAHAN GİRİŞİ PETROL OFİSİ KARŞISI ÇARŞI MARKET BİTİŞİĞİ KARAKAVAK MH.",
+   "phone": "04223256282",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3400522,
+   "lng": 38.2635449
+  },
+  {
+   "district": "Battalgazi",
+   "name": "Aksu Eczanesi",
+   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. 15/B BATTALGAZİ SEMT POLİKLİNİĞİ KARŞISI BATTALGAZİ/MALATYA",
+   "phone": "05064433444",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.4265267,
+   "lng": 38.3666997
+  }
+ ],
+ "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
 }
