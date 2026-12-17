@@ -1,86 +1,86 @@
 {
  "city": "Amasya",
  "code": 5,
- "dutyDay": "2026-12-16",
- "updatedAt": "2026-12-16T06:34:52.833Z",
+ "dutyDay": "2026-12-17",
+ "updatedAt": "2026-12-17T12:54:00.487Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Gümüşhacıköy",
-   "name": "Sağlık Eczanesi",
-   "address": "ARTIKABAT MAH.KEMAL PAŞA CAD.NO:4/B",
-   "phone": "0358 717 5929",
-   "dutyStart": "2026-12-16T08:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Yeni Eczanesi",
+   "address": "HACIYAHYA MAH. CUMHURİYET CAD. BELEDİYE SİTESİ NO:27",
+   "phone": "0358 717 1941",
+   "dutyStart": "2026-12-17T08:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 40.874313,
-   "lng": 35.213634
+   "lat": 40.873783,
+   "lng": 35.215027
   },
   {
    "district": "Hamamözü",
    "name": "Ömür Eczanesi",
    "address": "ARTUKBEY MAH. ÇORUM CAD. NO:9/1",
    "phone": "0358 787 6202",
-   "dutyStart": "2026-12-16T08:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "dutyStart": "2026-12-17T08:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
    "lat": 40.781593,
    "lng": 35.022079
   },
   {
    "district": "Merkez",
-   "name": "Hale Eczanesi",
-   "address": "Fethiye Mahallesi Tabip Sokak No:37/A",
-   "phone": "0358 252 8441",
-   "dutyStart": "2026-12-16T08:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "ŞEYHCUİ MAH. NENEHATUN SOK. ASOS APT. B BLOK NO:4/A",
+   "phone": "0358 252 6058",
+   "dutyStart": "2026-12-17T08:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 40.648495,
-   "lng": 35.83313
+   "lat": 40.652702,
+   "lng": 35.802017
   },
   {
    "district": "Merkez",
-   "name": "Saraçoğlu Eczanesi",
-   "address": "KİRAZLIDERE MAH. KİRAZLIDERE CAD. NO:29/A",
-   "phone": "0358 212 0102",
-   "dutyStart": "2026-12-16T08:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Vitamin Eczanesi",
+   "address": "DERE MAH. MUSTAFA KEMAL PAŞA CADDESİ NO:6/B",
+   "phone": "0358 218 5444",
+   "dutyStart": "2026-12-17T08:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 40.662327,
-   "lng": 35.846828
+   "lat": 40.651546,
+   "lng": 35.833408
   },
   {
    "district": "Merzifon",
-   "name": "Merzifon Eczanesi",
-   "address": "MAHSEN MAH.KIBLE SOK.NO:15/Z01",
-   "phone": "0358 514 5150",
-   "dutyStart": "2026-12-16T08:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Hazneci Eczanesi",
+   "address": "Bahçelievler Mahallesi Aydınlar Sokak No:37/9",
+   "phone": "0358 513 1439",
+   "dutyStart": "2026-12-17T08:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 40.87632,
-   "lng": 35.451881
+   "lat": 40.87315,
+   "lng": 35.441597
   },
   {
    "district": "Suluova",
-   "name": "Kizikli Eczanesi",
-   "address": "MAARİF MAH. YUNUS EMRE SOK. NO:4",
-   "phone": "0358 417 0507",
-   "dutyStart": "2026-12-16T08:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Mutlu Eczanesi",
+   "address": "PAZAR MAHALLESİ ATATÜRK BULVARI NO:324A",
+   "phone": "0358 417 8521",
+   "dutyStart": "2026-12-17T08:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 40.827095,
-   "lng": 35.651325
+   "lat": 40.836712,
+   "lng": 35.644512
   },
   {
    "district": "Taşova",
-   "name": "Eczane Alperen Bol Eczanesi",
-   "address": "CUMHURİYET MAH. KORKMAZ CAD. NO:7/B",
-   "phone": "0358 312 1020",
-   "dutyStart": "2026-12-16T08:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Ari Eczanesi",
+   "address": "Cumhuriyet Mahallesi Atatürk Bulvarı No:25CD",
+   "phone": "0358 312 0015",
+   "dutyStart": "2026-12-17T08:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 40.758965,
-   "lng": 36.32127
+   "lat": 40.759228,
+   "lng": 36.322075
   }
  ]
 }

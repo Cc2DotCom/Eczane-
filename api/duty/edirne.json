@@ -1,86 +1,97 @@
 {
  "city": "Edirne",
  "code": 22,
- "dutyDay": "2026-12-16",
- "updatedAt": "2026-12-16T21:46:17.737Z",
+ "dutyDay": "2026-12-17",
+ "updatedAt": "2026-12-17T12:55:05.372Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Ezgi Engin Eczanesi",
-   "address": "1. MURAT MAH. ZÜBEYDE HANIM CAD. ARMAĞAN SİT. B/12 EDİRNE",
-   "phone": "02842132547",
+   "name": "Filiz Eczanesi",
+   "address": "SABUNİ MAH. KURT DERELİ MEHMET SK. MUHİTTİN GÜLEN İŞ MRKZ. NO:73 (ORDU EVİ KARŞISI) EDİRNE",
+   "phone": "02842124835",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.665658,
-   "lng": 26.580969
+   "lat": 41.676073,
+   "lng": 26.556638
   },
   {
    "district": "Merkez",
-   "name": "Çakbil Eczanesi",
-   "address": "TALATPASA CAD.NO:200",
-   "phone": "02842253195",
+   "name": "Giray Eczanesi",
+   "address": "FATİH MAH. 10104. CAD. ALİVA RESİDANCE NO:14/75(SULTAN 1. MURAT DEVLET HAST. KARŞISI ) EDİRNE",
+   "phone": "02842358060",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.669292,
-   "lng": 26.568071
+   "lat": 41.652806,
+   "lng": 26.605278
+  },
+  {
+   "district": "Merkez",
+   "name": "Demirbağ Eczanesi",
+   "address": "TALATPAŞA MAH. AYRANCI ÇIKMAZI SOK. PEHLİVAN 8 APT. NO:1 D:8 MERKEZ/EDİRNE MERİÇ AVİZE YANI BOSTANPAZARI",
+   "phone": "02846060522",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.667871,
+   "lng": 26.56163
   },
   {
    "district": "Enez",
-   "name": "Saygin Eczanesi",
-   "address": "GAZI ÖMERBEY MAH. KALE CAD. NO:11",
-   "phone": "2848116147",
+   "name": "Hayat Eczanesi",
+   "address": "YENI MAH.MILLI EGEMENLIK CAD. NO:9/A",
+   "phone": "2848116564",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.724814,
-   "lng": 26.084344
+   "lat": 40.724876,
+   "lng": 26.086899
   },
   {
    "district": "Havsa",
-   "name": "Yavuz Eczanesi",
-   "address": "UZUNKÖPRÜ CAD. NO:5/B",
-   "phone": "2843362473",
+   "name": "Gün Eczanesi",
+   "address": "HACI ISA MAH.23 KASIM CAD. NO:22/F",
+   "phone": "05334610130",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.548864,
-   "lng": 26.821615
+   "lat": 41.549489,
+   "lng": 26.821152
   },
   {
    "district": "İpsala",
-   "name": "Çitil Eczanesi",
-   "address": "KAPUCU MAH. KURTULUŞ CAD. NO:167/B İPSALA",
-   "phone": "02846164040",
+   "name": "Coskun Eczanesi",
+   "address": "BAYRAMBEY MAH.ENEZ CAD NO:2",
+   "phone": "2846161050",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.928146,
-   "lng": 26.391578
+   "lat": 40.922143,
+   "lng": 26.383545
   },
   {
    "district": "Keşan",
-   "name": "Ugur Eczanesi",
-   "address": "FEVZI ÇAKMAK CAD. NO:1",
-   "phone": "2847147492",
+   "name": "Merkez Eczanesi",
+   "address": "AŞAĞI ZAFERİYE MAH. ANAFARTALAR CAD.NO:85/A",
+   "phone": "02847145579",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.854854,
-   "lng": 26.631829
+   "lat": 40.84446,
+   "lng": 26.629543
   },
   {
    "district": "Lalapaşa",
-   "name": "Sevil Eczanesi",
-   "address": "CUMHURIYET CAD.NO:36/B",
-   "phone": "2843214032",
+   "name": "Yaren Eczanesi",
+   "address": "MERKEZ MAH. ŞEHİT ER AHMET BİNGÖL SOK. NO:1/D LALAPAŞA",
+   "phone": "02843214082",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.839311,
-   "lng": 26.732826
+   "lat": 41.839159,
+   "lng": 26.735825
   },
   {
    "district": "Meriç",
@@ -95,14 +106,14 @@
   },
   {
    "district": "Uzunköprü",
-   "name": "Deva Eczanesi",
-   "address": "GAZİCAD. NO:98 UZUNKÖPRÜ",
-   "phone": "02845138540",
+   "name": "Manga Eczanesi",
+   "address": "GAZİ CAD.NO:102",
+   "phone": "02845131295",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.267024,
-   "lng": 26.687419
+   "lat": 41.266976,
+   "lng": 26.687576
   },
   {
    "district": "Süloğlu",

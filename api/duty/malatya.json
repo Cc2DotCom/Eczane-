@@ -1,15 +1,37 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-16",
- "updatedAt": "2026-12-16T21:46:38.332Z",
+ "dutyDay": "2026-12-17",
+ "updatedAt": "2026-12-17T12:56:22.236Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Begüm Eczanesi",
-   "address": "POLİS EVİ KARŞISI SITMAPINARI",
-   "phone": "04223211360",
+   "name": "Firat Eczanesi",
+   "address": "B.GAZİ DEVLET HAST. ACİL YOKUŞUNUN ALT CADDESİ[ ESKİ KAPALI YÜZME HAVUZU KARŞISI]GÜNDOĞDU CAD.ZAFER MAH. NO 37\\B",
+   "phone": "04223252200",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3505957,
+   "lng": 38.3305271
+  },
+  {
+   "district": "Merkez",
+   "name": "Badem Eczanesi",
+   "address": "CENGİZ TOPEL CAD. MIGROS MARKET YANI MÜCELLİ SAĞLIK OCAĞI İLE TAPU BİNASI ARASI",
+   "phone": "04223218957",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3421265,
+   "lng": 38.3154078
+  },
+  {
+   "district": "Merkez",
+   "name": "Işık Eczanesi",
+   "address": "ÇEVREYOLU YENİ DEVLET HASTANESİ KARŞISI",
+   "phone": "04223221868",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -18,47 +40,25 @@
   },
   {
    "district": "Merkez",
-   "name": "Gürsoy Eczanesi",
-   "address": "B. Hüseyin Bey Mh Kışla cd. LCW binası bitişiği no:27/B Battalgazi Malatya",
-   "phone": "05323593869",
+   "name": "Canbay Eczanesi",
+   "address": "TECDE MAHALLESİ İSMETPAŞA CADDESİ TECDE ASM KARŞISI CİĞERCİ AYHAN YANI MAVİŞEHİR MODERN YAPI EVLERİ ALTI",
+   "phone": "05050685044",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3495447,
-   "lng": 38.3211603
-  },
-  {
-   "district": "Merkez",
-   "name": "İstasyon Eczanesi",
-   "address": "İSTASYON CAD. TEKTUD KEBAP İLERİSİ KÖMÜR TEVZİ YOLU",
-   "phone": "04222110944",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.352101,
-   "lng": 38.2883233
-  },
-  {
-   "district": "Merkez",
-   "name": "Güngör Eczanesi",
-   "address": "GÜNGÖR CD. ÇEVREYOLU FAHRİ KAYAHAN GİRİŞİ PETROL OFİSİ KARŞISI ÇARŞI MARKET BİTİŞİĞİ KARAKAVAK MH.",
-   "phone": "04223256282",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3400522,
-   "lng": 38.2635449
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Battalgazi",
-   "name": "Aksu Eczanesi",
-   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. 15/B BATTALGAZİ SEMT POLİKLİNİĞİ KARŞISI BATTALGAZİ/MALATYA",
-   "phone": "05064433444",
+   "name": "Menengiç Eczanesi",
+   "address": "Meydanbaşı Mah. Osman ATEŞ Cad . No:85 Menengiç Eczanesi Battalgazi/MALATYA",
+   "phone": "04229991023",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4265267,
-   "lng": 38.3666997
+   "lat": 38.4138473,
+   "lng": 38.363356
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"

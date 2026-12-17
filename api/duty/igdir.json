@@ -1,53 +1,53 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-16",
- "updatedAt": "2026-12-16T06:39:51.670Z",
+ "dutyDay": "2026-12-17",
+ "updatedAt": "2026-12-17T12:57:37.767Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Aralık",
-   "name": "Özlem Eczanesi",
-   "address": "Köprüler Mahallesi, Atatürk Caddesi, No: 29/A",
-   "phone": "0476 411 2244",
-   "dutyStart": "2026-12-16T18:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Can Eczanesi",
+   "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
+   "phone": "0551 230 5253",
+   "dutyStart": "2026-12-17T18:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 39.874458,
-   "lng": 44.515343
+   "lat": 39.871346,
+   "lng": 44.514355
   },
   {
    "district": "Aralık",
    "name": "Yavuz Eczanesi",
    "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
    "phone": "0476 227 7475",
-   "dutyStart": "2026-12-16T18:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "dutyStart": "2026-12-17T18:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
    "lat": 39.873154,
    "lng": 44.515427
   },
   {
    "district": "Merkez",
-   "name": "Konak Eczanesi",
-   "address": "Topçular Mah. Valikonağı Cad. No:40/F",
-   "phone": "0542 802 3472",
-   "dutyStart": "2026-12-16T18:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Çiğdem Eczanesi",
+   "address": "Söğütlü Mahallesi, Şamil Sokak,No: 11/N",
+   "phone": "0506 133 4329",
+   "dutyStart": "2026-12-17T18:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 39.92395,
-   "lng": 44.03941
+   "lat": 39.923653,
+   "lng": 44.047447
   },
   {
    "district": "Tuzluca",
-   "name": "İrem Eczanesi",
-   "address": "Cumhuriyet Mh. Yakup Ulutaş Cd. No:6/4",
-   "phone": "0507 714 4357",
-   "dutyStart": "2026-12-16T18:00:00+03:00",
-   "dutyEnd": "2026-12-17T08:00:00+03:00",
+   "name": "Aydin Eczanesi",
+   "address": "Cumhuriyet mahallesi , sağlık ocağı yolu sokak No: 14",
+   "phone": "0538 983 0845",
+   "dutyStart": "2026-12-17T18:00:00+03:00",
+   "dutyEnd": "2026-12-18T08:00:00+03:00",
    "approved": true,
-   "lat": 40.040417,
-   "lng": 43.662785
+   "lat": 40.040909,
+   "lng": 43.663303
   }
  ]
 }
