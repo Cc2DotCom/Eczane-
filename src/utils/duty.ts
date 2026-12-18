@@ -27,6 +27,21 @@ export function dutyWindow(start?: string | null, end?: string | null): string |
   return `${time(start)} – ${sameDay ? '' : 'ertesi gün '}${time(end)}`;
 }
 
+const trDate = (d: Date) =>
+  new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', timeZone: 'Europe/Istanbul' }).format(d);
+
+/** "2026-12-17" → "17 Aralık" */
+export function dayLabel(day: string): string {
+  return trDate(new Date(`${day}T12:00:00+03:00`));
+}
+
+/** Listenin resmi kaynaktan alındığı an: "bugün 15:54" ya da "17 Aralık 15:54" */
+export function updatedLabel(iso: string, now = new Date()): string {
+  const d = new Date(iso);
+  const time = new Intl.DateTimeFormat('tr-TR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' }).format(d);
+  return `${trDate(d) === trDate(now) ? 'bugün' : trDate(d)} ${time}`;
+}
+
 /** Günün saatine göre sıcak bir selam. */
 export function greeting(now = new Date()): string {
   const h = now.getHours();

@@ -13,12 +13,12 @@ Uygulama nöbet listesini bu reponun `api/duty/<il>.json` dosyalarından okur. L
 
 ## Nöbet listesi nereden geliyor (ücretsiz, anahtarsız)
 
-Veri, Sağlık Bakanlığı'nın resmi hizmetinden gelir: e-Devlet'teki **TİTCK Nöbetçi Eczane Sorgulama** (giriş gerektirmez). `.github/workflows/update-duty.yml` her sabah Türkiye saatiyle 09:15'te çalışır ve `scripts/update-duty.mjs` ile 81 ilin o günkü nöbetçi eczanelerini adres, telefon, nöbet saatleri ve konumlarıyla birlikte `api/duty/<il>.json` dosyalarına yazar. Gün içinde 12:15, 16:15 ve 19:15'te yalnızca alınamayan ya da listesi henüz girilmemiş iller tekrar denenir.
+Veri, Sağlık Bakanlığı'nın resmi hizmetinden gelir: e-Devlet'teki **TİTCK Nöbetçi Eczane Sorgulama** (giriş gerektirmez). `.github/workflows/update-duty.yml` her sabah Türkiye saatiyle 09:07'den itibaren çalışır (GitHub gecikmelerine karşı 09:37, 10:07 ve 11:07 yedek) ve `scripts/update-duty.mjs` ile 81 ilin o günkü nöbetçi eczanelerini adres, telefon, nöbet saatleri ve konumlarıyla birlikte `api/duty/<il>.json` dosyalarına yazar. Gün içinde 12:15, 16:15 ve 19:15'te yalnızca alınamayan ya da listesi henüz girilmemiş iller tekrar denenir.
 - Bazı illerin listesi resmi kaynağa geç giriliyor ya da hiç girilmiyor; bu iller `unavailable: true` olarak işaretlenir ve uygulama "liste yok" ekranı gösterir.
 
 - Eczane konumları hizmetin "Haritada Göster" sayfasından alınır ve `data/coords.json`'da saklanır; her eczanenin konumu yalnızca ilk görüldüğünde çekilir, böylece resmi sunucuya her gün binlerce istek atılmaz.
 - Elle çalıştırmak için: **Actions → Nöbet listesini güncelle → Run workflow**.
-- Bir il alınamazsa önceki dosyası kalır; uygulama listenin eski olduğunu tarihinden anlar ve kullanıcıya gitmeden önce aramasını önerir.
+- Bir il alınamazsa önceki dosyası kalır; uygulama listenin eski olduğunu tarihinden anlar, "Bu liste güncel değil" uyarısı gösterir ve gitmeden önce aramayı önerir.
 - e-Devlet sayfasının yapısı değişirse görev kırmızıya döner; `parseRows` ve `parseMap` fonksiyonlarının güncellenmesi gerekir.
 
 ## Nasıl çalışır

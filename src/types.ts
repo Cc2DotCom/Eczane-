@@ -22,6 +22,8 @@ export type DutyResult = {
   fetchedAt: number;
   /** Listenin ait olduğu nöbet günü (YYYY-AA-GG). */
   dutyDay: string;
+  /** Listenin resmi kaynaktan alındığı an (ISO); telefona indirildiği an değil. */
+  updatedAt?: string;
   /** İnternete ulaşılamadı, telefonda kayıtlı son liste gösteriliyor. */
   offline?: boolean;
   /** Liste e-Devlet yerine başka bir resmi kaynaktan (ilin eczacı odası) geldiyse onun adı. */

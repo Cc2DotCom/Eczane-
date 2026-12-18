@@ -17,9 +17,11 @@ type Props = {
   onBackToNearest?: () => void;
   /** "Sana en yakın" yerine gösterilecek rozet (bölge elle seçildiğinde). */
   nearestLabel?: string;
+  /** Liste bugüne ait değilse true; paylaşılan metin "bugün nöbetçi" demesin. */
+  stale?: boolean;
 };
 
-export function HeroCard({ pharmacy: p, isNearest, isFavorite, onToggleFavorite, onBackToNearest, nearestLabel }: Props) {
+export function HeroCard({ pharmacy: p, isNearest, isFavorite, onToggleFavorite, onBackToNearest, nearestLabel, stale }: Props) {
   const t = useTheme();
   return (
     // key ile her seçimde kart yeniden, yumuşakça belirir.
@@ -40,7 +42,7 @@ export function HeroCard({ pharmacy: p, isNearest, isFavorite, onToggleFavorite,
           <View style={styles.topIcons}>
             <PressableScale
               onPress={() =>
-                sharePlace(p, ['Bugün nöbetçi eczane', dutyWindow(p.dutyStart, p.dutyEnd)].filter(Boolean).join(' · '))
+                sharePlace(p, [stale ? 'Nöbetçi eczane (liste güncel değil, gitmeden ara)' : 'Bugün nöbetçi eczane', dutyWindow(p.dutyStart, p.dutyEnd)].filter(Boolean).join(' · '))
               }
               hitSlop={12}
               scaleTo={0.85}

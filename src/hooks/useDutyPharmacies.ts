@@ -82,6 +82,8 @@ export function useDutyPharmacies(area: Area | null, coords: Coords | null) {
     origin: result?.origin,
     districtMissing: !!result?.districtMissing,
     fetchedAt: result?.fetchedAt,
+    updatedAt: result?.updatedAt,
+    dutyDay: result?.dutyDay,
     /** Liste bugünün nöbet gününe ait değilse (güncelleme gecikmişse) true. */
     stale: !!result && result.dutyDay !== dutyDayKey(),
     offline: !!result?.offline,

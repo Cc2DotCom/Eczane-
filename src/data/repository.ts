@@ -81,6 +81,8 @@ async function fetchJson(url: string, headers: Record<string, string> | undefine
   return { status: res.status, json: (await res.json()) as unknown };
 }
 
+const stamp = (j: unknown) => (j as { updatedAt?: string } | null)?.updatedAt ?? '';
+
 /**
  * Dosyayı tüm kaynaklardan aynı anda ister. `isFresh` doğru dönen ilk yanıt hemen kullanılır;
  * hiçbiri güncel değilse eldeki en iyi yanıt döner. Hiçbiri yoksa 404 (dosya yok) ya da hata.
@@ -116,7 +118,8 @@ export function fetchFromSources(path: string, isFresh: (json: unknown) => boole
         .then((r) => {
           if (r.json !== undefined) {
             if (isFresh(r.json)) return finish({ status: 200, json: r.json });
-            fallback ??= r.json;
+            // Kaynakların önbelleği farklı yaşta olabilir; güncel yoksa en yenisini tutarız.
+            if (fallback === undefined || stamp(r.json) > stamp(fallback)) fallback = r.json;
           } else if (r.status === 404 && src.base === DATA_URL) {
             notFound = true;
           }
@@ -164,6 +167,7 @@ export async function getDutyPharmacies(
       source: 'remote',
       fetchedAt: c.fetchedAt,
       dutyDay: c.file.dutyDay,
+      updatedAt: c.file.updatedAt,
       // "e-Devlet TİTCK, Isparta Eczacı Odası" gibi karma kaynakta yalnızca oda adını gösteririz.
       origin: c.file.source?.split(', ').filter((s) => !/e-Devlet/i.test(s)).join(', ') || undefined,
     };

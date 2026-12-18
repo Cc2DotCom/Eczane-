@@ -23,7 +23,7 @@ import { useDutyPharmacies } from './src/hooks/useDutyPharmacies';
 import { usePreferences } from './src/hooks/usePreferences';
 import { useUserLocation } from './src/hooks/useUserLocation';
 import { radius, useTheme } from './src/theme';
-import { dutyDayLabel, greeting, relativeTime } from './src/utils/duty';
+import { dayLabel, dutyDayLabel, greeting, relativeTime, updatedLabel } from './src/utils/duty';
 import { distanceKm } from './src/utils/geo';
 
 export default function App() {
@@ -45,7 +45,7 @@ function Home() {
   const coords = location.status === 'ready' ? location.coords : null;
   const area = prefs.manualArea ?? (location.status === 'ready' ? location.area : null);
 
-  const { pharmacies: rawPharmacies, source, origin, districtMissing, fetchedAt, stale, offline, notCovered, loading, refreshing, error, refresh } = useDutyPharmacies(
+  const { pharmacies: rawPharmacies, source, origin, districtMissing, fetchedAt, updatedAt, dutyDay, stale, offline, notCovered, loading, refreshing, error, refresh } = useDutyPharmacies(
     prefs.ready ? area : null,
     // Bölge elle seçildiyse mesafeyi kullanıcının bulunduğu yerden değil, seçilen yerden düşünürüz.
     prefs.manualArea ? null : coords,
@@ -169,6 +169,7 @@ function Home() {
           pharmacy={hero}
           isNearest={hero.id === nearest?.id}
           nearestLabel={prefs.manualArea ? (districtMissing ? 'İlde nöbetçi' : 'Bu bölgede nöbetçi') : undefined}
+          stale={stale}
           isFavorite={prefs.favorites.includes(hero.name)}
           onToggleFavorite={() => toggleFav(hero.name)}
           onBackToNearest={() => select(null)}
@@ -186,7 +187,7 @@ function Home() {
 
         <FadeIn delay={160}>
           <View style={styles.sectionRow}>
-            <Text style={[styles.section, { color: t.textMuted, flex: 1, marginTop: 0 }]}>Bugün nöbetçi · {pharmacies.length}</Text>
+            <Text style={[styles.section, { color: t.textMuted, flex: 1, marginTop: 0 }]}>{stale && dutyDay ? `${dayLabel(dutyDay)} listesi` : 'Bugün nöbetçi'} · {pharmacies.length}</Text>
             <ViewToggle value={view} onChange={setView} />
           </View>
         </FadeIn>
@@ -268,7 +269,9 @@ function Home() {
           <Text style={[styles.subtitle, { color: t.text }]}>
             {isHospital
               ? 'Sakin ol, yardım yakında. En yakın hastaneler burada.'
-              : hero
+              : hero && stale
+                ? 'Bugünün listesi henüz gelmedi. Gitmeden önce eczaneyi ara.'
+                : hero
                 ? 'Endişelenme, yakınında açık bir eczane var.'
                 : 'Sana en yakın açık eczaneyi buluyoruz.'}
           </Text>
@@ -281,7 +284,7 @@ function Home() {
               {isHospital
                 ? 'Mesafeye göre sıralı, acil servisler işaretli'
                 : fetchedAt
-                ? `${origin ? `Kaynak: ${origin} · ` : ''}Güncellendi ${relativeTime(fetchedAt)}`
+                ? `${origin ? `Kaynak: ${origin} · ` : ''}${stale ? 'Güncel değil · son güncelleme' : 'Liste güncel ·'} ${updatedAt ? updatedLabel(updatedAt) : relativeTime(fetchedAt)}`
                 : !area && location.status === 'loading'
                   ? 'Konumun bulunuyor'
                   : loading
@@ -340,7 +343,8 @@ function Home() {
           <View style={[styles.demo, { backgroundColor: t.warmSoft }]}>
             <Ionicons name="time-outline" size={18} color={t.warm} />
             <Text style={[styles.demoText, { color: t.text }]}>
-              Bugünün listesi henüz gelmedi, gösterilen liste önceki güne ait olabilir. Gitmeden önce eczaneyi aramanı öneririz.
+              <Text style={{ fontWeight: '800' }}>Bu liste güncel değil.</Text> Bugünün listesi alınamadı, gördüğün liste
+              {dutyDay ? ` ${dayLabel(dutyDay)} gününe` : ' önceki güne'} ait. Gitmeden önce mutlaka eczaneyi ara.
             </Text>
           </View>
         )}

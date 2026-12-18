@@ -2,9 +2,13 @@ name: Nöbet listesini güncelle
 
 on:
   schedule:
-    # Türkiye saatiyle 09:15'te (nöbet günü 09:00'da değişir) tüm iller çekilir.
+    # Nöbet günü Türkiye saatiyle 09:00'da değişir; ilk başlayan çalışma tüm illeri çeker.
+    # GitHub zamanlanmış görevleri saatlerce geciktirebildiği için sabaha birkaç yedek saat konur (TR 09:07, 09:37, 10:07, 11:07, 12:15).
     # Sonraki çalışmalar yalnızca alınamayan ya da listesi henüz girilmemiş illeri dener.
-    - cron: '15 6 * * *'
+    - cron: '7 6 * * *'
+    - cron: '37 6 * * *'
+    - cron: '7 7 * * *'
+    - cron: '7 8 * * *'
     - cron: '15 9 * * *'
     - cron: '15 13 * * *'
     - cron: '15 16 * * *'

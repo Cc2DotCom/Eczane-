@@ -47,6 +47,8 @@ function dutyDay(now = new Date()) {
 
 /** Bağlantı koparsa yeniden denemeden önce beklenecek süreler. */
 const RETRY_MS = [2000, 5000];
+/** Tüm iller bittikten sonra, alınamayanlar için ek turlardan önceki beklemeler. */
+const ROUND_MS = [60000, 180000];
 
 /** fetch yalnızca "fetch failed" der; asıl neden (ECONNRESET, sertifika, zaman aşımı…) cause alanındadır. */
 function errorText(e) {
@@ -244,14 +246,12 @@ const today = dutyDay();
 await mkdir(path.join(API_DIR, 'duty'), { recursive: true });
 await mkdir(path.dirname(COORDS_FILE), { recursive: true });
 const coords = await readJson(COORDS_FILE, {});
-const index = [];
-const failed = [];
+const index = new Map();
+let failed = [];
 let updated = 0;
 let skipped = 0;
 
-for (const [codeStr, city] of Object.entries(CITIES)) {
-  const code = Number(codeStr);
-  if (ONLY && !ONLY.includes(code)) continue;
+async function updateCity(code, city) {
   const file = path.join(API_DIR, 'duty', `${slug(city)}.json`);
   const existing = await readJson(file);
   const entry = (d) => ({ city, slug: slug(city), code, dutyDay: d.dutyDay, updatedAt: d.updatedAt, count: d.pharmacies.length });
@@ -259,9 +259,9 @@ for (const [codeStr, city] of Object.entries(CITIES)) {
   // Oda sitelerinden gelen listeler her çalışmada yenilenir; gün içinde değişebiliyorlar.
   const fromEdevlet = existing?.source === 'e-Devlet TİTCK';
   if (existing?.dutyDay === today && Array.isArray(existing.pharmacies) && !existing.unavailable && fromEdevlet && !FORCE) {
-    index.push(entry(existing));
+    index.set(code, entry(existing));
     skipped++;
-    continue;
+    return;
   }
   try {
     let { rows, fetched, note } = await fetchCity(code, city, coords);
@@ -290,25 +290,41 @@ for (const [codeStr, city] of Object.entries(CITIES)) {
       console.log(`${city}: resmi kaynakta liste yok (${note})`);
     }
     await writeFile(file, JSON.stringify(data, null, 1) + '\n');
-    index.push(entry(data));
+    index.set(code, entry(data));
     updated++;
     const noLoc = rows.filter((p) => p.lat == null).length;
     console.log(`${city}: ${rows.length} eczane, ${fetched} yeni konum${noLoc ? `, ${noLoc} konumsuz` : ''}`);
   } catch (e) {
-    failed.push(city);
+    failed.push([code, city]);
     console.error(`${city}: alınamadı (${errorText(e)})`);
-    if (existing) index.push(entry(existing));
+    if (existing) index.set(code, entry(existing));
   }
   // Uzun çalışmada kesilirse kazanılan konumlar kaybolmasın.
   await writeFile(COORDS_FILE, JSON.stringify(coords) + '\n');
 }
 
+for (const [codeStr, city] of Object.entries(CITIES)) {
+  const code = Number(codeStr);
+  if (ONLY && !ONLY.includes(code)) continue;
+  await updateCity(code, city);
+}
+
+// e-Devlet zaman zaman "teknik aksaklık" mesajı veriyor; alınamayan illeri biraz bekleyip yeniden deneriz.
+for (const wait of ROUND_MS) {
+  if (!failed.length) break;
+  const again = failed;
+  failed = [];
+  console.log(`\n${again.length} il ${wait / 1000} sn sonra yeniden denenecek`);
+  await sleep(wait);
+  for (const [code, city] of again) await updateCity(code, city);
+}
+
 if (!ONLY) {
   await writeFile(
     path.join(API_DIR, 'index.json'),
-    JSON.stringify({ generatedAt: new Date().toISOString(), source: 'e-Devlet TİTCK', cities: index }, null, 1) + '\n',
+    JSON.stringify({ generatedAt: new Date().toISOString(), source: 'e-Devlet TİTCK', cities: [...index].sort((a, b) => a[0] - b[0]).map(([, e]) => e) }, null, 1) + '\n',
   );
 }
-console.log(`\nTamamlandı: ${updated} il güncellendi, ${skipped} il zaten günceldi${failed.length ? `, başarısız: ${failed.join(', ')}` : ''}`);
+console.log(`\nTamamlandı: ${updated} il güncellendi, ${skipped} il zaten günceldi${failed.length ? `, başarısız: ${failed.map(([, c]) => c).join(', ')}` : ''}`);
 // Birkaç il başarısız olsa da diğerleri kaydedilsin; hiçbiri güncellenemediyse görev kırmızı olsun.
 if (failed.length && updated === 0) process.exit(1);
