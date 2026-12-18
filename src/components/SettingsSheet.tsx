@@ -1,12 +1,17 @@
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
-import { Modal, Platform, ScrollView, StyleSheet, Switch, View } from 'react-native';
+import { Linking, Modal, Platform, ScrollView, StyleSheet, Switch, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { setLargeText, useLargeText } from '../state/settings';
 import { radius, useTheme } from '../theme';
 import { PressableScale } from './motion';
 import { Text } from './Text';
 import { ThemePicker } from './ThemePicker';
+
+const LINKS = [
+  { label: 'Resmi kaynak: e-Devlet, TİTCK Nöbetçi Eczane Sorgulama', url: 'https://www.turkiye.gov.tr/saglik-titck-nobetci-eczane-sorgulama' },
+  { label: 'Gizlilik politikası', url: 'https://github.com/Cc2DotCom/Eczane-/blob/main/docs/gizlilik.md' },
+];
 
 export function SettingsSheet({ visible, onClose }: { visible: boolean; onClose: () => void }) {
   const t = useTheme();
@@ -48,6 +53,15 @@ export function SettingsSheet({ visible, onClose }: { visible: boolean; onClose:
           <Text style={[styles.foot, { color: t.textMuted }]}>
             Nöbet listeleri her gün e-Devlet'teki resmi kaynaktan, hastane bilgileri OpenStreetMap gönüllülerinden gelir.
           </Text>
+          <Text style={[styles.foot, { color: t.textMuted }]}>
+            Bu bağımsız bir uygulamadır. Hiçbir devlet kurumunu temsil etmez; e-Devlet, TİTCK, Sağlık Bakanlığı ya da eczacı
+            odalarıyla bağlantısı yoktur. Tıbbi cihaz değildir ve tıbbi tavsiye vermez.
+          </Text>
+          {LINKS.map((l) => (
+            <PressableScale key={l.url} onPress={() => Linking.openURL(l.url).catch(() => {})} accessibilityRole="link">
+              <Text style={[styles.foot, { color: t.primary, textDecorationLine: 'underline' }]}>{l.label}</Text>
+            </PressableScale>
+          ))}
         </ScrollView>
       </View>
     </Modal>
