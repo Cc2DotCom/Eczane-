@@ -45,12 +45,34 @@ function dutyDay(now = new Date()) {
   return tr.toISOString().slice(0, 10);
 }
 
+/** Bağlantı koparsa yeniden denemeden önce beklenecek süreler. */
+const RETRY_MS = [2000, 5000];
+
+/** fetch yalnızca "fetch failed" der; asıl neden (ECONNRESET, sertifika, zaman aşımı…) cause alanındadır. */
+function errorText(e) {
+  const c = e.cause;
+  const detail = c && (c.code || c.message);
+  return detail ? `${e.message}: ${detail}` : e.message;
+}
+
+/** Sunucuya hiç ulaşılamazsa birkaç kez yeniden dener; HTTP yanıtlarına karışmaz. */
+async function fetchRetry(url, options) {
+  for (let i = 0; ; i++) {
+    try {
+      return await fetch(url, options);
+    } catch (e) {
+      if (i >= RETRY_MS.length) throw e;
+      await sleep(RETRY_MS[i]);
+    }
+  }
+}
+
 /** e-Devlet oturumu: çerezleri ve form anahtarını (token) taşır. */
 class Session {
   jar = new Map();
   async request(url, form) {
     await sleep(DELAY_MS);
-    const res = await fetch(url, {
+    const res = await fetchRetry(url, {
       method: form ? 'POST' : 'GET',
       redirect: 'manual',
       headers: {
@@ -274,7 +296,7 @@ for (const [codeStr, city] of Object.entries(CITIES)) {
     console.log(`${city}: ${rows.length} eczane, ${fetched} yeni konum${noLoc ? `, ${noLoc} konumsuz` : ''}`);
   } catch (e) {
     failed.push(city);
-    console.error(`${city}: alınamadı (${e.message})`);
+    console.error(`${city}: alınamadı (${errorText(e)})`);
     if (existing) index.push(entry(existing));
   }
   // Uzun çalışmada kesilirse kazanılan konumlar kaybolmasın.
