@@ -1,8 +1,8 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-17",
- "updatedAt": "2026-12-17T12:57:37.767Z",
+ "dutyDay": "2026-12-18",
+ "updatedAt": "2026-12-18T12:55:07.742Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,44 +10,44 @@
    "name": "Can Eczanesi",
    "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
    "phone": "0551 230 5253",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:00:00+03:00",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:00:00+03:00",
    "approved": true,
    "lat": 39.871346,
    "lng": 44.514355
   },
   {
    "district": "Aralık",
-   "name": "Yavuz Eczanesi",
-   "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
-   "phone": "0476 227 7475",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:00:00+03:00",
+   "name": "Özlem Eczanesi",
+   "address": "Köprüler Mahallesi, Atatürk Caddesi, No: 29/A",
+   "phone": "0476 411 2244",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:00:00+03:00",
    "approved": true,
-   "lat": 39.873154,
-   "lng": 44.515427
+   "lat": 39.874458,
+   "lng": 44.515343
   },
   {
    "district": "Merkez",
-   "name": "Çiğdem Eczanesi",
-   "address": "Söğütlü Mahallesi, Şamil Sokak,No: 11/N",
-   "phone": "0506 133 4329",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:00:00+03:00",
+   "name": "Nisa Eczanesi",
+   "address": "14 Kasım Mahallesi, İrfan Caddesi No: 67/A",
+   "phone": "0538 383 6232",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:00:00+03:00",
    "approved": true,
-   "lat": 39.923653,
-   "lng": 44.047447
+   "lat": 39.92831,
+   "lng": 44.047775
   },
   {
    "district": "Tuzluca",
-   "name": "Aydin Eczanesi",
-   "address": "Cumhuriyet mahallesi , sağlık ocağı yolu sokak No: 14",
-   "phone": "0538 983 0845",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:00:00+03:00",
+   "name": "Tuzluca Sağlık Eczanesi",
+   "address": "Cumhuriyet Mahallesi Yakup Ulutaş Caddesi No 3/C",
+   "phone": "0476 311 2323",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:00:00+03:00",
    "approved": true,
-   "lat": 40.040909,
-   "lng": 43.663303
+   "lat": 40.041077,
+   "lng": 43.663776
   }
  ]
 }

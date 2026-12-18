@@ -1,75 +1,75 @@
 {
  "city": "Muş",
  "code": 49,
- "dutyDay": "2026-12-17",
- "updatedAt": "2026-12-17T18:27:59.614Z",
+ "dutyDay": "2026-12-18",
+ "updatedAt": "2026-12-18T12:54:09.811Z",
  "source": "Batman Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Nur Eczanesi",
-   "address": "YEŞİLYURT MAH. AZİZE HERS. AİLE HEKİMİ KARŞISI",
-   "phone": "04362128049",
+   "name": "Yeni Yaşam Eczanesi",
+   "address": "HÜRRİYET CAD. SGK ALTI",
+   "phone": "04362129080",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.750621,
-   "lng": 41.511455
+   "lat": 38.743966,
+   "lng": 41.515082
   },
   {
    "district": "Bulanık",
-   "name": "Sipan Eczanesi",
-   "address": "ZAFER MAH.HASTANE CAD. BULANIK DEVLET HASTENESİ KARŞISI",
-   "phone": "04363115959",
+   "name": "Bilican Eczanesi",
+   "address": "ZAFER MAH. HASTANE CAD. NO 14/C",
+   "phone": "04363114049",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.09467,
-   "lng": 42.274854
+   "lat": 39.094566,
+   "lng": 42.275263
   },
   {
    "district": "Hasköy",
-   "name": "Büyük Eczanesi",
-   "address": "KARAYEL CAD.NO:1 HASKÖY / MUŞ",
-   "phone": "04364113040",
+   "name": "Hayat Eczanesi",
+   "address": "YENİ DEVLET HASTANESİ KARŞISI",
+   "phone": "04364112184",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.682922,
-   "lng": 41.690405
+   "lat": 38.683269,
+   "lng": 41.691815
   },
   {
    "district": "Korkut",
-   "name": "Korkut Eczanesi",
-   "address": "BAHÇELİEVLER MAH.İKİNCİ CAD.NO:11/C",
-   "phone": "04366116026",
+   "name": "Şifa Eczanesi",
+   "address": "ADNAN MENDERES MAH.2 CAD. NO:51/J",
+   "phone": "04366116769",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.738225,
-   "lng": 41.782945
+   "lat": 38.734309,
+   "lng": 41.776712
   },
   {
    "district": "Malazgirt",
-   "name": "Şifa Eczanesi",
-   "address": "SALTUK GAZİ MAH. YILANKIRAN CAD. NO:33/A",
-   "phone": "04365114272",
+   "name": "Halk Eczanesi",
+   "address": "YILANKIRAN CAD MERKEZ CAMİ KARŞISI",
+   "phone": "04365113199",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.148115,
-   "lng": 42.543187
+   "lat": 39.14721,
+   "lng": 42.542723
   },
   {
    "district": "Varto",
-   "name": "Sifa Eczanesi",
-   "address": "GÜMGÜM MAH.MUŞ CAD.NO:101/1",
-   "phone": "04367113108",
+   "name": "Güneş Eczanesi",
+   "address": "GÜMGÜM MAH. SAĞLIK SOK. NO:6",
+   "phone": "04365024181",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 39.17151,
-   "lng": 41.455199
+   "lat": 39.170331,
+   "lng": 41.45576
   }
  ],
  "sourceUrl": "https://www.batmaneczaciodasi.org.tr/nobetci-eczaneler"

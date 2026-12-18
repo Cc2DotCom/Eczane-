@@ -1,42 +1,31 @@
 {
  "city": "Bayburt",
  "code": 69,
- "dutyDay": "2026-12-17",
- "updatedAt": "2026-12-17T12:57:22.849Z",
+ "dutyDay": "2026-12-18",
+ "updatedAt": "2026-12-18T12:54:53.949Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Demirözü",
-   "name": "Hayat Eczanesi",
-   "address": "Şirin Mh. Dr. Ülkü Güney Caddesi.No:44/D",
-   "phone": "0458 411 6465",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:30:00+03:00",
+   "name": "Şimşek Eczanesi",
+   "address": "Şirin Mahallesi Dr.Ülkü Güney Caddesi No:29/B",
+   "phone": "0553 925 9878",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:30:00+03:00",
    "approved": true,
-   "lat": 40.16544,
-   "lng": 39.893822
+   "lat": 40.164452,
+   "lng": 39.89312
   },
   {
    "district": "Merkez",
-   "name": "İhlamur Eczanesi",
-   "address": "Tuzcuzade Mah. Vali Nihat Üçyıldız Cad. 40/A",
-   "phone": "0458 222 3333",
-   "dutyStart": "2026-12-17T17:30:00+03:00",
-   "dutyEnd": "2026-12-18T08:30:00+03:00",
+   "name": "Merkez Eczanesi",
+   "address": "Şeyh Hayran Mah. Sebahattin Savacı Cad. no:19/A Merkez/BAYBURT",
+   "phone": "0553 528 9333",
+   "dutyStart": "2026-12-18T17:30:00+03:00",
+   "dutyEnd": "2026-12-19T08:30:00+03:00",
    "approved": true,
-   "lat": 40.254665,
-   "lng": 40.223026
-  },
-  {
-   "district": "Merkez",
-   "name": "İhlamur Eczanesi",
-   "address": "Tuzcuzade Mah. Vali Nihat Üçyıldız Cad. 40/A",
-   "phone": "0458 222 3333",
-   "dutyStart": "2026-12-17T17:30:00+03:00",
-   "dutyEnd": "2026-12-18T08:30:00+03:00",
-   "approved": true,
-   "lat": 40.254665,
-   "lng": 40.223026
+   "lat": 40.259842,
+   "lng": 40.226002
   }
  ]
 }

@@ -1,53 +1,53 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-17",
- "updatedAt": "2026-12-17T12:56:09.313Z",
+ "dutyDay": "2026-12-18",
+ "updatedAt": "2026-12-18T12:53:45.622Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Kaman",
-   "name": "Akdeniz Eczanesi",
-   "address": "GAFFAR MAH.İSTİKLAL CAD. NO: 22 KAMAN / KIRŞEHİR",
-   "phone": "0386 712 2646",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:00:00+03:00",
+   "name": "Hayat Eczanesi",
+   "address": "GAFFAR MAH. CUMHURİYET MEYDANI NO: 38 KAMAN / KIRŞEHİR",
+   "phone": "0386 712 7210",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:00:00+03:00",
    "approved": true,
-   "lat": 39.358501,
-   "lng": 33.72427
+   "lat": 39.358002,
+   "lng": 33.724384
   },
   {
    "district": "Merkez",
-   "name": "Genç Eczane Eczanesi",
-   "address": "AŞIKPAŞA MAH. 1.SOKAK ÇELEBİ APT.ALTI NO:1",
-   "phone": "0386 213 7117",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:00:00+03:00",
+   "name": "Eda Eczanesi",
+   "address": "AHİ EVRAN MAH. ZÜBEYDE HANIM CAD. TURAN APT. NO:29/A MERKEZ KIRŞEHİR",
+   "phone": "0386 213 0705",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:00:00+03:00",
    "approved": true,
-   "lat": 39.156815,
-   "lng": 34.161926
+   "lat": 39.158169,
+   "lng": 34.159721
   },
   {
    "district": "Merkez",
-   "name": "Kaya Eczanesi",
-   "address": "AŞIKPAŞA MAH. 8. SOKAK. NO: 31/2 MERKEZ / KIRŞEHİR",
-   "phone": "0386 212 1992",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:00:00+03:00",
+   "name": "Lale Eczanesi",
+   "address": "AHİ EVRAN MAH. ZÜBEYDE HANIM CAD. 710.SOK. NO:19/A MERKEZ KIRŞEHİR",
+   "phone": "0545 904 9270",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:00:00+03:00",
    "approved": true,
-   "lat": 39.156895,
-   "lng": 34.16206
+   "lat": 39.157337,
+   "lng": 34.159626
   },
   {
    "district": "Mucur",
-   "name": "Şifa Eczanesi",
-   "address": "YENİCE MAH. ENVER PAŞA CAD.NO:3/G MUCUR / KIRŞEHİR",
-   "phone": "0386 812 4065",
-   "dutyStart": "2026-12-17T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T08:00:00+03:00",
+   "name": "Emin Eczanesi",
+   "address": "HAMİDİYE MAH. İNÖNÜ.CAD. NO:18 MUCUR/KIRŞEHİR",
+   "phone": "0386 812 6027",
+   "dutyStart": "2026-12-18T18:00:00+03:00",
+   "dutyEnd": "2026-12-19T08:00:00+03:00",
    "approved": true,
-   "lat": 39.063198,
-   "lng": 34.376034
+   "lat": 39.062737,
+   "lng": 34.376232
   }
  ]
 }

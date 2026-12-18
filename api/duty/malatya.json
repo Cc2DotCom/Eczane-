@@ -1,37 +1,15 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-17",
- "updatedAt": "2026-12-17T18:27:54.742Z",
+ "dutyDay": "2026-12-18",
+ "updatedAt": "2026-12-18T12:53:57.564Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Firat Eczanesi",
-   "address": "B.GAZİ DEVLET HAST. ACİL YOKUŞUNUN ALT CADDESİ[ ESKİ KAPALI YÜZME HAVUZU KARŞISI]GÜNDOĞDU CAD.ZAFER MAH. NO 37\\B",
-   "phone": "04223252200",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3505957,
-   "lng": 38.3305271
-  },
-  {
-   "district": "Merkez",
-   "name": "Badem Eczanesi",
-   "address": "CENGİZ TOPEL CAD. MIGROS MARKET YANI MÜCELLİ SAĞLIK OCAĞI İLE TAPU BİNASI ARASI",
-   "phone": "04223218957",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3421265,
-   "lng": 38.3154078
-  },
-  {
-   "district": "Merkez",
-   "name": "Işık Eczanesi",
-   "address": "ÇEVREYOLU YENİ DEVLET HASTANESİ KARŞISI",
-   "phone": "04223221868",
+   "name": "Müge Eczanesi",
+   "address": "ÇEVRE YOLU YILDIZ BÜFE YANI EMEKSİZ ALTI",
+   "phone": "05537468423",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -40,9 +18,31 @@
   },
   {
    "district": "Merkez",
-   "name": "Canbay Eczanesi",
-   "address": "TECDE MAHALLESİ İSMETPAŞA CADDESİ TECDE ASM KARŞISI CİĞERCİ AYHAN YANI MAVİŞEHİR MODERN YAPI EVLERİ ALTI",
-   "phone": "05050685044",
+   "name": "Başak Eczanesi",
+   "address": "HASTANE CAD. BATTALGAZİ DEVLET HASTANESİ KARŞ.",
+   "phone": "05333252024",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Cengiz Eczanesi",
+   "address": "ÖZALPER MAH. YÜZÜK CD. NO:58/B RABİA PARK AŞAĞISI ÖZALPER SAĞLIK OCAĞI KARŞISI",
+   "phone": "04227132778",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Fahri Kayahan Eczanesi",
+   "address": "ÖZALPER MAHALLESİ GÜLÜMSER CADDESİ NO: 77/C FAHRİ KAYAHAN İL SAĞLIK MÜD. ARKASI ÖZALPER DONAS YANI",
+   "phone": "05335839694",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -51,14 +51,14 @@
   },
   {
    "district": "Battalgazi",
-   "name": "Menengiç Eczanesi",
-   "address": "Meydanbaşı Mah. Osman ATEŞ Cad . No:85 Menengiç Eczanesi Battalgazi/MALATYA",
-   "phone": "04229991023",
+   "name": "Betül Eczanesi",
+   "address": "Alacakapı mah kırkgöz caddesi hasırcılar yolu opet devamı",
+   "phone": "05343428444",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4138473,
-   "lng": 38.363356
+   "lat": 38.4293454,
+   "lng": 38.3625665
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"

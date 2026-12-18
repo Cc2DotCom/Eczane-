@@ -1,20 +1,20 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-17",
- "updatedAt": "2026-12-17T18:28:04.447Z",
+ "dutyDay": "2026-12-18",
+ "updatedAt": "2026-12-18T12:55:15.012Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Özkeleş Eczanesi",
-   "address": "Yedi Aralık mah. Cumhuriyet cad. No:1(KİLİS İŞ BANKASI BİTİŞİĞİ)",
-   "phone": "03488132022",
+   "name": "Pazar Eczanesi",
+   "address": "CANPOLAT PASA MAHALLESI SABAH PAZARI CADDESI NO:2 KİLİS",
+   "phone": "03488133460",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 36.7163031,
-   "lng": 37.1136572
+   "lat": null,
+   "lng": null
   }
  ],
  "sourceUrl": "https://www.gaziantepeo.org.tr/nobetci-eczaneler"

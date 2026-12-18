@@ -1,64 +1,75 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-17",
- "updatedAt": "2026-12-17T18:27:46.328Z",
+ "dutyDay": "2026-12-18",
+ "updatedAt": "2026-12-18T12:53:09.506Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Pinar Eczanesi",
-   "address": "BULAK MAH.ALTAY CAD.NO:61 HAKKARI",
-   "phone": "4382116742",
+   "name": "Akboğa Eczanesi",
+   "address": "pehlivan Mah. Çölemerik Cad.Halil İbrahim Şen Apt.No:1/D",
+   "phone": "05078309530",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.575901,
-   "lng": 43.737349
+   "lat": 37.577988,
+   "lng": 43.733745
   },
   {
    "district": "Yüksekova",
-   "name": "Yasin Eczanesi",
-   "address": "Dize Mahallesi,Hamit Kesici Okulu Yanı, 3 No'lu Sağlık Ocağı Karşısı,No: 73B",
-   "phone": "05053538202",
+   "name": "Hekimoğlu Eczanesi",
+   "address": "Yüksekova Devlet Hastanesi Karşısı No:315C",
+   "phone": "04383512998",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.576626,
-   "lng": 44.291891
+   "lat": 37.567616,
+   "lng": 44.229502
   },
   {
    "district": "Yüksekova",
-   "name": "Gül Eczanesi",
-   "address": "İNANLI MAH.İNANLI CAD.NO:309/A",
-   "phone": "05555412930",
+   "name": "Yavuz Eczanesi",
+   "address": "MEZARLIK MAH.610.SK.NO:1A ÇEVİK KUVVET KARŞISI,MEZARLIK YANI",
+   "phone": "05307334730",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.567986,
-   "lng": 44.229729
+   "lat": 37.568646,
+   "lng": 44.294576
+  },
+  {
+   "district": "Çukurca",
+   "name": "Doğa Eczanesi",
+   "address": "YEŞİLÇEŞME MAH.CUMHURİYET CAD.NO:117/2",
+   "phone": "05447884036",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.247561,
+   "lng": 43.610652
   },
   {
    "district": "Şemdinli",
-   "name": "Yaşam Eczanesi",
-   "address": "Yeni Mah.Cumhuriyet Cad.No:70/B",
-   "phone": "04384113357",
+   "name": "Derman Eczanesi",
+   "address": "KARŞIYAKA MAH. ÇEVREYOLU CAD. NO:60/4-E",
+   "phone": "04384113274",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.307227,
-   "lng": 44.572463
+   "lat": 37.3087,
+   "lng": 44.569983
   },
   {
    "district": "Şemdinli",
-   "name": "Aki Eczanesi",
-   "address": "MERKEZ MAH. VATAN CADDESİ NO:12/A",
-   "phone": "04384613320",
+   "name": "Bahar Eczanesi",
+   "address": "MERKEZ MAH. VATAN CAD.NO:17/A",
+   "phone": "04384613122",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.080915,
-   "lng": 44.310193
+   "lat": 37.306194,
+   "lng": 44.573294
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"
