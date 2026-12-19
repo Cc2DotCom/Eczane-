@@ -1,86 +1,86 @@
 {
  "city": "Kırıkkale",
  "code": 71,
- "dutyDay": "2026-12-18",
- "updatedAt": "2026-12-18T12:54:57.585Z",
+ "dutyDay": "2026-12-19",
+ "updatedAt": "2026-12-19T11:56:24.829Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Balışeyh",
-   "name": "Balışeyh Eczanesi",
-   "address": "Yeni Mah. 43. Sok. No:14/B Balışeyh/KIRIKKALE",
-   "phone": "0541 953 2755",
-   "dutyStart": "2026-12-18T18:30:00+03:00",
-   "dutyEnd": "2026-12-19T08:30:00+03:00",
+   "name": "Feyza Eczanesi",
+   "address": "YENİ MAH. SAMSUN CAD. NO:21/A BALIŞEYH/KIRIKKALE",
+   "phone": "0536 292 6648",
+   "dutyStart": "2026-12-19T18:30:00+03:00",
+   "dutyEnd": "2026-12-20T08:30:00+03:00",
    "approved": true,
-   "lat": 39.916218,
-   "lng": 33.715801
+   "lat": 39.909851,
+   "lng": 33.717113
   },
   {
    "district": "Delice",
    "name": "Cennet Eczanesi",
    "address": "CUMHURİYET MAH.ANKARA CAD.NO:34/A DELİCE/KIRIKKALE",
    "phone": "0318 618 5433",
-   "dutyStart": "2026-12-18T18:00:00+03:00",
-   "dutyEnd": "2026-12-18T22:00:00+03:00",
+   "dutyStart": "2026-12-19T08:30:00+03:00",
+   "dutyEnd": "2026-12-19T22:00:00+03:00",
    "approved": true,
    "lat": 39.943676,
    "lng": 34.032204
   },
   {
    "district": "Karakeçili",
-   "name": "Karakeçili Eczanesi",
-   "address": "Fatih Sultan Mehmet Mahallesi Hürriyet Caddesi No:4/A Karakeçili / Kırıkkale",
-   "phone": "0505 681 7381",
-   "dutyStart": "2026-12-18T18:30:00+03:00",
-   "dutyEnd": "2026-12-19T08:30:00+03:00",
+   "name": "Metin Eczanesi",
+   "address": "KURTULUŞ MAH.İNÖNÜ CAD. NO:1/C KARAKEÇİLİ/KIRIKKALE",
+   "phone": "0318 474 3033",
+   "dutyStart": "2026-12-19T18:30:00+03:00",
+   "dutyEnd": "2026-12-20T08:30:00+03:00",
    "approved": true,
-   "lat": 39.593029,
-   "lng": 33.378559
+   "lat": 39.59354,
+   "lng": 33.378311
   },
   {
    "district": "Keskin",
-   "name": "Sağlam Eczanesi",
-   "address": "Yenice mah. Şehit Gökhun Mete Altunbaş cad. No:9A Keskin/Kırıkkale",
-   "phone": "0553 186 7207",
-   "dutyStart": "2026-12-18T18:30:00+03:00",
-   "dutyEnd": "2026-12-19T08:30:00+03:00",
+   "name": "Rana Eczanesi",
+   "address": "BOZKURT MAH.MERT SOK:NO:36 KESKİN/KIRIKKALE",
+   "phone": "3 185 153 257_",
+   "dutyStart": "2026-12-19T08:30:00+03:00",
+   "dutyEnd": "2026-12-20T08:30:00+03:00",
    "approved": true,
-   "lat": 39.673332,
-   "lng": 33.616444
+   "lat": 39.67366,
+   "lng": 33.615814
   },
   {
    "district": "Merkez",
-   "name": "Güven Eczanesi",
-   "address": "OVACIK MAH. HÜRRİYET CAD. 1. SOK. NO:2 MERKEZ/KIRIKKALE",
-   "phone": "0318 224 3031",
-   "dutyStart": "2026-12-18T18:00:00+03:00",
-   "dutyEnd": "2026-12-19T08:30:00+03:00",
+   "name": "Kübra Eczanesi",
+   "address": "Yaylacık Mahallesi 367 Sokak No:1/B",
+   "phone": "0553 924 8622",
+   "dutyStart": "2026-12-19T08:30:00+03:00",
+   "dutyEnd": "2026-12-20T08:30:00+03:00",
    "approved": true,
-   "lat": 39.840508,
-   "lng": 33.505066
+   "lat": 39.842789,
+   "lng": 33.498096
   },
   {
    "district": "Merkez",
-   "name": "Kaplan Eczanesi",
-   "address": "Bağlarbaşı Mahallesi 937 Sokak NO:13/B Merkez/KIRIKKALE",
-   "phone": "0318 233 1188",
-   "dutyStart": "2026-12-18T18:00:00+03:00",
-   "dutyEnd": "2026-12-19T08:30:00+03:00",
+   "name": "Saltik Eczanesi",
+   "address": "YENİDOĞAN MAH.611 SOK. NO:2/E MERKEZ/KIRIKKALE",
+   "phone": "3 182 250 697_",
+   "dutyStart": "2026-12-19T08:30:00+03:00",
+   "dutyEnd": "2026-12-20T08:30:00+03:00",
    "approved": true,
-   "lat": 39.85442,
-   "lng": 33.498501
+   "lat": 39.842991,
+   "lng": 33.505947
   },
   {
    "district": "Yahşihan",
-   "name": "Nur Eczanesi",
-   "address": "Yenişehir Mahallesi 259 Sokak No: 2-A Yahşihan/KIRIKKALE",
-   "phone": "0530 418 7900",
-   "dutyStart": "2026-12-18T18:00:00+03:00",
-   "dutyEnd": "2026-12-19T08:30:00+03:00",
+   "name": "Mehmet Eczanesi",
+   "address": "YENİŞEHİR MAH. DEVLET BAHÇELİ CAD.NO:10/B YAHŞİHAN/KIRIKKALE",
+   "phone": "0318 310 1141",
+   "dutyStart": "2026-12-19T08:30:00+03:00",
+   "dutyEnd": "2026-12-20T08:30:00+03:00",
    "approved": true,
-   "lat": 39.869102,
-   "lng": 33.456135
+   "lat": 39.869732,
+   "lng": 33.4557
   }
  ]
 }

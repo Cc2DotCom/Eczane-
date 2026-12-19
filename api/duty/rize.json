@@ -1,75 +1,97 @@
 {
  "city": "Rize",
  "code": 53,
- "dutyDay": "2026-12-18",
- "updatedAt": "2026-12-18T12:54:18.484Z",
+ "dutyDay": "2026-12-19",
+ "updatedAt": "2026-12-19T11:55:45.426Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Ardeşen",
-   "name": "Şifa Eczanesi",
-   "address": "MERKEZ MAHALLESİ ATATÜRK CADDESİ NO:177-179/C",
-   "phone": "0464 715 1965",
-   "dutyStart": "2026-12-18T17:30:00+03:00",
-   "dutyEnd": "2026-12-19T08:00:00+03:00",
+   "name": "Yücel Eczanesi",
+   "address": "Merkez Mahallesi Atatürk Caddesi No:104/B",
+   "phone": "0464 715 2459",
+   "dutyStart": "2026-12-19T08:00:00+03:00",
+   "dutyEnd": "2026-12-20T08:00:00+03:00",
    "approved": true,
-   "lat": 41.192474,
-   "lng": 40.99374
+   "lat": 41.193157,
+   "lng": 40.994724
   },
   {
    "district": "Çayeli",
-   "name": "Yeni Öztürk Eczanesi",
-   "address": "SÜLEYMAN SABİT İSHAKOĞLU CADDESİ NO:21/B",
-   "phone": "0464 532 1663",
-   "dutyStart": "2026-12-18T17:30:00+03:00",
-   "dutyEnd": "2026-12-19T08:00:00+03:00",
+   "name": "Çomoğlu Eczanesi",
+   "address": "YENİPAZAR MAHALLESİ İSHAKOĞLU CADDESİ NO:12/A",
+   "phone": "0464 532 1409",
+   "dutyStart": "2026-12-19T08:00:00+03:00",
+   "dutyEnd": "2026-12-20T08:00:00+03:00",
    "approved": true,
-   "lat": 41.090385,
-   "lng": 40.726013
+   "lat": 41.090015,
+   "lng": 40.725895
   },
   {
    "district": "Fındıklı",
-   "name": "Sağlık Eczanesi",
-   "address": "MERKEZ MAHALLESİ 2.CADDE NO:68A",
-   "phone": "0464 511 5233",
-   "dutyStart": "2026-12-18T18:00:00+03:00",
-   "dutyEnd": "2026-12-19T08:00:00+03:00",
+   "name": "Halk Eczanesi",
+   "address": "MERKEZ MAHALLESİ 2.CADDE NO:72",
+   "phone": "0464 511 3151",
+   "dutyStart": "2026-12-19T08:00:00+03:00",
+   "dutyEnd": "2026-12-20T08:00:00+03:00",
    "approved": true,
-   "lat": 41.271835,
-   "lng": 41.141556
+   "lat": 41.271988,
+   "lng": 41.141762
   },
   {
    "district": "Merkez",
-   "name": "Derman Eczanesi",
-   "address": "GÜLBAHAR MAHALLESİ ATATÜRK CADDESİ ŞEHİT OKTAY TÜRÜT SOKAK NO:2/A",
-   "phone": "0464 214 4689",
-   "dutyStart": "2026-12-18T18:00:00+03:00",
-   "dutyEnd": "2026-12-19T08:00:00+03:00",
+   "name": "Anadolu Eczanesi",
+   "address": "EMİNETTİN MAHALLESİ ATATÜRK CADDESİ NO:290/A",
+   "phone": "0464 217 3872",
+   "dutyStart": "2026-12-19T08:00:00+03:00",
+   "dutyEnd": "2026-12-20T08:00:00+03:00",
    "approved": true,
-   "lat": 41.02586,
-   "lng": 40.541119
+   "lat": 41.027805,
+   "lng": 40.513988
   },
   {
    "district": "Merkez",
-   "name": "Serkan Eczanesi",
-   "address": "EMİNETTİN MAH.ATATÜRK CAD.NO:288/C",
-   "phone": "0464 213 2626",
-   "dutyStart": "2026-12-18T18:00:00+03:00",
-   "dutyEnd": "2026-12-19T08:00:00+03:00",
+   "name": "Hayat Eczanesi",
+   "address": "İslampaşa Mahallesi 2 No'lu Şehitler Caddesi No:41J",
+   "phone": "0464 214 4165",
+   "dutyStart": "2026-12-19T08:00:00+03:00",
+   "dutyEnd": "2026-12-20T08:00:00+03:00",
    "approved": true,
-   "lat": 41.027843,
-   "lng": 40.513973
+   "lat": 41.039001,
+   "lng": 40.573242
+  },
+  {
+   "district": "Merkez",
+   "name": "Küçükvar Eczanesi",
+   "address": "ÇARŞI MAHALLESİ İBRAHİM KARAOĞLANOĞLU CADDESİ NO: 4/B",
+   "phone": "0464 213 1919",
+   "dutyStart": "2026-12-19T08:00:00+03:00",
+   "dutyEnd": "2026-12-19T18:00:00+03:00",
+   "approved": true,
+   "lat": 41.026413,
+   "lng": 40.51775
+  },
+  {
+   "district": "Merkez",
+   "name": "Topçu Eczanesi",
+   "address": "PİRİ ÇELEBİ MAHALLESİ ATATÜRK CADDESİ NO:340/A",
+   "phone": "0464 214 7811",
+   "dutyStart": "2026-12-19T08:00:00+03:00",
+   "dutyEnd": "2026-12-19T18:00:00+03:00",
+   "approved": true,
+   "lat": 41.025429,
+   "lng": 40.51572
   },
   {
    "district": "Pazar",
-   "name": "Derman Eczanesi",
-   "address": "PAZAR MAHALLESİ PROF. DR. MEHMET HABERAL CADDESİ NO:8C",
-   "phone": "0464 612 2650",
-   "dutyStart": "2026-12-18T17:00:00+03:00",
-   "dutyEnd": "2026-12-19T08:00:00+03:00",
+   "name": "Yaşa Eczanesi",
+   "address": "Pazar Mahallesi Prof.Dr. Mehmet HABERAL Caddesi No: 26",
+   "phone": "0464 612 1333",
+   "dutyStart": "2026-12-19T08:00:00+03:00",
+   "dutyEnd": "2026-12-20T08:00:00+03:00",
    "approved": true,
-   "lat": 41.180958,
-   "lng": 40.88802
+   "lat": 41.180775,
+   "lng": 40.886787
   }
  ]
 }
