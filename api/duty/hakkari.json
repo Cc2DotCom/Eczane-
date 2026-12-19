@@ -2,7 +2,7 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-19",
- "updatedAt": "2026-12-19T13:09:12.942Z",
+ "updatedAt": "2026-12-19T14:00:40.696Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
@@ -18,17 +18,6 @@
   },
   {
    "district": "Yüksekova",
-   "name": "Gever Eczanesi",
-   "address": "YÜKSEKOVA DEVLET HASTANESİ KARŞISI NO:3",
-   "phone": "04383510004",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.567838,
-   "lng": 44.229582
-  },
-  {
-   "district": "Yüksekova",
    "name": "Yusuf Eczanesi",
    "address": "Yeni yol caddesi No:2/A Özgürlük Meydanı Doğu Döner Karşısı",
    "phone": "04383510011",
@@ -37,6 +26,17 @@
    "approved": true,
    "lat": 37.569993,
    "lng": 44.282407
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Gever Eczanesi",
+   "address": "YÜKSEKOVA DEVLET HASTANESİ KARŞISI NO:3",
+   "phone": "04383510004",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.567838,
+   "lng": 44.229582
   },
   {
    "district": "Çukurca",
