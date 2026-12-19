@@ -2,7 +2,7 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-19",
- "updatedAt": "2026-12-19T14:57:23.033Z",
+ "updatedAt": "2026-12-19T17:39:06.169Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
   {
@@ -301,17 +301,6 @@
    "approved": true,
    "lat": 37.853751,
    "lng": 28.052035
-  },
-  {
-   "district": "Köşk",
-   "name": "Akay Eczanesi",
-   "address": "ÇARŞI MAH. ESKİ AYDIN - NAZİLLİ CAD. NO:34/A ( YENİ TARIM KOOP. ALIŞVERİŞ MERKEZİ KARŞISI )",
-   "phone": "02564614141",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.854009,
-   "lng": 28.054386
   },
   {
    "district": "Kuyucak",

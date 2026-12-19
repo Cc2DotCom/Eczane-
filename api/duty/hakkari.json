@@ -2,7 +2,7 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-19",
- "updatedAt": "2026-12-19T14:57:48.384Z",
+ "updatedAt": "2026-12-19T17:39:33.752Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
@@ -37,17 +37,6 @@
    "approved": true,
    "lat": 37.567838,
    "lng": 44.229582
-  },
-  {
-   "district": "Çukurca",
-   "name": "Çukurca Eczanesi",
-   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
-   "phone": "4385112666",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.247182,
-   "lng": 43.613637
   },
   {
    "district": "Şemdinli",
