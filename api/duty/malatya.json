@@ -2,9 +2,64 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-20",
- "updatedAt": "2026-12-20T13:14:01.410Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hakk"
+ "updatedAt": "2026-12-20T14:21:12.697Z",
+ "source": "Malatya Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Barış Eczanesi",
+   "address": "KÜÇÜK HÜSEYİN BEY MAH .ATATÜRK EVİ YANI SİVAS CAD.CUMHURİYET MEYDANI KONTEYNER ÇARŞI NO:42",
+   "phone": "05326157997",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Gülbahar Eczanesi",
+   "address": "PAŞAKÖŞKÜ MAH MELEKOĞULLARI DÜĞÜN SALONU ÜSTÜ ESENLİK MARKET KARŞISI",
+   "phone": "04222215034",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Paşahan Eczanesi",
+   "address": "Malatya büyükşehir belediyesi yanı, sümer camii altı geçici ticaret alanı no.E 1-1",
+   "phone": "04223235317",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Trend Park Eczanesi",
+   "address": "FAHRİ KAYAHAN NİKAH SARAYI GURMEHAN BALTA BURGER YANI",
+   "phone": "05377016634",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Battalgazi",
+   "name": "Atalan Eczanesi",
+   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. NO 15/A ESKİMALATYA SEMT POLK. KARŞISI BATTALGAZİ/MALATYA",
+   "phone": "05343370444",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.4267751,
+   "lng": 38.3668196
+  }
+ ],
+ "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
 }

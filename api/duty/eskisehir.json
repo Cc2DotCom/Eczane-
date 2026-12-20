@@ -2,9 +2,185 @@
  "city": "Eskişehir",
  "code": 26,
  "dutyDay": "2026-12-20",
- "updatedAt": "2026-12-20T13:13:41.961Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-20T14:21:00.286Z",
+ "source": "Eskişehir Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Odunpazari",
+   "name": "Nefes Eczanesi",
+   "address": "VADİŞEHİR MAH. ÖZLEM CAD. NO:12 MAMUCA YOLU (HOBİ BAHÇELERİ KAVŞAĞI) VADİŞEHİR SAĞLIK OCAĞI YANI",
+   "phone": "05010016226",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.741526,
+   "lng": 30.554073
+  },
+  {
+   "district": "Odunpazari",
+   "name": "Umut Eczanesi",
+   "address": "ARİFİYE MAH. KIBRIS SEHİTLERİ CAD. NO:35/2 ESKİŞEHİR VALİLİK YAN CADDESİ , ODUNPAZARI EMNİYET AMİRLİĞİ KARŞISI",
+   "phone": "02222337977",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.77017,
+   "lng": 30.518137
+  },
+  {
+   "district": "Odunpazari",
+   "name": "Sila Eczanesi",
+   "address": "EMEK MAH.FAZILA SOK.53/A EMEK SAĞLIK OCAĞI KARŞISI",
+   "phone": "02222375077",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.749596,
+   "lng": 30.573488
+  },
+  {
+   "district": "Odunpazari",
+   "name": "Üniversite Eczanesi",
+   "address": "BÜYÜKDERE MAH. PROF. DR. NABİ AVCI BUL. NO:33/C ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ TIP FAKÜLTESİ KARŞISI",
+   "phone": "02222394646",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.75314,
+   "lng": 30.494106
+  },
+  {
+   "district": "Odunpazari",
+   "name": "İrem Eczanesi",
+   "address": "İSTİKLAL MAH. ŞAİR FUZULİ CAD. 72/C",
+   "phone": "02222349249",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.773954,
+   "lng": 30.513689
+  },
+  {
+   "district": "Tepebaşı",
+   "name": "Seylap Eczanesi",
+   "address": "YENİBAĞLAR MAH. SEYLAP CAD. NO:15/C ESKİ AYTAÇ CADDESİ ÇÖMLEK YEMEK YANI",
+   "phone": "02222320000",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.787309,
+   "lng": 30.510306
+  },
+  {
+   "district": "Tepebaşı",
+   "name": "Zeytin Eczanesi",
+   "address": "ÇAMLICA MAH. GÜNDÜZ ÖKÇÜN CAD. NO: 89/B",
+   "phone": "02223402008",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.785896,
+   "lng": 30.455904
+  },
+  {
+   "district": "Tepebaşı",
+   "name": "Limon Eczanesi",
+   "address": "FEVZİÇAKMAK MAH. KENAN SOK. NO:105/A Gürlife Hastanesi Yakını",
+   "phone": "02224000707",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.793763,
+   "lng": 30.54668
+  },
+  {
+   "district": "Tepebaşı",
+   "name": "Kabasakal Eczanesi",
+   "address": "ULUÖNDER MAH. SALİH BOZOK CAD. NO:7/A Tepebaşı SSK Hastanesi Sırası",
+   "phone": "02223303873",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.788992,
+   "lng": 30.489841
+  },
+  {
+   "district": "Alpu",
+   "name": "Alpu Eczanesi",
+   "address": "FATİH MAH. DURAK SOK. NO:26/A",
+   "phone": "02225113342",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.773135,
+   "lng": 30.967621
+  },
+  {
+   "district": "Beylikova",
+   "name": "Derman Eczanesi",
+   "address": "YENI MAH.INÖNÜ CAD. NO:69/C",
+   "phone": "02225313032",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.689915,
+   "lng": 31.205548
+  },
+  {
+   "district": "Çifteler",
+   "name": "Saraç Eczanesi",
+   "address": "ADALAR MAH. 1. HALIÇI SOK.35/A ÇIFTELER",
+   "phone": "02225422136",
+   "dutyStart": "2026-12-20T09:00:00+03:00",
+   "dutyEnd": "2026-12-21T09:00:00+03:00",
+   "approved": true,
+   "lat": 39.375457,
+   "lng": 31.038238
+  },
+  {
+   "district": "Mahmudiye",
+   "name": "Mahmudiye Eczanesi",
+   "address": "IŞIKLAR MAH.ESKİŞEHİR CAD.NO:56/A MAHMUDİYE İLÇESİ/ESKİŞEHİR",
+   "phone": "02226112226",
+   "dutyStart": "2026-12-20T09:00:00+03:00",
+   "dutyEnd": "2026-12-21T09:00:00+03:00",
+   "approved": true,
+   "lat": 39.49468,
+   "lng": 30.98627
+  },
+  {
+   "district": "Mihalıcçık",
+   "name": "Yeni Eczanesi",
+   "address": "MEDRESE MAH. CUMHURIYET MEYDANI NO:27",
+   "phone": "02226312502",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.86643,
+   "lng": 31.495924
+  },
+  {
+   "district": "Seyitgazi",
+   "name": "Can Eczanesi",
+   "address": "YUNUS MAH. KAZIM SAKARYA CAD. NO:15/C",
+   "phone": "02226712001",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.445704,
+   "lng": 30.696069
+  },
+  {
+   "district": "Sivrihisar",
+   "name": "Merkez Eczanesi",
+   "address": "CAMIKEBIR MAH.PROF DR.NACİ AVCI CAD.NO:35/A",
+   "phone": "02227114224",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.450253,
+   "lng": 31.53839
+  }
+ ],
+ "sourceUrl": "https://www.eskisehireo.org.tr/eskisehir-nobetci-eczaneler"
 }
