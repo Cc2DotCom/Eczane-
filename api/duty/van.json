@@ -1,53 +1,53 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-19",
- "updatedAt": "2026-12-19T11:58:03.710Z",
+ "dutyDay": "2026-12-20",
+ "updatedAt": "2026-12-20T12:03:16.951Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Defne Eczanesi",
-   "address": "Vanyolu Mah. Kara Yusuf Bey Bulvarı Dış Kapı No:140B",
-   "phone": "0541 792 8497",
-   "dutyStart": "2026-12-19T13:00:00+03:00",
-   "dutyEnd": "2026-12-20T10:00:00+03:00",
+   "name": "Çağlar Eczanesi",
+   "address": "Vanyolu Mah. Karayusuf Bey Bulvarı No:99E",
+   "phone": "0544 938 5259",
+   "dutyStart": "2026-12-20T10:00:00+03:00",
+   "dutyEnd": "2026-12-21T10:00:00+03:00",
    "approved": true,
-   "lat": 39.027008,
-   "lng": 43.364048
+   "lat": 39.023754,
+   "lng": 43.370758
   },
   {
    "district": "Erciş",
-   "name": "Elif Eczanesi",
-   "address": "Kışla Mahallesi 777. Pancarlar Bölge Şefliği Kışla Bulvarı Sokak Dış Kapı No:2C",
-   "phone": "0534 425 1633",
-   "dutyStart": "2026-12-19T13:00:00+03:00",
-   "dutyEnd": "2026-12-20T10:00:00+03:00",
+   "name": "Tekbir Eczanesi",
+   "address": "Van Yolu Mah. Kara Yusuf Bey Bulvarı Dış Kapı No:105A",
+   "phone": "0507 164 4676",
+   "dutyStart": "2026-12-20T10:00:00+03:00",
+   "dutyEnd": "2026-12-21T10:00:00+03:00",
    "approved": true,
-   "lat": 39.026123,
-   "lng": 43.349667
+   "lat": 39.023926,
+   "lng": 43.370445
   },
   {
    "district": "Gürpınar",
-   "name": "Gürpınar Eczanesi",
-   "address": "Akpınar Mahallesi Milli Egemenlik Caddesi No:7A",
-   "phone": "0542 489 7536",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Koç Eczanesi",
+   "address": "Cumhuriyet Mah. Konak Sok. No:6",
+   "phone": "0530 941 6293",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 38.325523,
-   "lng": 43.408688
+   "lat": 38.323612,
+   "lng": 43.408501
   },
   {
    "district": "Muradiye",
-   "name": "Doğa Eczanesi",
-   "address": "Yenişehir Mahallesi Hastane Caddesi Dış Kapı No:37",
-   "phone": "0532 477 4998",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Yuva Eczanesi",
+   "address": "Yenişehir Mah. 117. Sok. 7-9A",
+   "phone": "0536 784 2330",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T17:00:00+03:00",
    "approved": true,
-   "lat": 38.989407,
-   "lng": 43.760136
+   "lat": 38.989006,
+   "lng": 43.760014
   }
  ]
 }

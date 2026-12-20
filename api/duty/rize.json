@@ -1,97 +1,75 @@
 {
  "city": "Rize",
  "code": 53,
- "dutyDay": "2026-12-19",
- "updatedAt": "2026-12-19T11:55:45.426Z",
+ "dutyDay": "2026-12-20",
+ "updatedAt": "2026-12-20T12:01:14.629Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Ardeşen",
-   "name": "Yücel Eczanesi",
-   "address": "Merkez Mahallesi Atatürk Caddesi No:104/B",
-   "phone": "0464 715 2459",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Bizim Eczanesi",
+   "address": "FATİH MAHALLESİ LÜTFÜ ALEMDAR CADDESİ NO:28B",
+   "phone": "0464 715 6422",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 41.193157,
-   "lng": 40.994724
+   "lat": 41.193218,
+   "lng": 40.982357
   },
   {
    "district": "Çayeli",
-   "name": "Çomoğlu Eczanesi",
-   "address": "YENİPAZAR MAHALLESİ İSHAKOĞLU CADDESİ NO:12/A",
-   "phone": "0464 532 1409",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Öztürk Eczanesi",
+   "address": "YENİ PAZAR MAH. CUMHURİYET CAD. MEHMET AKİF MEYDANI NO:3/A",
+   "phone": "0464 532 3845",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 41.090015,
-   "lng": 40.725895
+   "lat": 41.088081,
+   "lng": 40.72419
   },
   {
    "district": "Fındıklı",
    "name": "Halk Eczanesi",
    "address": "MERKEZ MAHALLESİ 2.CADDE NO:72",
    "phone": "0464 511 3151",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
    "lat": 41.271988,
    "lng": 41.141762
   },
   {
    "district": "Merkez",
-   "name": "Anadolu Eczanesi",
-   "address": "EMİNETTİN MAHALLESİ ATATÜRK CADDESİ NO:290/A",
-   "phone": "0464 217 3872",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Gülbahar Eczanesi",
+   "address": "GÜLBAHAR MAHALLESİ ŞEHİT OKTAY TÜRÜT SOKAK 9/B",
+   "phone": "0464 253 0717",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 41.027805,
-   "lng": 40.513988
+   "lat": 41.02536,
+   "lng": 40.541603
   },
   {
    "district": "Merkez",
-   "name": "Hayat Eczanesi",
-   "address": "İslampaşa Mahallesi 2 No'lu Şehitler Caddesi No:41J",
-   "phone": "0464 214 4165",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Onur Eczanesi",
+   "address": "ÇARŞI MAHALLESİ ATATÜRK CADDESİ NO: 370/A",
+   "phone": "0464 214 7008",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 41.039001,
-   "lng": 40.573242
-  },
-  {
-   "district": "Merkez",
-   "name": "Küçükvar Eczanesi",
-   "address": "ÇARŞI MAHALLESİ İBRAHİM KARAOĞLANOĞLU CADDESİ NO: 4/B",
-   "phone": "0464 213 1919",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-19T18:00:00+03:00",
-   "approved": true,
-   "lat": 41.026413,
-   "lng": 40.51775
-  },
-  {
-   "district": "Merkez",
-   "name": "Topçu Eczanesi",
-   "address": "PİRİ ÇELEBİ MAHALLESİ ATATÜRK CADDESİ NO:340/A",
-   "phone": "0464 214 7811",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-19T18:00:00+03:00",
-   "approved": true,
-   "lat": 41.025429,
-   "lng": 40.51572
+   "lat": 41.0247,
+   "lng": 40.518272
   },
   {
    "district": "Pazar",
-   "name": "Yaşa Eczanesi",
-   "address": "Pazar Mahallesi Prof.Dr. Mehmet HABERAL Caddesi No: 26",
-   "phone": "0464 612 1333",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Karadeniz Eczanesi",
+   "address": "PAZAR MAHALLESİ ATATÜRK CADDESİ NO:2",
+   "phone": "0464 612 5331",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 41.180775,
-   "lng": 40.886787
+   "lat": 41.180275,
+   "lng": 40.887234
   }
  ]
 }

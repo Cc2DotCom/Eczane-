@@ -1,86 +1,75 @@
 {
  "city": "Kırıkkale",
  "code": 71,
- "dutyDay": "2026-12-19",
- "updatedAt": "2026-12-19T11:56:24.829Z",
+ "dutyDay": "2026-12-20",
+ "updatedAt": "2026-12-20T12:01:51.497Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Balışeyh",
-   "name": "Feyza Eczanesi",
-   "address": "YENİ MAH. SAMSUN CAD. NO:21/A BALIŞEYH/KIRIKKALE",
-   "phone": "0536 292 6648",
-   "dutyStart": "2026-12-19T18:30:00+03:00",
-   "dutyEnd": "2026-12-20T08:30:00+03:00",
+   "name": "Balışeyh Eczanesi",
+   "address": "Yeni Mah. 43. Sok. No:14/B Balışeyh/KIRIKKALE",
+   "phone": "0541 953 2755",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
    "approved": true,
-   "lat": 39.909851,
-   "lng": 33.717113
+   "lat": 39.916218,
+   "lng": 33.715801
   },
   {
    "district": "Delice",
    "name": "Cennet Eczanesi",
    "address": "CUMHURİYET MAH.ANKARA CAD.NO:34/A DELİCE/KIRIKKALE",
    "phone": "0318 618 5433",
-   "dutyStart": "2026-12-19T08:30:00+03:00",
-   "dutyEnd": "2026-12-19T22:00:00+03:00",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
    "approved": true,
    "lat": 39.943676,
    "lng": 34.032204
   },
   {
    "district": "Karakeçili",
-   "name": "Metin Eczanesi",
-   "address": "KURTULUŞ MAH.İNÖNÜ CAD. NO:1/C KARAKEÇİLİ/KIRIKKALE",
-   "phone": "0318 474 3033",
-   "dutyStart": "2026-12-19T18:30:00+03:00",
-   "dutyEnd": "2026-12-20T08:30:00+03:00",
+   "name": "Karakeçili Eczanesi",
+   "address": "Fatih Sultan Mehmet Mahallesi Hürriyet Caddesi No:4/A Karakeçili / Kırıkkale",
+   "phone": "0505 681 7381",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
    "approved": true,
-   "lat": 39.59354,
-   "lng": 33.378311
+   "lat": 39.593029,
+   "lng": 33.378559
   },
   {
    "district": "Keskin",
-   "name": "Rana Eczanesi",
-   "address": "BOZKURT MAH.MERT SOK:NO:36 KESKİN/KIRIKKALE",
-   "phone": "3 185 153 257_",
-   "dutyStart": "2026-12-19T08:30:00+03:00",
-   "dutyEnd": "2026-12-20T08:30:00+03:00",
+   "name": "Keskin Merkez Eczanesi",
+   "address": "YENİCE MAH. PROF. DR. BEŞİR ATALAY CADDESİ NO.18/A KESKİN/KIRIKKALE",
+   "phone": "0533 425 0405",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
    "approved": true,
-   "lat": 39.67366,
-   "lng": 33.615814
+   "lat": 39.673607,
+   "lng": 33.615318
   },
   {
    "district": "Merkez",
-   "name": "Kübra Eczanesi",
-   "address": "Yaylacık Mahallesi 367 Sokak No:1/B",
-   "phone": "0553 924 8622",
-   "dutyStart": "2026-12-19T08:30:00+03:00",
-   "dutyEnd": "2026-12-20T08:30:00+03:00",
+   "name": "Şeyma Eczanesi",
+   "address": "YAYLACIK MAH. 367.SOK. NO:1/A KIRIKKALE",
+   "phone": "0318 224 0346",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
    "approved": true,
-   "lat": 39.842789,
-   "lng": 33.498096
-  },
-  {
-   "district": "Merkez",
-   "name": "Saltik Eczanesi",
-   "address": "YENİDOĞAN MAH.611 SOK. NO:2/E MERKEZ/KIRIKKALE",
-   "phone": "3 182 250 697_",
-   "dutyStart": "2026-12-19T08:30:00+03:00",
-   "dutyEnd": "2026-12-20T08:30:00+03:00",
-   "approved": true,
-   "lat": 39.842991,
-   "lng": 33.505947
+   "lat": 39.842731,
+   "lng": 33.498112
   },
   {
    "district": "Yahşihan",
-   "name": "Mehmet Eczanesi",
-   "address": "YENİŞEHİR MAH. DEVLET BAHÇELİ CAD.NO:10/B YAHŞİHAN/KIRIKKALE",
-   "phone": "0318 310 1141",
-   "dutyStart": "2026-12-19T08:30:00+03:00",
-   "dutyEnd": "2026-12-20T08:30:00+03:00",
+   "name": "Altan Eczanesi",
+   "address": "YENİŞEHİR MAH.İBN-İ SİNA CAD. NO:1/5 YAHŞİHAN/KIRIKKALE",
+   "phone": "0318 310 0123",
+   "dutyStart": "2026-12-20T08:30:00+03:00",
+   "dutyEnd": "2026-12-21T08:30:00+03:00",
    "approved": true,
-   "lat": 39.869732,
-   "lng": 33.4557
+   "lat": 39.870255,
+   "lng": 33.453411
   }
  ]
 }

@@ -1,26 +1,15 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-19",
- "updatedAt": "2026-12-19T19:52:45.089Z",
+ "dutyDay": "2026-12-20",
+ "updatedAt": "2026-12-20T12:00:52.973Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Bilim Eczanesi",
-   "address": "FIRAT MAH. İNDERESİ CAD. MAVERA SOK. NO:5 AYTAÇPAŞA AİLE SAĞLIĞI MERKEZİ KARŞISI",
-   "phone": "05512122444",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3434212,
-   "lng": 38.3355327
-  },
-  {
-   "district": "Merkez",
-   "name": "Göztepe Eczanesi",
-   "address": "Başharık - Miraç Cami Civarı - Simge Avm44 Karşısı - Toki Konutları F1 Blok",
-   "phone": "04223118004",
+   "name": "Barış Eczanesi",
+   "address": "KÜÇÜK HÜSEYİN BEY MAH .ATATÜRK EVİ YANI SİVAS CAD.CUMHURİYET MEYDANI KONTEYNER ÇARŞI NO:42",
+   "phone": "05326157997",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -29,20 +18,31 @@
   },
   {
    "district": "Merkez",
-   "name": "Yiğit Eczanesi",
-   "address": "İNÖNÜ MAH. İSTASYON CD. KÖMÜRTEVZİ YOLU ESENLİK MARKET KARŞISI",
-   "phone": "05435370444",
+   "name": "Gülbahar Eczanesi",
+   "address": "PAŞAKÖŞKÜ MAH MELEKOĞULLARI DÜĞÜN SALONU ÜSTÜ ESENLİK MARKET KARŞISI",
+   "phone": "04222215034",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3515196,
-   "lng": 38.2839432
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Merkez",
-   "name": "Sahra Eczanesi",
-   "address": "BOSTANBAŞI MAH BARGUZU CAD. BARGUZU PİDE FIRINI YANI SAKLIBAHÇE SİT. YANI",
-   "phone": "04223217420",
+   "name": "Paşahan Eczanesi",
+   "address": "Malatya büyükşehir belediyesi yanı, sümer camii altı geçici ticaret alanı no.E 1-1",
+   "phone": "04223235317",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Trend Park Eczanesi",
+   "address": "FAHRİ KAYAHAN NİKAH SARAYI GURMEHAN BALTA BURGER YANI",
+   "phone": "05377016634",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -51,14 +51,14 @@
   },
   {
    "district": "Battalgazi",
-   "name": "Ari Eczanesi",
-   "address": "Alacakapı Mahallesi Kırkgöz Caddesi Eskimalatya semt polikliniği Karşısı",
-   "phone": "05346863703",
+   "name": "Atalan Eczanesi",
+   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. NO 15/A ESKİMALATYA SEMT POLK. KARŞISI BATTALGAZİ/MALATYA",
+   "phone": "05343370444",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4251199,
-   "lng": 38.3668399
+   "lat": 38.4267751,
+   "lng": 38.3668196
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"

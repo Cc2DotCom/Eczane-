@@ -1,8 +1,8 @@
 {
  "city": "Amasya",
  "code": 5,
- "dutyDay": "2026-12-19",
- "updatedAt": "2026-12-19T11:53:33.503Z",
+ "dutyDay": "2026-12-20",
+ "updatedAt": "2026-12-20T11:58:40.387Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,88 +10,88 @@
    "name": "Evren Eczanesi",
    "address": "YENİ MAH. YOZGAT CAD. NO:67/A",
    "phone": "0358 615 2525",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
    "lat": 40.391914,
    "lng": 35.521545
   },
   {
    "district": "Gümüşhacıköy",
-   "name": "Merkez Eczanesi",
-   "address": "HACIYAHYA MAH. CUMHURİYET MEYDANI NO:2/S",
-   "phone": "0358 717 6252",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Mutlu Eczanesi",
+   "address": "HACIYAHYA MAH. CUMHURİYET CAD. NO:121/A",
+   "phone": "0358 717 6161",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 40.873718,
-   "lng": 35.215275
+   "lat": 40.879902,
+   "lng": 35.203384
   },
   {
    "district": "Hamamözü",
    "name": "Ömür Eczanesi",
    "address": "ARTUKBEY MAH. ÇORUM CAD. NO:9/1",
    "phone": "0358 787 6202",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
    "lat": 40.781593,
    "lng": 35.022079
   },
   {
    "district": "Merkez",
-   "name": "Gönül Eczanesi",
-   "address": "HACILARMEYDANI MAH. HOCA AHMET YESEVİ CAD. SAFA APT. NO:20/A",
-   "phone": "0358 212 5550",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Merve Eczanesi",
+   "address": "Şeyhcui Mah. Macit Zeren Cad. 33-A",
+   "phone": "0358 252 3333",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 40.649788,
-   "lng": 35.812916
+   "lat": 40.658401,
+   "lng": 35.80621
   },
   {
    "district": "Merkez",
-   "name": "İlkay Eczanesi",
-   "address": "HACI İLYAS MAH. ÖĞ.ESRA ÇITAK SOK. ESER APT. NO:7/B",
-   "phone": "0358 212 7390",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Uğur Eczanesi",
+   "address": "BEYAZITPAŞA MAH. SAKMAN SOK. NO:3/A",
+   "phone": "0543 604 6787",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 40.650837,
-   "lng": 35.823723
+   "lat": 40.65797,
+   "lng": 35.838112
   },
   {
    "district": "Merzifon",
-   "name": "Eczane Merve Eczanesi",
-   "address": "BAHÇELİEVLER MAHALLESİ İBN-İ SİNA SOKAK NO:7/B1",
-   "phone": "0358 513 2021",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Berrin Eczanesi",
+   "address": "Bahçelievler Mahallesi Aydınlar Sokak No:37/7",
+   "phone": "0358 514 8252",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 40.867859,
-   "lng": 35.438416
+   "lat": 40.87289,
+   "lng": 35.445602
   },
   {
    "district": "Suluova",
-   "name": "Tonkuş Eczanesi",
-   "address": "YENİ MAHALLE ATATÜRK BULVARI NO:82/Z01",
-   "phone": "0358 417 0418",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Mutlu Eczanesi",
+   "address": "PAZAR MAHALLESİ ATATÜRK BULVARI NO:324A",
+   "phone": "0358 417 8521",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 40.82032,
-   "lng": 35.657993
+   "lat": 40.836712,
+   "lng": 35.644512
   },
   {
    "district": "Taşova",
-   "name": "Taşova Eczanesi",
-   "address": "YEŞİLIRMAK MAH. ÇAĞPAR CAD. NO:22",
-   "phone": "0358 312 1252",
-   "dutyStart": "2026-12-19T08:00:00+03:00",
-   "dutyEnd": "2026-12-20T08:00:00+03:00",
+   "name": "Tiryakioğlu Eczanesi",
+   "address": "YEŞİLIRMAK MAH. ÇAĞPAR CAD. NO:11",
+   "phone": "0358 312 1855",
+   "dutyStart": "2026-12-20T08:00:00+03:00",
+   "dutyEnd": "2026-12-21T08:00:00+03:00",
    "approved": true,
-   "lat": 40.759998,
-   "lng": 36.322929
+   "lat": 40.760387,
+   "lng": 36.32288
   }
  ]
 }
