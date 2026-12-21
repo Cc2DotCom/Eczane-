@@ -1,31 +1,20 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-20",
- "updatedAt": "2026-12-20T20:08:48.107Z",
+ "dutyDay": "2026-12-21",
+ "updatedAt": "2026-12-21T14:59:22.249Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Güven Eczanesi",
-   "address": "CUMHURİYET CAD. NO:20 (KİLİS KADI CAMİİ YANİ)",
-   "phone": "03488132773",
+   "name": "Peri Eczanesi",
+   "address": "Mehmet Sanlı Mahallesi Erdoğan Bayraktar Caddesi Vadi Rezidans No.3/B.C",
+   "phone": "03488020022",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Tutoglu Eczanesi",
-   "address": "KARAALI MAHALLESI TÜRBEDAR SOKAK NO 6/A (AKCURUN CİVARI)",
-   "phone": "03488132081",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
+   "lat": 36.7316983,
+   "lng": 37.0970959
   }
  ],
  "sourceUrl": "https://www.gaziantepeo.org.tr/nobetci-eczaneler"

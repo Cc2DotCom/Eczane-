@@ -1,75 +1,64 @@
 {
  "city": "Rize",
  "code": 53,
- "dutyDay": "2026-12-20",
- "updatedAt": "2026-12-20T12:01:14.629Z",
+ "dutyDay": "2026-12-21",
+ "updatedAt": "2026-12-21T14:58:30.331Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Ardeşen",
-   "name": "Bizim Eczanesi",
-   "address": "FATİH MAHALLESİ LÜTFÜ ALEMDAR CADDESİ NO:28B",
-   "phone": "0464 715 6422",
-   "dutyStart": "2026-12-20T08:00:00+03:00",
-   "dutyEnd": "2026-12-21T08:00:00+03:00",
+   "name": "Deva Eczanesi",
+   "address": "FATİH MAHALLESİ LÜTFÜ ALEMDAR CADDESİ NO:26A",
+   "phone": "0464 715 6846",
+   "dutyStart": "2026-12-21T17:30:00+03:00",
+   "dutyEnd": "2026-12-22T08:00:00+03:00",
    "approved": true,
-   "lat": 41.193218,
-   "lng": 40.982357
-  },
-  {
-   "district": "Çayeli",
-   "name": "Öztürk Eczanesi",
-   "address": "YENİ PAZAR MAH. CUMHURİYET CAD. MEHMET AKİF MEYDANI NO:3/A",
-   "phone": "0464 532 3845",
-   "dutyStart": "2026-12-20T08:00:00+03:00",
-   "dutyEnd": "2026-12-21T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.088081,
-   "lng": 40.72419
+   "lat": 41.192905,
+   "lng": 40.982197
   },
   {
    "district": "Fındıklı",
-   "name": "Halk Eczanesi",
-   "address": "MERKEZ MAHALLESİ 2.CADDE NO:72",
-   "phone": "0464 511 3151",
-   "dutyStart": "2026-12-20T08:00:00+03:00",
-   "dutyEnd": "2026-12-21T08:00:00+03:00",
+   "name": "Deniz Eczanesi",
+   "address": "SAHİL MAHALLESİ 34. CADDE NO:162A",
+   "phone": "0464 511 5305",
+   "dutyStart": "2026-12-21T18:00:00+03:00",
+   "dutyEnd": "2026-12-22T08:00:00+03:00",
    "approved": true,
-   "lat": 41.271988,
-   "lng": 41.141762
+   "lat": 41.267143,
+   "lng": 41.136467
   },
   {
    "district": "Merkez",
-   "name": "Gülbahar Eczanesi",
-   "address": "GÜLBAHAR MAHALLESİ ŞEHİT OKTAY TÜRÜT SOKAK 9/B",
-   "phone": "0464 253 0717",
-   "dutyStart": "2026-12-20T08:00:00+03:00",
-   "dutyEnd": "2026-12-21T08:00:00+03:00",
+   "name": "Haşimoğlu Eczanesi",
+   "address": "İSLAMPAŞA MAHALLESİ ŞEHİTLER CADDESİ TOPÇU APARTMANI NO:16 RİZE",
+   "phone": "0464 217 4860",
+   "dutyStart": "2026-12-21T18:00:00+03:00",
+   "dutyEnd": "2026-12-22T08:00:00+03:00",
    "approved": true,
-   "lat": 41.02536,
-   "lng": 40.541603
+   "lat": 41.038635,
+   "lng": 40.573135
   },
   {
    "district": "Merkez",
-   "name": "Onur Eczanesi",
-   "address": "ÇARŞI MAHALLESİ ATATÜRK CADDESİ NO: 370/A",
-   "phone": "0464 214 7008",
-   "dutyStart": "2026-12-20T08:00:00+03:00",
-   "dutyEnd": "2026-12-21T08:00:00+03:00",
+   "name": "Yaşam Eczanesi",
+   "address": "KALE MAHALLESİ ATATÜRK CADDESİ NO:302/A",
+   "phone": "0464 217 3151",
+   "dutyStart": "2026-12-21T18:00:00+03:00",
+   "dutyEnd": "2026-12-22T08:00:00+03:00",
    "approved": true,
-   "lat": 41.0247,
-   "lng": 40.518272
+   "lat": 41.027176,
+   "lng": 40.514149
   },
   {
    "district": "Pazar",
-   "name": "Karadeniz Eczanesi",
-   "address": "PAZAR MAHALLESİ ATATÜRK CADDESİ NO:2",
-   "phone": "0464 612 5331",
-   "dutyStart": "2026-12-20T08:00:00+03:00",
-   "dutyEnd": "2026-12-21T08:00:00+03:00",
+   "name": "Ardeşen Eczanesi",
+   "address": "HAMİDİYE KÖYÜ KAÇKAR SOKAK(KAÇKAR DEVLET HASTANESİ KARŞISI)NO:36/A PAZAR/RİZE",
+   "phone": "0464 623 5398",
+   "dutyStart": "2026-12-21T17:00:00+03:00",
+   "dutyEnd": "2026-12-22T08:00:00+03:00",
    "approved": true,
-   "lat": 41.180275,
-   "lng": 40.887234
+   "lat": 41.179115,
+   "lng": 40.944016
   }
  ]
 }
