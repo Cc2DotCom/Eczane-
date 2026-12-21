@@ -2,64 +2,9 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-21",
- "updatedAt": "2026-12-21T16:08:43.747Z",
- "source": "Malatya Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Samet Eczanesi",
-   "address": "CEVHERİZADE MAH. ÖZDEN SOK. AİLE VE SOSYAL HİZM. İL MÜD. KARŞISI NO:40/A",
-   "phone": "04223234404",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Derman Eczanesi",
-   "address": "SİVAS CAD. ZAFER BENZİNLİK YANI NO:40 BATTALGAZİ",
-   "phone": "05545334420",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3523036,
-   "lng": 38.3278437
-  },
-  {
-   "district": "Merkez",
-   "name": "Özalper Eczanesi",
-   "address": "ÖZALPER MAH. ÖZALPER SEMT KONAĞI KARŞISI, RABİA PARKI VE GELGÖR AVM AŞAĞISI",
-   "phone": "04222110202",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3362305,
-   "lng": 38.2851244
-  },
-  {
-   "district": "Merkez",
-   "name": "Dost Eczanesi",
-   "address": "Şeyh Bayram Mah.Abacı Sok.No:3/B(Şeyhbayram mahalle muhtarlık yanı)",
-   "phone": "05016119044",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Battalgazi",
-   "name": "Aksu Eczanesi",
-   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. 15/B ESKİMALATYA SEMT POLİKLİNİĞİ KARŞISI",
-   "phone": "05064433444",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.4265267,
-   "lng": 38.3666997
-  }
- ],
- "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
+ "updatedAt": "2026-12-21T16:50:01.618Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }
