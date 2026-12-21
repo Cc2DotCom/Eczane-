@@ -2,9 +2,64 @@
  "city": "Muş",
  "code": 49,
  "dutyDay": "2026-12-21",
- "updatedAt": "2026-12-21T21:42:45.169Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-21T23:04:51.882Z",
+ "source": "Batman Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Yeni Hastane Eczanesi",
+   "address": "DEVLET HASTANESİ KARŞISI",
+   "phone": "04362124144",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.744398,
+   "lng": 41.517814
+  },
+  {
+   "district": "Bulanık",
+   "name": "Güneş Eczanesi",
+   "address": "ZAFER MAH.HASTANE CAD. NO:4/A MUŞ/BULANIK MUS/BULANIK",
+   "phone": "04363323108",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 39.094842,
+   "lng": 42.274156
+  },
+  {
+   "district": "Hasköy",
+   "name": "İstanbul Eczanesi",
+   "address": "YENİ HASKÖY DEVLET HASTANESİ KARŞISI, ALPARSLAN ORTAOKULU YANINDA",
+   "phone": "04364113400",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.683305,
+   "lng": 41.692534
+  },
+  {
+   "district": "Korkut",
+   "name": "Korkut Eczanesi",
+   "address": "BAHÇELİEVLER MAH.İKİNCİ CAD.NO:11/C",
+   "phone": "04366116026",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.738225,
+   "lng": 41.782945
+  },
+  {
+   "district": "Varto",
+   "name": "Nergiz Eczanesi",
+   "address": "VARTO DEVLET HASTANESİ İLERİSİ TOKİ KARŞISI",
+   "phone": "05378546356",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 39.159528,
+   "lng": 41.449514
+  }
+ ],
+ "sourceUrl": "https://www.batmaneczaciodasi.org.tr/nobetci-eczaneler"
 }
