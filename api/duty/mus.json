@@ -2,9 +2,64 @@
  "city": "Muş",
  "code": 49,
  "dutyDay": "2026-12-22",
- "updatedAt": "2026-12-22T19:57:12.326Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-22T21:30:56.976Z",
+ "source": "Batman Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Melek Eczanesi",
+   "address": "DEVLET HASTANESİ KARŞISI",
+   "phone": "04362161033",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.744347,
+   "lng": 41.517798
+  },
+  {
+   "district": "Bulanık",
+   "name": "Sağlık Eczanesi",
+   "address": "KÜLTÜR MAH. ESKİ ACİL YOLU",
+   "phone": "04363112252",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 39.094837,
+   "lng": 42.274213
+  },
+  {
+   "district": "Hasköy",
+   "name": "Şifa Eczanesi",
+   "address": "SUNAY MAHALLESİ GAZİ CADDESİ NO:1/A",
+   "phone": "04364112425",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.683646,
+   "lng": 41.689746
+  },
+  {
+   "district": "Malazgirt",
+   "name": "Derman Eczanesi",
+   "address": "SALTUKGAZİ MAH.HÜKÜMET KONAĞICAD.NO:1/F",
+   "phone": "04365114540",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 39.14657,
+   "lng": 42.541759
+  },
+  {
+   "district": "Varto",
+   "name": "Bizim Eczanesi",
+   "address": "GÜMGÜM MAH. MUŞ CAD. NO:101/2",
+   "phone": "04367112130",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 39.167877,
+   "lng": 41.455363
+  }
+ ],
+ "sourceUrl": "https://www.batmaneczaciodasi.org.tr/nobetci-eczaneler"
 }

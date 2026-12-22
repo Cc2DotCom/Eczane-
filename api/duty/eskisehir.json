@@ -2,9 +2,141 @@
  "city": "Eskişehir",
  "code": 26,
  "dutyDay": "2026-12-22",
- "updatedAt": "2026-12-22T19:56:38.400Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-22T21:30:43.547Z",
+ "source": "Eskişehir Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Odunpazari",
+   "name": "Göral Eczanesi",
+   "address": "71 EVLER MAH. DEDEOĞLU SOK. NO:16/B Şehir Hastanesi Arka Tarafı",
+   "phone": "02225036149",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.745147,
+   "lng": 30.59306
+  },
+  {
+   "district": "Odunpazari",
+   "name": "Vezir Eczanesi",
+   "address": "ERENKÖY MAH. SEVİNÇ CAD. NO:45/A",
+   "phone": "02224000121",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.760208,
+   "lng": 30.549456
+  },
+  {
+   "district": "Odunpazari",
+   "name": "Ezgi Eczanesi",
+   "address": "GÜLTEPE MAH. HALK CAD. NO:111/B Cem Evi karşısı",
+   "phone": "02222393388",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.752866,
+   "lng": 30.507955
+  },
+  {
+   "district": "Odunpazari",
+   "name": "Betülay Eczanesi",
+   "address": "İSTİKLAL MAH. DEMİRCİLER SOK. NO:10/B İL HALK KÜTÜPHANE ARKASI, DOYURAN KAHVALTI SALONU ÇAPRAZI",
+   "phone": "02224094626",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.771749,
+   "lng": 30.515762
+  },
+  {
+   "district": "Tepebaşı",
+   "name": "Toprak Eczanesi",
+   "address": "ÇAMLICA MAH. GÜLŞEN SOK. NO:9/A",
+   "phone": "02223405520",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.777953,
+   "lng": 30.456071
+  },
+  {
+   "district": "Tepebaşı",
+   "name": "Uluönder Eczanesi",
+   "address": "ULUÖNDER MAH. SULTAN SOK. NO:2/A",
+   "phone": "02223352614",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.789176,
+   "lng": 30.484526
+  },
+  {
+   "district": "Tepebaşı",
+   "name": "Sıhhiye Eczanesi",
+   "address": "TUNALI MAH. GAFFAR OKAN CAD. NO:3/A Sıhhiye Kavşağı Kanal 26 ve Ziraat Bankası Şubesi Yanı Sırası, Tunalı Parkı Karşısı",
+   "phone": "02222050012",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.788278,
+   "lng": 30.519523
+  },
+  {
+   "district": "Alpu",
+   "name": "Alpu Eczanesi",
+   "address": "FATİH MAH. DURAK SOK. NO:26/A",
+   "phone": "02225113342",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.773135,
+   "lng": 30.967621
+  },
+  {
+   "district": "Beylikova",
+   "name": "Beylikova Eczanesi",
+   "address": "YENI MH.INÖNÜ CD.NO:75/7 YENİ MAHALLE İNÖNÜ CADDESİ NO: 75/G",
+   "phone": "02225313258",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.690636,
+   "lng": 31.205262
+  },
+  {
+   "district": "Çifteler",
+   "name": "Demircan Eczanesi",
+   "address": "ADLAR MH.GIRNE CD.NO:9",
+   "phone": "02225422244",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T09:00:00+03:00",
+   "approved": true,
+   "lat": 39.375891,
+   "lng": 31.03802
+  },
+  {
+   "district": "Seyitgazi",
+   "name": "Can Eczanesi",
+   "address": "YUNUS MAH. KAZIM SAKARYA CAD. NO:15/C",
+   "phone": "02226712001",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.445704,
+   "lng": 30.696069
+  },
+  {
+   "district": "Sivrihisar",
+   "name": "Nilay Eczanesi",
+   "address": "KARACALAR MH. SÜLEYMAN DEMİREL CD. NO:10/D",
+   "phone": "02227112123",
+   "dutyStart": "2026-12-22T18:30:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "approved": true,
+   "lat": 39.448032,
+   "lng": 31.536935
+  }
+ ],
+ "sourceUrl": "https://www.eskisehireo.org.tr/eskisehir-nobetci-eczaneler"
 }
