@@ -1,15 +1,15 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-21",
- "updatedAt": "2026-12-21T23:04:47.434Z",
+ "dutyDay": "2026-12-22",
+ "updatedAt": "2026-12-22T13:54:47.004Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Samet Eczanesi",
-   "address": "CEVHERİZADE MAH. ÖZDEN SOK. AİLE VE SOSYAL HİZM. İL MÜD. KARŞISI NO:40/A",
-   "phone": "04223234404",
+   "name": "Hizmet Eczanesi",
+   "address": "ÇEVREYOLU AKPINAR KAVŞAĞI GİRİŞİ (KAYISI HEYKELİ VE MATİM ÇAPRAZ KARŞISI)",
+   "phone": "05332213144",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -18,31 +18,31 @@
   },
   {
    "district": "Merkez",
-   "name": "Derman Eczanesi",
-   "address": "SİVAS CAD. ZAFER BENZİNLİK YANI NO:40 BATTALGAZİ",
-   "phone": "05545334420",
+   "name": "Kernek Eczanesi",
+   "address": "FUZULİ CAD.FIRAT İLKÖĞRETİM OKULU YUKARISI no:82/A Battalgazi/Malatya",
+   "phone": "04223235099",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3523036,
-   "lng": 38.3278437
+   "lat": 38.343527,
+   "lng": 38.3229385
   },
   {
    "district": "Merkez",
-   "name": "Özalper Eczanesi",
-   "address": "ÖZALPER MAH. ÖZALPER SEMT KONAĞI KARŞISI, RABİA PARKI VE GELGÖR AVM AŞAĞISI",
-   "phone": "04222110202",
+   "name": "Yardimci Eczanesi",
+   "address": "TURGUT ÖZAL BULVARI EĞİTİM ARAŞTIRMA HASTANESİ KARŞISI",
+   "phone": "05011572044",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.3362305,
-   "lng": 38.2851244
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Merkez",
-   "name": "Dost Eczanesi",
-   "address": "Şeyh Bayram Mah.Abacı Sok.No:3/B(Şeyhbayram mahalle muhtarlık yanı)",
-   "phone": "05016119044",
+   "name": "Yeşilyurt Eczanesi",
+   "address": "ESKİ YEŞİLYURT / ÇIRMIKTI MEYDANI (ZİRAAT BANKASI YANI)",
+   "phone": "05393264474",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -51,14 +51,14 @@
   },
   {
    "district": "Battalgazi",
-   "name": "Aksu Eczanesi",
-   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. 15/B ESKİMALATYA SEMT POLİKLİNİĞİ KARŞISI",
-   "phone": "05064433444",
+   "name": "Menengiç Eczanesi",
+   "address": "Meydanbaşı Mah. Osman ATEŞ Cad . No:85 Menengiç Eczanesi Battalgazi/MALATYA",
+   "phone": "04229991023",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4265267,
-   "lng": 38.3666997
+   "lat": 38.4138473,
+   "lng": 38.363356
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"

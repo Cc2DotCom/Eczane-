@@ -1,64 +1,64 @@
 {
  "city": "Bingöl",
  "code": 12,
- "dutyDay": "2026-12-21",
- "updatedAt": "2026-12-21T14:56:36.602Z",
+ "dutyDay": "2026-12-22",
+ "updatedAt": "2026-12-22T13:53:11.945Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Genç",
-   "name": "Yaşam Eczanesi",
-   "address": "CUMHURİYET MAH.CUMHURİYET CAD. NO:132 GENÇ/BİNGÖL",
-   "phone": "0426 411 2526",
-   "dutyStart": "2026-12-21T18:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:00:00+03:00",
+   "name": "Ulaş Eczanesi",
+   "address": "KÜLTÜR MAH. BİNGÖL CD. NO:22/B GENÇ/BİNGÖL",
+   "phone": "0426 411 3535",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
    "approved": true,
-   "lat": 38.751152,
-   "lng": 40.560444
+   "lat": 38.749104,
+   "lng": 40.551067
   },
   {
    "district": "Karlıova",
-   "name": "Nadiroğlu Eczanesi",
-   "address": "Yeşilyurt Mahallesi Fatih Caddesi No:52/B",
-   "phone": "0426 511 2595",
-   "dutyStart": "2026-12-21T18:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:00:00+03:00",
+   "name": "Ruken Eczanesi",
+   "address": "Kanireş mah. hastane cad. No18/1A",
+   "phone": "0538 256 6712",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
    "approved": true,
-   "lat": 39.296528,
-   "lng": 41.012615
+   "lat": 39.297661,
+   "lng": 41.012283
   },
   {
    "district": "Merkez",
-   "name": "Cihangir Eczanesi",
-   "address": "İnönü Mahallesi Kültür Caddesi No:56/A",
-   "phone": "0426 252 5151",
-   "dutyStart": "2026-12-21T18:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:00:00+03:00",
+   "name": "Nehir Eczanesi",
+   "address": "Kültür Mah.Yunus Emre Cad No 19/D",
+   "phone": "0426 212 5970",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
    "approved": true,
-   "lat": 38.885876,
-   "lng": 40.49876
+   "lat": 38.887081,
+   "lng": 40.516956
   },
   {
    "district": "Merkez",
-   "name": "Yaşam Eczanesi",
-   "address": "SARAY MAH.SAĞLIK CAD. NO:26/A",
-   "phone": "0426 215 0723",
-   "dutyStart": "2026-12-21T18:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:30:00+03:00",
+   "name": "Yeni Eczanesi",
+   "address": "İnönü mah. İnönü Cad. No: 4/C",
+   "phone": "0426 213 3233",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
    "approved": true,
-   "lat": 38.895893,
-   "lng": 40.514729
+   "lat": 38.886009,
+   "lng": 40.497028
   },
   {
    "district": "Solhan",
-   "name": "Vefa Eczanesi",
-   "address": "Yeni Mahalle Erbakan Caddesi No:3/C",
-   "phone": "0426 711 3344",
-   "dutyStart": "2026-12-21T18:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:00:00+03:00",
+   "name": "Emre Eczanesi",
+   "address": "Yeni Mah. Erbakan Cad. no:30/c",
+   "phone": "0538 037 8611",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
    "approved": true,
-   "lat": 38.968307,
-   "lng": 41.056675
+   "lat": 38.968151,
+   "lng": 41.05447
   }
  ]
 }

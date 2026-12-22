@@ -1,8 +1,8 @@
 {
  "city": "Ardahan",
  "code": 75,
- "dutyDay": "2026-12-21",
- "updatedAt": "2026-12-21T14:59:12.413Z",
+ "dutyDay": "2026-12-22",
+ "updatedAt": "2026-12-22T13:55:57.222Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,44 +10,44 @@
    "name": "Damal Eczanesi",
    "address": "Konuksever Mahallesi Atatürk Caddesi No:32",
    "phone": "0478 651 4460",
-   "dutyStart": "2026-12-21T18:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:30:00+03:00",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:30:00+03:00",
    "approved": true,
    "lat": 41.341,
    "lng": 42.839069
   },
   {
    "district": "Göle",
-   "name": "Derman Eczanesi",
-   "address": "KAZIM KARABEKİR MAH. KARS CADDESİ NO:9/A",
-   "phone": "0478 411 2297",
-   "dutyStart": "2026-12-21T17:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:00:00+03:00",
+   "name": "Budak Eczanesi",
+   "address": "Kubilaybey Mahallesi Kars Caddesi 3. Sokak No:11",
+   "phone": "0478 411 3167",
+   "dutyStart": "2026-12-22T17:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
    "approved": true,
-   "lat": 40.793278,
-   "lng": 42.610622
+   "lat": 40.792747,
+   "lng": 42.610119
   },
   {
    "district": "Hanak",
-   "name": "Hanak Eczanesi",
-   "address": "Hürriyet Mahallesi, Atatürk Caddesi No:82 Hanak/Ardahan",
-   "phone": "0531 694 9725",
-   "dutyStart": "2026-12-21T17:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:00:00+03:00",
+   "name": "Uygar Eczanesi",
+   "address": "Hürriye Mahallesi, Atatürk Caddesi No:89/A Hanak/Ardahan",
+   "phone": "0501 525 9116",
+   "dutyStart": "2026-12-22T17:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
    "approved": true,
-   "lat": 41.236973,
-   "lng": 42.844879
+   "lat": 41.23756,
+   "lng": 42.843979
   },
   {
    "district": "Merkez",
-   "name": "Manolya Eczanesi",
-   "address": "kaptanpaşa mah. kazım karabekir cad. no:2 (7/A) MERKEZ/ARDAHAN",
-   "phone": "0478 502 2828",
-   "dutyStart": "2026-12-21T18:00:00+03:00",
-   "dutyEnd": "2026-12-22T08:00:00+03:00",
+   "name": "Tanış Eczanesi",
+   "address": "Sağlık Caddesi, B1 Blok No:3A Merkez/Ardahan",
+   "phone": "0478 411 3700",
+   "dutyStart": "2026-12-22T18:00:00+03:00",
+   "dutyEnd": "2026-12-23T08:00:00+03:00",
    "approved": true,
-   "lat": 41.112274,
-   "lng": 42.701008
+   "lat": 41.093971,
+   "lng": 42.668308
   }
  ]
 }
