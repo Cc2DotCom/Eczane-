@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:57:14.104Z",
+ "generatedAt": "2026-12-22T14:35:48.018Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:52:49.776Z",
+   "updatedAt": "2026-12-22T14:35:03.936Z",
    "count": 9
   },
   {
@@ -71,8 +71,8 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:52:54.920Z",
-   "count": 27
+   "updatedAt": "2026-12-22T14:35:08.825Z",
+   "count": 30
   },
   {
    "city": "Balıkesir",
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:53:19.786Z",
+   "updatedAt": "2026-12-22T14:35:20.329Z",
    "count": 0
   },
   {
@@ -175,7 +175,7 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:53:38.213Z",
+   "updatedAt": "2026-12-22T14:35:23.865Z",
    "count": 11
   },
   {
@@ -207,8 +207,8 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:53:51.006Z",
-   "count": 7
+   "updatedAt": "2026-12-22T14:35:28.398Z",
+   "count": 12
   },
   {
    "city": "Gaziantep",
@@ -239,8 +239,8 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:54:02.223Z",
-   "count": 4
+   "updatedAt": "2026-12-22T14:35:32.950Z",
+   "count": 6
   },
   {
    "city": "Hatay",
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:54:47.004Z",
+   "updatedAt": "2026-12-22T14:35:37.577Z",
    "count": 5
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:55:02.539Z",
+   "updatedAt": "2026-12-22T14:35:42.175Z",
    "count": 5
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-22",
-   "updatedAt": "2026-12-22T13:56:07.151Z",
+   "updatedAt": "2026-12-22T14:35:46.925Z",
    "count": 1
   },
   {

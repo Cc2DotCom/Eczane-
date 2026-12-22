@@ -2,7 +2,7 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-22",
- "updatedAt": "2026-12-22T13:54:02.223Z",
+ "updatedAt": "2026-12-22T14:35:32.950Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
@@ -15,6 +15,28 @@
    "approved": true,
    "lat": 37.573514,
    "lng": 43.732111
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Rumeysa Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:317/C",
+   "phone": "04383510001",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.56741,
+   "lng": 44.229384
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Akdogan Eczanesi",
+   "address": "Cengiz Topel Cad.No:4/A Ziraat Bankası Yanı",
+   "phone": "04383516050",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.572445,
+   "lng": 44.280913
   },
   {
    "district": "Çukurca",

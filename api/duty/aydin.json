@@ -2,7 +2,7 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-22",
- "updatedAt": "2026-12-22T13:52:54.920Z",
+ "updatedAt": "2026-12-22T14:35:08.825Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
   {
@@ -61,6 +61,28 @@
    "lng": 27.25832
   },
   {
+   "district": "Nazilli",
+   "name": "Simge Eczanesi",
+   "address": "YEŞİL MAH. ATATÜRK BULV. NO:97/A ŞEHİTLER PARKI KARŞISI",
+   "phone": "02563133325",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.91888,
+   "lng": 28.336502
+  },
+  {
+   "district": "Nazilli",
+   "name": "Sümer Eczanesi",
+   "address": "ŞİRİNEVLER MAH. 5 EYLÜL CAD. NO:84/A",
+   "phone": "02563134759",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.905295,
+   "lng": 28.326693
+  },
+  {
    "district": "Söke",
    "name": "Aygün Eczanesi",
    "address": "KONAK MAH. İSTASYON CAD. NO:91/F ( BELEDİYE OTOPARKI KARŞISI )",
@@ -103,17 +125,6 @@
    "approved": true,
    "lat": 37.825629,
    "lng": 27.746585
-  },
-  {
-   "district": "İncirliova",
-   "name": "Çare Eczanesi",
-   "address": "İSTİKLAL MAH. GAZİPAŞA CADDESİ NO:18/A",
-   "phone": "02565851413",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.852953,
-   "lng": 27.723112
   },
   {
    "district": "Akbük",
@@ -182,6 +193,17 @@
    "lng": 28.742161
   },
   {
+   "district": "Çine",
+   "name": "Yildiz Eczanesi",
+   "address": "KARAKOLLAR MAH. ADNAN MENDERES CAD. NO:6/F ( SANAYİ KARŞISI-EŞİYOK SUİT-BİM YANI )",
+   "phone": "02567118473",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.624441,
+   "lng": 28.044271
+  },
+  {
    "district": "Davutlar",
    "name": "Erce Eczanesi",
    "address": "DAVUTLAR MAH. MENDERES CAD. NO:90A",
@@ -202,17 +224,6 @@
    "approved": true,
    "lat": 37.873607,
    "lng": 27.594802
-  },
-  {
-   "district": "Güzelçamlı",
-   "name": "Güzelçamlı Eczanesi",
-   "address": "GÜZELÇAMLI MAH. MİLLİ PARK CAD.ALTIN APT.NO:66/A",
-   "phone": "02566463036",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.714393,
-   "lng": 27.221528
   },
   {
    "district": "Karacasu",
@@ -259,6 +270,17 @@
    "lng": 28.052338
   },
   {
+   "district": "Kuyucak",
+   "name": "Ümit Eczanesi",
+   "address": "FATİH MAH. İNÖNÜ CAD. NO:10",
+   "phone": "02563711000",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.91375,
+   "lng": 28.461732
+  },
+  {
    "district": "Ortaklar",
    "name": "Hayat Eczanesi",
    "address": "ORTAKLAR BELDESI CUMHURIYET MAH. HÜRRIYET CAD. NO: 59",
@@ -268,6 +290,17 @@
    "approved": true,
    "lat": 37.88753,
    "lng": 27.502469
+  },
+  {
+   "district": "Sultanhisar",
+   "name": "Eker Eczanesi",
+   "address": "ZAFER MAH. ATATÜRK CAD. NO:63/A",
+   "phone": "02563513863",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.888965,
+   "lng": 28.154374
   },
   {
    "district": "Umurlu",
