@@ -2,64 +2,9 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-22",
- "updatedAt": "2026-12-22T16:41:31.325Z",
- "source": "Malatya Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Hizmet Eczanesi",
-   "address": "ÇEVREYOLU AKPINAR KAVŞAĞI GİRİŞİ (KAYISI HEYKELİ VE MATİM ÇAPRAZ KARŞISI)",
-   "phone": "05332213144",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Kernek Eczanesi",
-   "address": "FUZULİ CAD.FIRAT İLKÖĞRETİM OKULU YUKARISI no:82/A Battalgazi/Malatya",
-   "phone": "04223235099",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.343527,
-   "lng": 38.3229385
-  },
-  {
-   "district": "Merkez",
-   "name": "Yardimci Eczanesi",
-   "address": "TURGUT ÖZAL BULVARI EĞİTİM ARAŞTIRMA HASTANESİ KARŞISI",
-   "phone": "05011572044",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Yeşilyurt Eczanesi",
-   "address": "ESKİ YEŞİLYURT / ÇIRMIKTI MEYDANI (ZİRAAT BANKASI YANI)",
-   "phone": "05393264474",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Battalgazi",
-   "name": "Menengiç Eczanesi",
-   "address": "Meydanbaşı Mah. Osman ATEŞ Cad . No:85 Menengiç Eczanesi Battalgazi/MALATYA",
-   "phone": "04229991023",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.4138473,
-   "lng": 38.363356
-  }
- ],
- "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
+ "updatedAt": "2026-12-22T19:58:33.470Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }
