@@ -2,9 +2,64 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-23",
- "updatedAt": "2026-12-23T15:43:11.610Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-23T16:32:24.830Z",
+ "source": "Malatya Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Aydin Eczanesi",
+   "address": "HASTANE CAD. MÜJDE HASTANESİ KARŞISI NO:11",
+   "phone": "05443220444",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Vitamin Eczanesi",
+   "address": "İSKENDER MAH. ÇARMUZU SAĞLIK OCAĞI KARŞISI",
+   "phone": "04223613518",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Gar Eczanesi",
+   "address": "İNÖNÜ MAH. İSTASYON CD. NO:30/C TREN GARI KARŞISI",
+   "phone": "05452586044",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Çare Eczanesi",
+   "address": "GEDİK MAH. YEŞİLYURT HASAN ÇALIK DEVLET HASTANESİ KARŞ. YEŞİLYURT",
+   "phone": "04224814849",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3035624,
+   "lng": 38.2510029
+  },
+  {
+   "district": "Battalgazi",
+   "name": "Betül Eczanesi",
+   "address": "Alacakapı mah kırkgöz caddesi hasırcılar yolu opet devamı",
+   "phone": "05343428444",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.4293454,
+   "lng": 38.3625665
+  }
+ ],
+ "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
 }

@@ -2,9 +2,75 @@
  "city": "Muş",
  "code": 49,
  "dutyDay": "2026-12-23",
- "updatedAt": "2026-12-23T15:43:28.137Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-23T16:32:29.585Z",
+ "source": "Batman Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Zehra Eczanesi",
+   "address": "HÜRRİYET CAD. SGK ÜSTÜ",
+   "phone": "05522746785",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.742896,
+   "lng": 41.512018
+  },
+  {
+   "district": "Bulanık",
+   "name": "Yağmur Eczanesi",
+   "address": "ZAFER MAH. HASTANE CAD. 620.SOK NO:8/B",
+   "phone": "04363113737",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 39.094591,
+   "lng": 42.274451
+  },
+  {
+   "district": "Hasköy",
+   "name": "Büyük Eczanesi",
+   "address": "KARAYEL CAD.NO:1 HASKÖY / MUŞ",
+   "phone": "04364113040",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.682922,
+   "lng": 41.690405
+  },
+  {
+   "district": "Korkut",
+   "name": "Korkut Eczanesi",
+   "address": "BAHÇELİEVLER MAH.İKİNCİ CAD.NO:11/C",
+   "phone": "04366116026",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.738225,
+   "lng": 41.782945
+  },
+  {
+   "district": "Malazgirt",
+   "name": "Yaşam Eczanesi",
+   "address": "SELÇUKLU MAH.HASTANE CAD.NO:70/B MALAZGİRT/MUŞ",
+   "phone": "04365113601",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 39.151962,
+   "lng": 42.550245
+  },
+  {
+   "district": "Varto",
+   "name": "Sifa Eczanesi",
+   "address": "GÜMGÜM MAH.MUŞ CAD.NO:101/1",
+   "phone": "04367113108",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 39.17151,
+   "lng": 41.455199
+  }
+ ],
+ "sourceUrl": "https://www.batmaneczaciodasi.org.tr/nobetci-eczaneler"
 }
