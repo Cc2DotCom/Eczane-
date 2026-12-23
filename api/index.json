@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:39:05.578Z",
+ "generatedAt": "2026-12-23T14:19:42.105Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,16 +63,16 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:35:53.388Z",
-   "count": 8
+   "updatedAt": "2026-12-23T14:17:51.431Z",
+   "count": 0
   },
   {
    "city": "Aydın",
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:35:58.120Z",
-   "count": 32
+   "updatedAt": "2026-12-23T14:18:06.259Z",
+   "count": 0
   },
   {
    "city": "Balıkesir",
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:36:18.725Z",
+   "updatedAt": "2026-12-23T14:18:20.945Z",
    "count": 0
   },
   {
@@ -175,8 +175,8 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:36:38.026Z",
-   "count": 8
+   "updatedAt": "2026-12-23T14:18:24.720Z",
+   "count": 0
   },
   {
    "city": "Elazığ",
@@ -207,8 +207,8 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:36:50.468Z",
-   "count": 13
+   "updatedAt": "2026-12-23T14:18:39.655Z",
+   "count": 0
   },
   {
    "city": "Gaziantep",
@@ -239,8 +239,8 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:37:00.331Z",
-   "count": 6
+   "updatedAt": "2026-12-23T14:18:54.356Z",
+   "count": 0
   },
   {
    "city": "Hatay",
@@ -351,8 +351,8 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:37:44.349Z",
-   "count": 5
+   "updatedAt": "2026-12-23T14:19:11.409Z",
+   "count": 0
   },
   {
    "city": "Manisa",
@@ -391,8 +391,8 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:37:56.600Z",
-   "count": 6
+   "updatedAt": "2026-12-23T14:19:26.324Z",
+   "count": 0
   },
   {
    "city": "Nevşehir",
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-23",
-   "updatedAt": "2026-12-23T13:39:00.877Z",
+   "updatedAt": "2026-12-23T14:19:41.112Z",
    "count": 1
   },
   {
