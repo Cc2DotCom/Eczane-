@@ -1,15 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-22",
- "updatedAt": "2026-12-22T21:31:02.343Z",
+ "dutyDay": "2026-12-23",
+ "updatedAt": "2026-12-23T13:39:00.877Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Polat Eczanesi",
-   "address": "CUMHURIYET CADDESI NO:17 (AKTÜRK TIP MERKEZİ KARŞISI)",
-   "phone": "03488132608",
+   "name": "Sağıroğlu Eczanesi",
+   "address": "Nedim Ökmen Mahallesi Ali Metin Dirim Tekin Caddesi No:17/D",
+   "phone": "03488139100",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

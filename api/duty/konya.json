@@ -1,8 +1,8 @@
 {
  "city": "Konya",
  "code": 42,
- "dutyDay": "2026-12-22",
- "updatedAt": "2026-12-22T13:54:40.982Z",
+ "dutyDay": "2026-12-23",
+ "updatedAt": "2026-12-23T13:37:39.047Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,8 +10,8 @@
    "name": "Ayşe Adam Eczanesi",
    "address": "Akıncılar Mahallesi Akıncılar Mevlana Caddesi No:8B",
    "phone": "0332 638 0277",
-   "dutyStart": "2026-12-22T08:30:00+03:00",
-   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "dutyStart": "2026-12-23T08:30:00+03:00",
+   "dutyEnd": "2026-12-24T08:30:00+03:00",
    "approved": true,
    "lat": 38.409306,
    "lng": 32.89003
@@ -21,66 +21,66 @@
    "name": "Zeynep Eczanesi",
    "address": "Doğanbey Mahallesi Doğanbey Caddesi No:33C",
    "phone": "0332 525 1219",
-   "dutyStart": "2026-12-22T08:30:00+03:00",
-   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "dutyStart": "2026-12-23T08:30:00+03:00",
+   "dutyEnd": "2026-12-24T08:30:00+03:00",
    "approved": true,
    "lat": 37.800148,
    "lng": 31.892521
   },
   {
    "district": "Meram",
-   "name": "Özipek Eczanesi",
-   "address": "Alakova Mahallesi 15513. Sokak No:22B",
-   "phone": "0332 375 0365",
-   "dutyStart": "2026-12-22T18:00:00+03:00",
-   "dutyEnd": "2026-12-23T08:00:00+03:00",
+   "name": "Mercan Eczanesi",
+   "address": "Pirebi Mahallesi Dr. Ahmet Özcan Caddesi No:111D",
+   "phone": "0543 341 5221",
+   "dutyStart": "2026-12-23T18:00:00+03:00",
+   "dutyEnd": "2026-12-24T08:00:00+03:00",
    "approved": true,
-   "lat": 37.767273,
-   "lng": 32.508751
+   "lat": 37.853336,
+   "lng": 32.489693
   },
   {
    "district": "Selçuklu",
-   "name": "Cadde Bosna Eczanesi",
-   "address": "Bosna Hersek Mah. Osmanlı Cad. A.V.M. No:3G",
-   "phone": "0544 147 1797",
-   "dutyStart": "2026-12-22T18:00:00+03:00",
-   "dutyEnd": "2026-12-23T08:00:00+03:00",
+   "name": "Karaca Eczanesi",
+   "address": "Sancak Mah. Gürkuyu Sok. No:2B",
+   "phone": "0538 089 0618",
+   "dutyStart": "2026-12-23T18:00:00+03:00",
+   "dutyEnd": "2026-12-24T08:00:00+03:00",
    "approved": true,
-   "lat": 38.010471,
-   "lng": 32.523399
+   "lat": 37.950424,
+   "lng": 32.527702
   },
   {
    "district": "Selçuklu",
-   "name": "Emin Eczanesi",
-   "address": "Beyhekim Mah. Nalıncıbaba Sok. No: 1H",
-   "phone": "0553 442 4642",
-   "dutyStart": "2026-12-22T18:00:00+03:00",
-   "dutyEnd": "2026-12-23T08:00:00+03:00",
+   "name": "Nesrin Eczanesi",
+   "address": "Malazgirt Mahallesi Barış Caddesi No:10A",
+   "phone": "0332 251 8990",
+   "dutyStart": "2026-12-23T18:00:00+03:00",
+   "dutyEnd": "2026-12-24T08:00:00+03:00",
    "approved": true,
-   "lat": 37.985062,
-   "lng": 32.493763
+   "lat": 37.927322,
+   "lng": 32.495422
   },
   {
    "district": "Selçuklu",
-   "name": "Raziye Özen Eczanesi",
-   "address": "Dumlupınar Mah. Lale Cad. No:3E",
-   "phone": "0530 136 8843",
-   "dutyStart": "2026-12-22T18:00:00+03:00",
-   "dutyEnd": "2026-12-23T08:00:00+03:00",
+   "name": "Parsana Eczanesi",
+   "address": "Parsana Mahallesi Aracı Sokak No:1A",
+   "phone": "0552 350 9350",
+   "dutyStart": "2026-12-23T18:00:00+03:00",
+   "dutyEnd": "2026-12-24T08:00:00+03:00",
    "approved": true,
-   "lat": 37.928268,
-   "lng": 32.506371
+   "lat": 37.952888,
+   "lng": 32.484898
   },
   {
    "district": "Seydişehir",
-   "name": "Hayat Eczanesi",
-   "address": "Hacıseyitali Mahallesi Atatürk Caddesi No:14A",
-   "phone": "0332 582 1241",
-   "dutyStart": "2026-12-22T18:00:00+03:00",
-   "dutyEnd": "2026-12-23T08:00:00+03:00",
+   "name": "Seydişehir Eczanesi",
+   "address": "Ulukapı Mahallesi Necati Kalaycıoğlu Caddesi No:4A",
+   "phone": "0332 582 1717",
+   "dutyStart": "2026-12-23T18:00:00+03:00",
+   "dutyEnd": "2026-12-24T08:00:00+03:00",
    "approved": true,
-   "lat": 37.420742,
-   "lng": 31.845053
+   "lat": 37.418976,
+   "lng": 31.849298
   }
  ]
 }

@@ -1,31 +1,20 @@
 {
  "city": "Gaziantep",
  "code": 27,
- "dutyDay": "2026-12-22",
- "updatedAt": "2026-12-22T13:53:54.706Z",
+ "dutyDay": "2026-12-23",
+ "updatedAt": "2026-12-23T13:36:53.316Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Şahinbey",
-   "name": "Abaci Eczanesi",
-   "address": "BÜLBÜLZADE MAHALLESİ ŞEHİT OĞUZHAN TEKEREK CADDESİ NO:31A",
-   "phone": "0541 974 4091",
-   "dutyStart": "2026-12-22T08:30:00+03:00",
-   "dutyEnd": "2026-12-23T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.02544,
-   "lng": 37.344864
-  },
-  {
    "district": "Şehitkamil",
-   "name": "Bodur Eczanesi",
-   "address": "EMEK MAH. SÜHEYLA TAHAOĞLU SOK. NO:24/B",
-   "phone": "0342 321 2048",
-   "dutyStart": "2026-12-22T08:30:00+03:00",
-   "dutyEnd": "2026-12-23T08:30:00+03:00",
+   "name": "İdil Gözcü Eczanesi",
+   "address": "PANCARLI MAHALLESİ 58103 NOLU CADDE NO:12A-B-C-D",
+   "phone": "0535 013 3712",
+   "dutyStart": "2026-12-23T08:30:00+03:00",
+   "dutyEnd": "2026-12-24T08:30:00+03:00",
    "approved": true,
-   "lat": 37.074039,
-   "lng": 37.350288
+   "lat": 37.080173,
+   "lng": 37.350674
   }
  ]
 }
