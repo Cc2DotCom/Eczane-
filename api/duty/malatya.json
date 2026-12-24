@@ -2,64 +2,9 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T14:20:15.694Z",
- "source": "Malatya Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Topgül Eczanesi",
-   "address": "AKPINAR MAH. BUHARA CAD. MATİM İŞ MERKEZİ KARŞISI ZiRAAT BANKASI YANI NO:123/C",
-   "phone": "05431220444",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3532922,
-   "lng": 38.3212639
-  },
-  {
-   "district": "Merkez",
-   "name": "Göztepe Eczanesi",
-   "address": "Başharık - Miraç Cami Civarı - Simge Avm44 Karşısı - Toki Konutları F1 Blok",
-   "phone": "04223118004",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Doğan Eczanesi",
-   "address": "ÖZALPER MAH. ÖZALPER AİLE SAĞLIĞI MERKEZİ KARŞISI RABİA PARKI AŞAĞISI",
-   "phone": "05451733383",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Can Eczanesi",
-   "address": "BOSTANBAŞI MAH. ÇİFTLİK CAD. PRESTİJ EYLÜL KONUTLARI KARŞISI",
-   "phone": "05077074655",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Battalgazi",
-   "name": "Ari Eczanesi",
-   "address": "Alacakapı Mahallesi Kırkgöz Caddesi Eskimalatya semt polikliniği Karşısı",
-   "phone": "05346863703",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.4251199,
-   "lng": 38.3668399
-  }
- ],
- "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
+ "updatedAt": "2026-12-24T14:49:07.338Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

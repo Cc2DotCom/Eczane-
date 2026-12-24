@@ -2,75 +2,9 @@
  "city": "Artvin",
  "code": 8,
  "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T14:19:41.052Z",
- "source": "Trabzon Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Çamlıca Eczanesi",
-   "address": "ÇARSI MAH.INÖNÜ CAD.NO:38/A",
-   "phone": "04662123242",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.180007,
-   "lng": 41.819028
-  },
-  {
-   "district": "Ardanuç",
-   "name": "Bizim Eczanesi",
-   "address": "MERKEZ MAH. ÖMER NOYAN SOK.DURMUŞ GÜL İŞHANI NO:54/104",
-   "phone": "04666112334",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.119694,
-   "lng": 42.066927
-  },
-  {
-   "district": "Arhavi",
-   "name": "Umut Eczanesi",
-   "address": "BOĞAZİÇİ MAH.SAHİL CAD.NO:77/B",
-   "phone": "04663127255",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.350676,
-   "lng": 41.300732
-  },
-  {
-   "district": "Hopa",
-   "name": "Uzun Eczanesi",
-   "address": "ORTA HOPA MAH. SAHİL CAD. TERZİOĞLU APT. NO:174/D8",
-   "phone": "04663516211",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.403087,
-   "lng": 41.427849
-  },
-  {
-   "district": "Murgul",
-   "name": "Deniz Eczanesi",
-   "address": "KÜRE MAHALLESİ İSRAFİL KIŞLA CEDDESİ 87/A",
-   "phone": "04667114345",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.278642,
-   "lng": 41.564243
-  },
-  {
-   "district": "Yusufeli",
-   "name": "Lotus Eczanesi",
-   "address": "ÇORUH MAH. DOKTOR İSRAFİL KIŞLA CAD. NO:2A",
-   "phone": "04665021923",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
-   "approved": true,
-   "lat": 40.810475,
-   "lng": 41.533447
-  }
- ],
- "sourceUrl": "https://www.trabzoneczaciodasi.org.tr/nobetci-eczaneler/8"
+ "updatedAt": "2026-12-24T14:47:46.529Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }
