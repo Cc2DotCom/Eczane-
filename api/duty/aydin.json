@@ -2,7 +2,7 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T16:25:47.851Z",
+ "updatedAt": "2026-12-24T19:32:06.219Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
   {
@@ -62,17 +62,6 @@
   },
   {
    "district": "Nazilli",
-   "name": "Demiröz Eczanesi",
-   "address": "YEŞİL MAH. ATATÜRK BULV. DEVAMI NO:200/A",
-   "phone": "02563128414",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.919226,
-   "lng": 28.343004
-  },
-  {
-   "district": "Nazilli",
    "name": "Büşra Eczanesi",
    "address": "CUMHURİYET MAH. BEŞ EYLÜL CAD. NO:31/A ( ESKİ SSK HASTANESİ - YENİ DİŞ HASTANESİ DOĞU KARŞISI - HÜKÜMET KONAĞI KÖŞESİ )",
    "phone": "02563133377",
@@ -81,6 +70,17 @@
    "approved": true,
    "lat": 37.910573,
    "lng": 28.327398
+  },
+  {
+   "district": "Nazilli",
+   "name": "Demiröz Eczanesi",
+   "address": "YEŞİL MAH. ATATÜRK BULV. DEVAMI NO:200/A",
+   "phone": "02563128414",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.919226,
+   "lng": 28.343004
   },
   {
    "district": "Söke",
@@ -182,6 +182,28 @@
    "lng": 27.554293
   },
   {
+   "district": "Bozdoğan",
+   "name": "Oğuz Eczanesi",
+   "address": "ÇARSI MAH.MUGLA CAD.NO.7/A (BOZDOĞAN ÇARŞI CAMİİ ÇAPRAZI)",
+   "phone": "02564144238",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.67246,
+   "lng": 28.310209
+  },
+  {
+   "district": "Buharkent",
+   "name": "Aytun Eczanesi",
+   "address": "ISTIKLAL MAH. 25.SK. NO: 27 / A",
+   "phone": "02563912413",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.969497,
+   "lng": 28.741498
+  },
+  {
    "district": "Çine",
    "name": "Yeni Bora Eczanesi",
    "address": "SEVKETIYE MAH. MEHMET YAVAS CAD. NO: 199 ÇİNE DEVLET HASTANESİ ARKASI",
@@ -191,6 +213,17 @@
    "approved": true,
    "lat": 37.607933,
    "lng": 28.061452
+  },
+  {
+   "district": "Davutlar",
+   "name": "Ayça Eczanesi",
+   "address": "DAVUTLAR MAH. MENDERES CAD. NO:104/B",
+   "phone": "02566572500",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.733413,
+   "lng": 27.285343
   },
   {
    "district": "Germencik",
