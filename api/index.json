@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:33:54.270Z",
+ "generatedAt": "2026-12-24T21:20:24.556Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:33:52.975Z",
+   "updatedAt": "2026-12-24T21:19:37.684Z",
    "count": 6
   },
   {
@@ -71,7 +71,7 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:32:06.219Z",
+   "updatedAt": "2026-12-24T21:19:42.524Z",
    "count": 32
   },
   {
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:32:19.258Z",
+   "updatedAt": "2026-12-24T21:19:56.599Z",
    "count": 0
   },
   {
@@ -175,8 +175,8 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:32:22.984Z",
-   "count": 10
+   "updatedAt": "2026-12-24T21:20:00.109Z",
+   "count": 9
   },
   {
    "city": "Elazığ",
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:32:27.939Z",
+   "updatedAt": "2026-12-24T21:20:04.712Z",
    "count": 13
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:32:33.021Z",
+   "updatedAt": "2026-12-24T21:20:09.392Z",
    "count": 5
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:32:37.969Z",
+   "updatedAt": "2026-12-24T21:20:14.185Z",
    "count": 5
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:32:42.992Z",
+   "updatedAt": "2026-12-24T21:20:18.889Z",
    "count": 6
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-24",
-   "updatedAt": "2026-12-24T19:32:47.979Z",
+   "updatedAt": "2026-12-24T21:20:23.545Z",
    "count": 1
   },
   {
