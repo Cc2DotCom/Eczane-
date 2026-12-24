@@ -2,20 +2,9 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T13:41:53.870Z",
+ "updatedAt": "2026-12-24T14:19:45.844Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Öztürk Eczanesi",
-   "address": "MEŞRUTİYET MAH. ATATÜRK BULV. NO:35/D (ÇARŞAMBA PAZARI KARŞISI)",
-   "phone": "02562131993",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.848652,
-   "lng": 27.834068
-  },
   {
    "district": "Merkez",
    "name": "Pinar Eczanesi",
@@ -48,6 +37,17 @@
    "approved": true,
    "lat": 37.83467,
    "lng": 27.846725
+  },
+  {
+   "district": "Merkez",
+   "name": "Öztürk Eczanesi",
+   "address": "MEŞRUTİYET MAH. ATATÜRK BULV. NO:35/D (ÇARŞAMBA PAZARI KARŞISI)",
+   "phone": "02562131993",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.848652,
+   "lng": 27.834068
   },
   {
    "district": "Kuşadası",

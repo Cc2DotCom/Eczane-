@@ -2,7 +2,7 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T13:42:50.419Z",
+ "updatedAt": "2026-12-24T14:20:11.010Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
@@ -18,17 +18,6 @@
   },
   {
    "district": "Yüksekova",
-   "name": "Avaşin Eczanesi",
-   "address": "HOTEL GRAND YILMAZ KARŞISI CENGİZ TOPEL CAD.106 Sok. No:108",
-   "phone": "05431930730",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.569368,
-   "lng": 44.284916
-  },
-  {
-   "district": "Yüksekova",
    "name": "Şifa Eczanesi",
    "address": "AKALAN MAH.AKALIN CAD.NO:334",
    "phone": "04383511010",
@@ -37,6 +26,17 @@
    "approved": true,
    "lat": 37.56651,
    "lng": 44.228018
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Avaşin Eczanesi",
+   "address": "HOTEL GRAND YILMAZ KARŞISI CENGİZ TOPEL CAD.106 Sok. No:108",
+   "phone": "05431930730",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.569368,
+   "lng": 44.284916
   },
   {
    "district": "Çukurca",
