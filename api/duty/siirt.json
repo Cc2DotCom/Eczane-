@@ -1,86 +1,86 @@
 {
  "city": "Siirt",
  "code": 56,
- "dutyDay": "2026-12-23",
- "updatedAt": "2026-12-23T13:38:11.409Z",
+ "dutyDay": "2026-12-24",
+ "updatedAt": "2026-12-24T13:43:58.231Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Baykan",
-   "name": "Dilan Eczanesi",
-   "address": "İnönü Mahallesi 106. Sokak 4/4A",
-   "phone": "0543 498 7513",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Okay Eczanesi",
+   "address": "İnönü Mahallesi Turgut Özal Bulvarı No:18/C",
+   "phone": "0536 038 0768",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 38.161961,
-   "lng": 41.782089
+   "lat": 38.161415,
+   "lng": 41.782448
   },
   {
    "district": "Eruh",
-   "name": "Şifa Eczanesi",
-   "address": "Fatih Mah. 105. Sok. 1/1",
-   "phone": "0544 569 4513",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Çelik Eczanesi",
+   "address": "Fatih Mah. 105. Sokak. No: 9",
+   "phone": "0534 929 7416",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 37.747818,
-   "lng": 42.179337
+   "lat": 37.747822,
+   "lng": 42.178753
   },
   {
    "district": "Kurtalan",
-   "name": "Mendeş Eczanesi",
-   "address": "Cumhuriyet Mahallesi Gençlik Cad. Emsaka Apt. 2/A Blok No:2",
-   "phone": "0545 773 9204",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Sema Eczanesi",
+   "address": "Cumhuriyet Mah. 206. Sok. 1/C",
+   "phone": "0553 310 9239",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 37.927517,
-   "lng": 41.694248
+   "lat": 37.927502,
+   "lng": 41.694302
   },
   {
    "district": "Merkez",
-   "name": "Siirt Eczanesi",
-   "address": "Yeni Mah. Medine Cad. Güleryüz Apt. Altı 15/A SİİRT",
-   "phone": "0484 224 7303",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Köşker Eczanesi",
+   "address": "MEDİNE CAD.NO:47/D SİİRT",
+   "phone": "0484 224 3000",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 37.933907,
-   "lng": 41.942455
+   "lat": 37.932812,
+   "lng": 41.939667
   },
   {
    "district": "Merkez",
-   "name": "Yildiz Eczanesi",
-   "address": "KOOPERATİF MAH. HZ. FAKİRULLAH CAD. NO:143/C SİİRT",
-   "phone": "0484 223 1661",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Şevin Eczanesi",
+   "address": "BAHÇELİEVLER HÜKÜMET BULVARI NO:30 SİİRT",
+   "phone": "0484 223 4590",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 37.940926,
-   "lng": 41.936153
+   "lat": 37.927753,
+   "lng": 41.941948
   },
   {
    "district": "Pervari",
-   "name": "Doğu Eczanesi",
-   "address": "AYDIN MAH.BEYAZID CAD.NO:7",
-   "phone": "0484 361 3042",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "AYDIN MAH.BEYAZIT CAD. NO: 5/A PERVARİ",
+   "phone": "0484 361 2270",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 37.933105,
-   "lng": 42.547466
+   "lat": 37.93322,
+   "lng": 42.547058
   },
   {
    "district": "Şirvan",
-   "name": "Aykut Eczanesi",
-   "address": "Küfre Mahallesi Şehit Yüzbaşı Hakkı Akyüz Caddesi No:23/A",
-   "phone": "0543 545 7547",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Sudem Eczanesi",
+   "address": "Hakkı Akyüz Cad. No: 31/C",
+   "phone": "0484 511 2107",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 38.062256,
-   "lng": 42.029587
+   "lat": 38.062077,
+   "lng": 42.029873
   }
  ]
 }

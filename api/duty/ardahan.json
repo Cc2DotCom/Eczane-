@@ -1,8 +1,8 @@
 {
  "city": "Ardahan",
  "code": 75,
- "dutyDay": "2026-12-23",
- "updatedAt": "2026-12-23T13:38:51.502Z",
+ "dutyDay": "2026-12-24",
+ "updatedAt": "2026-12-24T13:44:35.652Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,44 +10,44 @@
    "name": "Damal Eczanesi",
    "address": "Konuksever Mahallesi Atatürk Caddesi No:32",
    "phone": "0478 651 4460",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:30:00+03:00",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:30:00+03:00",
    "approved": true,
    "lat": 41.341,
    "lng": 42.839069
   },
   {
    "district": "Göle",
-   "name": "Can Eczanesi",
-   "address": "Kazım Karabekir Mah. Kars Cad No:13 Göle/ARDAHAN",
-   "phone": "0478 411 2323",
-   "dutyStart": "2026-12-23T17:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Emek Eczanesi",
+   "address": "Kubilay bey Mah. Kars Cad. No:10 Göle/ARDAHAN",
+   "phone": "0478 411 3019",
+   "dutyStart": "2026-12-24T17:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 40.793186,
-   "lng": 42.610809
+   "lat": 40.793171,
+   "lng": 42.610214
   },
   {
    "district": "Hanak",
    "name": "Uygar Eczanesi",
    "address": "Hürriye Mahallesi, Atatürk Caddesi No:89/A Hanak/Ardahan",
    "phone": "0501 525 9116",
-   "dutyStart": "2026-12-23T17:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "dutyStart": "2026-12-24T17:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
    "lat": 41.23756,
    "lng": 42.843979
   },
   {
    "district": "Merkez",
-   "name": "Dündar Eczanesi",
-   "address": "KAPTANPAŞA MAH. KONGRE CADDESİ NO:14",
-   "phone": "0478 211 3639",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Pamuk Eczanesi",
+   "address": "KARAGÖL MAH. KONGRE CADDESİ NO: 68",
+   "phone": "0478 211 2999",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 41.112995,
-   "lng": 42.702045
+   "lat": 41.112362,
+   "lng": 42.700321
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-23",
- "updatedAt": "2026-12-23T13:38:53.859Z",
+ "dutyDay": "2026-12-24",
+ "updatedAt": "2026-12-24T13:44:37.987Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,44 +10,44 @@
    "name": "Can Eczanesi",
    "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
    "phone": "0551 230 5253",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
    "lat": 39.871346,
    "lng": 44.514355
   },
   {
    "district": "Aralık",
-   "name": "Yavuz Eczanesi",
-   "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
-   "phone": "0476 227 7475",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Özlem Eczanesi",
+   "address": "Köprüler Mahallesi, Atatürk Caddesi, No: 29/A",
+   "phone": "0476 411 2244",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 39.873154,
-   "lng": 44.515427
+   "lat": 39.874458,
+   "lng": 44.515343
   },
   {
    "district": "Merkez",
-   "name": "Merkez Eczanesi",
-   "address": "Söğütlü Mahallesi Atatürk Caddesi No 18/A",
-   "phone": "0476 227 8008",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Özcan Eczanesi",
+   "address": "Özgür Mahallesi Genç Osman Caddesi No:1/A Merkez/IĞDIR",
+   "phone": "0476 227 4030",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 39.923088,
-   "lng": 44.045925
+   "lat": 39.91758,
+   "lng": 44.045506
   },
   {
    "district": "Tuzluca",
-   "name": "Tuzluca Sağlık Eczanesi",
-   "address": "Cumhuriyet Mahallesi Yakup Ulutaş Caddesi No 3/C",
-   "phone": "0476 311 2323",
-   "dutyStart": "2026-12-23T18:00:00+03:00",
-   "dutyEnd": "2026-12-24T08:00:00+03:00",
+   "name": "Turan Eczanesi",
+   "address": "Cumhuriyet Mahallesi Yakup Ulutaş Caddesi No 6/17",
+   "phone": "0533 458 4976",
+   "dutyStart": "2026-12-24T18:00:00+03:00",
+   "dutyEnd": "2026-12-25T08:00:00+03:00",
    "approved": true,
-   "lat": 40.041077,
-   "lng": 43.663776
+   "lat": 40.040863,
+   "lng": 43.663521
   }
  ]
 }

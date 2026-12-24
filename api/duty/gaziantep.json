@@ -1,20 +1,20 @@
 {
  "city": "Gaziantep",
  "code": 27,
- "dutyDay": "2026-12-23",
- "updatedAt": "2026-12-23T13:36:53.316Z",
+ "dutyDay": "2026-12-24",
+ "updatedAt": "2026-12-24T13:42:43.445Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Şehitkamil",
-   "name": "İdil Gözcü Eczanesi",
-   "address": "PANCARLI MAHALLESİ 58103 NOLU CADDE NO:12A-B-C-D",
-   "phone": "0535 013 3712",
-   "dutyStart": "2026-12-23T08:30:00+03:00",
-   "dutyEnd": "2026-12-24T08:30:00+03:00",
+   "name": "Deniz Tatar Eczanesi",
+   "address": "EMEK MAHALLESİ ŞAKİR SABRİ CADDESİ NO:14B",
+   "phone": "0342 322 2121",
+   "dutyStart": "2026-12-24T08:30:00+03:00",
+   "dutyEnd": "2026-12-25T08:30:00+03:00",
    "approved": true,
-   "lat": 37.080173,
-   "lng": 37.350674
+   "lat": 37.074261,
+   "lng": 37.350868
   }
  ]
 }

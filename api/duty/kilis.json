@@ -1,15 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-23",
- "updatedAt": "2026-12-23T21:22:43.116Z",
+ "dutyDay": "2026-12-24",
+ "updatedAt": "2026-12-24T13:44:45.001Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Sağıroğlu Eczanesi",
-   "address": "Nedim Ökmen Mahallesi Ali Metin Dirim Tekin Caddesi No:17/D",
-   "phone": "03488139100",
+   "name": "Savranli Eczanesi",
+   "address": "Kartalbey Mahallesi Mustafa Baytaz Caddesi No:35 (ESKİ KİLİS LİSESİ CİVARI)",
+   "phone": "03488223633",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
