@@ -2,31 +2,9 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T15:38:11.265Z",
+ "updatedAt": "2026-12-25T16:30:34.618Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Tralles Eczanesi",
-   "address": "EFELER MAH. ALAÇAM CAD. NO:12/A (KADIN DOĞUM HASTANESİ ARKA ÇIKIŞ KAPISI KARŞISI)",
-   "phone": "02562123432",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.8433,
-   "lng": 27.831673
-  },
-  {
-   "district": "Merkez",
-   "name": "Özben Eczanesi",
-   "address": "HASAN EFENDİ MAH. KIZILAY CAD. NO:20/C ( AYDIN DEVLET HASTANESİ ACİL ÇIKIŞI - ASKERLİK ŞUBE ÇAPRAZ KARŞISI )",
-   "phone": "02562129296",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.849473,
-   "lng": 27.838342
-  },
   {
    "district": "Merkez",
    "name": "Topçuoğlu Eczanesi",
@@ -48,6 +26,28 @@
    "approved": true,
    "lat": 37.845347,
    "lng": 27.844262
+  },
+  {
+   "district": "Merkez",
+   "name": "Tralles Eczanesi",
+   "address": "EFELER MAH. ALAÇAM CAD. NO:12/A (KADIN DOĞUM HASTANESİ ARKA ÇIKIŞ KAPISI KARŞISI)",
+   "phone": "02562123432",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.8433,
+   "lng": 27.831673
+  },
+  {
+   "district": "Merkez",
+   "name": "Özben Eczanesi",
+   "address": "HASAN EFENDİ MAH. KIZILAY CAD. NO:20/C ( AYDIN DEVLET HASTANESİ ACİL ÇIKIŞI - ASKERLİK ŞUBE ÇAPRAZ KARŞISI )",
+   "phone": "02562129296",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.849473,
+   "lng": 27.838342
   },
   {
    "district": "Kuşadası",
