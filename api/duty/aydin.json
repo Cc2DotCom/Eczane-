@@ -2,9 +2,20 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T16:30:34.618Z",
+ "updatedAt": "2026-12-25T19:20:08.020Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Özben Eczanesi",
+   "address": "HASAN EFENDİ MAH. KIZILAY CAD. NO:20/C ( AYDIN DEVLET HASTANESİ ACİL ÇIKIŞI - ASKERLİK ŞUBE ÇAPRAZ KARŞISI )",
+   "phone": "02562129296",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.849473,
+   "lng": 27.838342
+  },
   {
    "district": "Merkez",
    "name": "Topçuoğlu Eczanesi",
@@ -37,17 +48,6 @@
    "approved": true,
    "lat": 37.8433,
    "lng": 27.831673
-  },
-  {
-   "district": "Merkez",
-   "name": "Özben Eczanesi",
-   "address": "HASAN EFENDİ MAH. KIZILAY CAD. NO:20/C ( AYDIN DEVLET HASTANESİ ACİL ÇIKIŞI - ASKERLİK ŞUBE ÇAPRAZ KARŞISI )",
-   "phone": "02562129296",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.849473,
-   "lng": 27.838342
   },
   {
    "district": "Kuşadası",
