@@ -1,15 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T21:20:23.545Z",
+ "dutyDay": "2026-12-25",
+ "updatedAt": "2026-12-25T13:36:29.799Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Savranli Eczanesi",
-   "address": "Kartalbey Mahallesi Mustafa Baytaz Caddesi No:35 (ESKİ KİLİS LİSESİ CİVARI)",
-   "phone": "03488223633",
+   "name": "Sipahi Eczanesi",
+   "address": "CUMHURIYET CAD.BAYTAZZADE ISHANI BITISIGI NO:46",
+   "phone": "03488133458",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

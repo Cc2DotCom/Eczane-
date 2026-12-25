@@ -1,53 +1,53 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T13:43:21.702Z",
+ "dutyDay": "2026-12-25",
+ "updatedAt": "2026-12-25T13:35:01.992Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Kaman",
-   "name": "Defne Eczanesi",
-   "address": "SARIUŞAĞI MAH.TURGUT ASLAN CAD.233 SOK.NO:28/M KAMAN/KIRŞEHİR",
-   "phone": "0386 712 8208",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
+   "name": "Akdeniz Eczanesi",
+   "address": "GAFFAR MAH.İSTİKLAL CAD. NO: 22 KAMAN / KIRŞEHİR",
+   "phone": "0386 712 2646",
+   "dutyStart": "2026-12-25T18:00:00+03:00",
+   "dutyEnd": "2026-12-26T08:00:00+03:00",
    "approved": true,
-   "lat": 39.356281,
-   "lng": 33.726513
+   "lat": 39.358501,
+   "lng": 33.72427
   },
   {
    "district": "Merkez",
-   "name": "Beyaz Eczanesi",
-   "address": "MEDRESE MAH.DR.İBRAHİM YAĞIZ CAD. ÖZ KENT SİTESİ NO:2/5 MERKEZ / KIRŞEHİR",
-   "phone": "0386 212 1416",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
+   "name": "Kismet Eczanesi",
+   "address": "YENİCE MAH.ŞEHİT ÜSTEĞMEN KERAMETTİN GÖK BUL.NO:22",
+   "phone": "0386 212 7906",
+   "dutyStart": "2026-12-25T18:00:00+03:00",
+   "dutyEnd": "2026-12-26T08:00:00+03:00",
    "approved": true,
-   "lat": 39.146481,
-   "lng": 34.162876
+   "lat": 39.138706,
+   "lng": 34.170586
   },
   {
    "district": "Merkez",
-   "name": "Tiryaki Eczanesi",
-   "address": "MEDRESE MAH.91. SOKAK ANALI APT. NO:3/B MERKEZ KIRŞEHİR",
-   "phone": "0386 214 3228",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
+   "name": "Şahin Eczanesi",
+   "address": "BAĞBAŞI MAH. HAKI GÖÇEN CAD. CAMIZOĞLU SUİTES APT. NO:64/A KIRŞEHİR",
+   "phone": "0530 090 0531",
+   "dutyStart": "2026-12-25T18:00:00+03:00",
+   "dutyEnd": "2026-12-26T08:00:00+03:00",
    "approved": true,
-   "lat": 39.143673,
-   "lng": 34.163815
+   "lat": 39.14439,
+   "lng": 34.146832
   },
   {
    "district": "Mucur",
-   "name": "Kayış Eczanesi",
-   "address": "ENVERPAŞA CAD. NO:10 MUCUR / KIRŞEHİR",
-   "phone": "0386 812 3770",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
+   "name": "Şifa Eczanesi",
+   "address": "YENİCE MAH. ENVER PAŞA CAD.NO:3/G MUCUR / KIRŞEHİR",
+   "phone": "0386 812 4065",
+   "dutyStart": "2026-12-25T18:00:00+03:00",
+   "dutyEnd": "2026-12-26T08:00:00+03:00",
    "approved": true,
-   "lat": 39.063202,
-   "lng": 34.376335
+   "lat": 39.063198,
+   "lng": 34.376034
   }
  ]
 }

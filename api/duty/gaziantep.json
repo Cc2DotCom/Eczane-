@@ -1,20 +1,10 @@
 {
  "city": "Gaziantep",
  "code": 27,
- "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T13:42:43.445Z",
+ "dutyDay": "2026-12-25",
+ "updatedAt": "2026-12-25T13:34:24.456Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Şehitkamil",
-   "name": "Deniz Tatar Eczanesi",
-   "address": "EMEK MAHALLESİ ŞAKİR SABRİ CADDESİ NO:14B",
-   "phone": "0342 322 2121",
-   "dutyStart": "2026-12-24T08:30:00+03:00",
-   "dutyEnd": "2026-12-25T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.074261,
-   "lng": 37.350868
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

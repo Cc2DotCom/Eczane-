@@ -1,42 +1,42 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-24",
- "updatedAt": "2026-12-24T13:44:16.217Z",
+ "dutyDay": "2026-12-25",
+ "updatedAt": "2026-12-25T13:35:58.838Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Rozerin Eczanesi",
-   "address": "Çınarlı Mah. Şehitler Cad. Dış Kapı No 87/C",
-   "phone": "0506 137 7480",
-   "dutyStart": "2026-12-24T18:00:00+03:00",
-   "dutyEnd": "2026-12-25T10:00:00+03:00",
+   "name": "Sevda Eczanesi",
+   "address": "Kışla Mah. Şehitler Cad. Dış Kapı 2D",
+   "phone": "0530 497 2135",
+   "dutyStart": "2026-12-25T18:00:00+03:00",
+   "dutyEnd": "2026-12-26T10:00:00+03:00",
    "approved": true,
-   "lat": 39.017582,
-   "lng": 43.352448
+   "lat": 39.027435,
+   "lng": 43.357784
   },
   {
    "district": "Gürpınar",
-   "name": "Güzelsu Eczanesi",
-   "address": "Akpınar Mah. Mezbaha Cad. No:1",
-   "phone": "0531 701 7064",
-   "dutyStart": "2026-12-24T16:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
+   "name": "Hekimoğlu Eczanesi",
+   "address": "Cumhuriyet Mah. Belediye Sok. No:2/E",
+   "phone": "0546 895 1664",
+   "dutyStart": "2026-12-25T16:00:00+03:00",
+   "dutyEnd": "2026-12-26T08:00:00+03:00",
    "approved": true,
-   "lat": 38.335182,
-   "lng": 43.411015
+   "lat": 38.323509,
+   "lng": 43.404919
   },
   {
    "district": "Muradiye",
-   "name": "Hayat Eczanesi",
-   "address": "Yenişehir Mah. Hastane Cad. NO: 31",
-   "phone": "0432 451 2032",
-   "dutyStart": "2026-12-24T17:00:00+03:00",
-   "dutyEnd": "2026-12-25T08:00:00+03:00",
+   "name": "Merkez Eczanesi",
+   "address": "Yenişehir Mah. Hastane Cad. Dış Kapı No: 39-41",
+   "phone": "0552 076 4944",
+   "dutyStart": "2026-12-25T17:00:00+03:00",
+   "dutyEnd": "2026-12-26T08:00:00+03:00",
    "approved": true,
-   "lat": 38.989517,
-   "lng": 43.760262
+   "lat": 38.989384,
+   "lng": 43.76009
   }
  ]
 }
