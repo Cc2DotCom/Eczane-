@@ -2,7 +2,7 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T13:34:31.674Z",
+ "updatedAt": "2026-12-25T14:16:26.035Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
@@ -18,17 +18,6 @@
   },
   {
    "district": "Yüksekova",
-   "name": "Veysel Eczanesi",
-   "address": "İNANLI MAH.İNANLI CAD.NO:314/1A",
-   "phone": "04383513300",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.567384,
-   "lng": 44.228776
-  },
-  {
-   "district": "Yüksekova",
    "name": "Beşer Eczanesi",
    "address": "CUMHURİYET MAH.KANİHAYDAR CAD.NO:95/A",
    "phone": "05336883430",
@@ -37,6 +26,17 @@
    "approved": true,
    "lat": 37.56075,
    "lng": 44.295489
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Veysel Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:314/1A",
+   "phone": "04383513300",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.567384,
+   "lng": 44.228776
   },
   {
    "district": "Çukurca",
