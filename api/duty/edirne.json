@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T19:20:25.123Z",
+ "updatedAt": "2026-12-25T21:21:23.458Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -15,17 +15,6 @@
    "approved": true,
    "lat": 41.652729,
    "lng": 26.605189
-  },
-  {
-   "district": "Merkez",
-   "name": "Koray Eczanesi",
-   "address": "SABUNİ MAH. FUZULİ SOK. NO:7",
-   "phone": "02842126329",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.675372,
-   "lng": 26.554119
   },
   {
    "district": "Merkez",
