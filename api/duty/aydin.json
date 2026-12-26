@@ -2,7 +2,7 @@
  "city": "Aydın",
  "code": 9,
  "dutyDay": "2026-12-26",
- "updatedAt": "2026-12-26T14:50:15.337Z",
+ "updatedAt": "2026-12-26T15:39:44.848Z",
  "source": "Aydın Eczacı Odası",
  "pharmacies": [
   {
@@ -301,17 +301,6 @@
    "approved": true,
    "lat": 37.853022,
    "lng": 28.051683
-  },
-  {
-   "district": "Köşk",
-   "name": "Kaya Eczanesi",
-   "address": "ÇARŞI MAH. BAŞÇAYIR CAD. NO:10",
-   "phone": "02564613142",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.852571,
-   "lng": 28.052466
   },
   {
    "district": "Kuyucak",

@@ -2,7 +2,7 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-26",
- "updatedAt": "2026-12-26T14:50:45.182Z",
+ "updatedAt": "2026-12-26T15:40:11.928Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
@@ -37,17 +37,6 @@
    "approved": true,
    "lat": 37.56651,
    "lng": 44.228018
-  },
-  {
-   "district": "Çukurca",
-   "name": "Doğa Eczanesi",
-   "address": "YEŞİLÇEŞME MAH.CUMHURİYET CAD.NO:117/2",
-   "phone": "05447884036",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.247561,
-   "lng": 43.610652
   },
   {
    "district": "Şemdinli",
