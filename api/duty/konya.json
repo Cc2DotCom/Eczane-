@@ -1,8 +1,8 @@
 {
  "city": "Konya",
  "code": 42,
- "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T13:35:07.690Z",
+ "dutyDay": "2026-12-26",
+ "updatedAt": "2026-12-26T12:52:54.932Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,8 +10,8 @@
    "name": "Ayşe Adam Eczanesi",
    "address": "Akıncılar Mahallesi Akıncılar Mevlana Caddesi No:8B",
    "phone": "0332 638 0277",
-   "dutyStart": "2026-12-25T08:30:00+03:00",
-   "dutyEnd": "2026-12-26T08:30:00+03:00",
+   "dutyStart": "2026-12-26T08:30:00+03:00",
+   "dutyEnd": "2026-12-27T08:30:00+03:00",
    "approved": true,
    "lat": 38.409306,
    "lng": 32.89003
@@ -21,66 +21,66 @@
    "name": "Zeynep Eczanesi",
    "address": "Doğanbey Mahallesi Doğanbey Caddesi No:33C",
    "phone": "0332 525 1219",
-   "dutyStart": "2026-12-25T08:30:00+03:00",
-   "dutyEnd": "2026-12-26T08:30:00+03:00",
+   "dutyStart": "2026-12-26T08:30:00+03:00",
+   "dutyEnd": "2026-12-27T08:30:00+03:00",
    "approved": true,
    "lat": 37.800148,
    "lng": 31.892521
   },
   {
    "district": "Meram",
-   "name": "Tolga Eczanesi",
-   "address": "Alpaslan Mahallesi Ayşe Kemerşah Caddesi No:11A-11B",
-   "phone": "0332 357 0560",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "name": "Pinarin Eczanesi",
+   "address": "Aymanas Mah. Argıthan Sok. No: 30D",
+   "phone": "0332 357 7785",
+   "dutyStart": "2026-12-26T18:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
-   "lat": 37.836269,
-   "lng": 32.505211
+   "lat": 37.847111,
+   "lng": 32.500103
   },
   {
    "district": "Selçuklu",
-   "name": "Efe Eczanesi",
-   "address": "Sancak Mahallesi Şule Sokak Ihlamur Konutları No:17F",
-   "phone": "0332 255 5219",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "name": "Arslangil Eczanesi",
+   "address": "Akademi Mahallesi Şehit Ethem Barış Sokak No:2",
+   "phone": "0332 341 1188",
+   "dutyStart": "2026-12-26T18:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
-   "lat": 37.958336,
-   "lng": 32.525497
+   "lat": 38.001377,
+   "lng": 32.492641
   },
   {
    "district": "Selçuklu",
-   "name": "Eyüp Eczanesi",
-   "address": "Selahaddini Eyyubi Mahallesi, Ahmed Yesevi Caddesi, No: 22C",
-   "phone": "0542 626 3683",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "name": "Hakyemez Eczanesi",
+   "address": "Sancak Mahallesi Taçmahal Caddesi No:22D",
+   "phone": "0332 255 4147",
+   "dutyStart": "2026-12-26T18:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
-   "lat": 37.959263,
-   "lng": 32.47905
+   "lat": 37.95776,
+   "lng": 32.526237
   },
   {
    "district": "Selçuklu",
-   "name": "Yunus Emre Eczanesi",
-   "address": "Dumlupınar Mahallesi Uygarlık Sok. No:4C-4D",
-   "phone": "0332 352 2322",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "name": "Mutluluk Eczanesi",
+   "address": "Buhara Mahallesi Edipoğlu Caddesi B Blok No:131D",
+   "phone": "0543 846 1615",
+   "dutyStart": "2026-12-26T18:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
-   "lat": 37.927521,
-   "lng": 32.504902
+   "lat": 37.94194,
+   "lng": 32.489548
   },
   {
    "district": "Seydişehir",
-   "name": "Deva Eczanesi",
-   "address": "Hacıseyitali Mahallesi Hürriyet caddesi No:6D",
-   "phone": "0332 582 4859",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "name": "Zülal Eczanesi",
+   "address": "Anabağlar Mahallesi Prof. Dr. Necmettin Erbakan Caddesi No:17J",
+   "phone": "0332 582 9966",
+   "dutyStart": "2026-12-26T18:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
-   "lat": 37.41946,
-   "lng": 31.845934
+   "lat": 37.430511,
+   "lng": 31.829679
   }
  ]
 }

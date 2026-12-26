@@ -1,53 +1,53 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T13:36:22.257Z",
+ "dutyDay": "2026-12-26",
+ "updatedAt": "2026-12-26T12:54:08.847Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Aralık",
-   "name": "Özlem Eczanesi",
-   "address": "Köprüler Mahallesi, Atatürk Caddesi, No: 29/A",
-   "phone": "0476 411 2244",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "name": "Can Eczanesi",
+   "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
+   "phone": "0551 230 5253",
+   "dutyStart": "2026-12-26T13:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
-   "lat": 39.874458,
-   "lng": 44.515343
+   "lat": 39.871346,
+   "lng": 44.514355
   },
   {
    "district": "Aralık",
    "name": "Yavuz Eczanesi",
    "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
    "phone": "0476 227 7475",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "dutyStart": "2026-12-26T13:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
    "lat": 39.873154,
    "lng": 44.515427
   },
   {
    "district": "Merkez",
-   "name": "Doğan Eczanesi",
-   "address": "14 Kasım Mahallesi",
-   "phone": "0476 502 0000",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "name": "Reyhan Eczanesi",
+   "address": "14 Kasım Mahallesi İlham Aliyev Caddesi No 136/A",
+   "phone": "0542 731 4902",
+   "dutyStart": "2026-12-26T13:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
-   "lat": 39.936607,
-   "lng": 44.073162
+   "lat": 39.936527,
+   "lng": 44.071953
   },
   {
    "district": "Tuzluca",
-   "name": "Tuzluca Doğa Eczanesi",
-   "address": "Cumhuriyet Mahallesi Yakup Ulutaş Caddesi No 3/C",
-   "phone": "0476 311 2211",
-   "dutyStart": "2026-12-25T18:00:00+03:00",
-   "dutyEnd": "2026-12-26T08:00:00+03:00",
+   "name": "İrem Eczanesi",
+   "address": "Yukarı Mahallesi Iğdır Caddesi No 74/B",
+   "phone": "0507 714 4357",
+   "dutyStart": "2026-12-26T13:00:00+03:00",
+   "dutyEnd": "2026-12-27T08:00:00+03:00",
    "approved": true,
-   "lat": 40.041077,
-   "lng": 43.663799
+   "lat": 40.040417,
+   "lng": 43.662785
   }
  ]
 }

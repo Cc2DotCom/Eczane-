@@ -1,86 +1,97 @@
 {
  "city": "Edirne",
  "code": 22,
- "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T21:21:23.458Z",
+ "dutyDay": "2026-12-26",
+ "updatedAt": "2026-12-26T12:51:53.517Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "İnci Eczanesi",
-   "address": "SULTAN 1. MURAT DEVLET HASTANESİ KARŞISI FATİH MAH. ALPARSLAN TÜRKEŞ CAD.BİNA NO:14 İŞYERİ NO:79",
-   "phone": "02845020702",
+   "name": "Dınçer Eczanesi",
+   "address": "SÜKRÜPASA MAH. BAHRIYE ÜÇOK CAD. GELİBOLU SOK.NO.4 EDİRNE",
+   "phone": "02842137388",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.652729,
-   "lng": 26.605189
+   "lat": 41.669429,
+   "lng": 26.584898
   },
   {
    "district": "Merkez",
-   "name": "Gizem Birkan Eczanesi",
-   "address": "ABDURRAHMAN MAH. ATATÜRK BULVARI NO:235 ERASTA AVM 1. BODRUM KAT B01-4 EDİRNE",
-   "phone": "02842356125",
+   "name": "Güven Eczanesi",
+   "address": "SARAÇLAR CAD. NO:9",
+   "phone": "2842251543",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.665957,
-   "lng": 26.570666
+   "lat": 41.676425,
+   "lng": 26.552976
+  },
+  {
+   "district": "Merkez",
+   "name": "Kutlutaş Eczanesi",
+   "address": "KOCASINAN MAH. ÇAMLIK KONUTLARI C BLOK NO:11 EDİRNE",
+   "phone": "02842350085",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 41.65103,
+   "lng": 26.59391
   },
   {
    "district": "Enez",
-   "name": "Saygin Eczanesi",
-   "address": "GAZI ÖMERBEY MAH. KALE CAD. NO:11",
-   "phone": "2848116147",
+   "name": "Hayat Eczanesi",
+   "address": "YENI MAH.MILLI EGEMENLIK CAD. NO:9/A",
+   "phone": "2848116564",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.724814,
-   "lng": 26.084344
+   "lat": 40.724876,
+   "lng": 26.086899
   },
   {
    "district": "Havsa",
-   "name": "Gün Eczanesi",
-   "address": "HACI ISA MAH.23 KASIM CAD. NO:22/F",
-   "phone": "05334610130",
+   "name": "Petek Eczanesi",
+   "address": "CUMHURİYET MAH. FATİH CAD. NO:95/F",
+   "phone": "02843361122",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.549489,
-   "lng": 26.821152
+   "lat": 41.545963,
+   "lng": 26.829652
   },
   {
    "district": "İpsala",
-   "name": "Uysal Eczanesi",
-   "address": "BAYRAMBEY MAH.HASTANE CAD. NO:5",
-   "phone": "2846161604",
+   "name": "Çitil Eczanesi",
+   "address": "KAPUCU MAH. KURTULUŞ CAD. NO:167/B İPSALA",
+   "phone": "02846164040",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.922008,
-   "lng": 26.38486
+   "lat": 40.928146,
+   "lng": 26.391578
   },
   {
    "district": "Keşan",
-   "name": "Türkkal Eczanesi",
-   "address": "AŞAĞI ZAFERİYE MAH.EVREŞE CD.1.E/BLOK NO:2 KEŞAN",
-   "phone": "02847149344",
+   "name": "Mankaliye Eczanesi",
+   "address": "CUMHURİYET MAH. MUHTAR SOK.MUZAFFER GÜVEN APT.NO:6/A KEŞAN",
+   "phone": "02847146162",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 40.84097,
-   "lng": 26.629299
+   "lat": 40.847304,
+   "lng": 26.640658
   },
   {
    "district": "Lalapaşa",
-   "name": "Yaren Eczanesi",
-   "address": "MERKEZ MAH. ŞEHİT ER AHMET BİNGÖL SOK. NO:1/D LALAPAŞA",
-   "phone": "02843214082",
+   "name": "Sevil Eczanesi",
+   "address": "CUMHURIYET CAD.NO:36/B",
+   "phone": "2843214032",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.839159,
-   "lng": 26.735825
+   "lat": 41.839311,
+   "lng": 26.732826
   },
   {
    "district": "Meriç",
@@ -95,14 +106,14 @@
   },
   {
    "district": "Uzunköprü",
-   "name": "Müge Eczanesi",
-   "address": "MURADIYE MAH.GAZİ TURHAN BEY CAD. ALTINKOZA SİT. NO:65 C BLOK KAT:1",
-   "phone": "02815132161",
+   "name": "Gencan Eczanesi",
+   "address": "HABİP HOCA MAH.YUSUF KİREZ SOK NO:8",
+   "phone": "02845135575",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 41.26499,
-   "lng": 26.691048
+   "lat": 41.260305,
+   "lng": 26.685897
   },
   {
    "district": "Süloğlu",

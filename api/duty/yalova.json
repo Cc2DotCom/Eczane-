@@ -1,75 +1,75 @@
 {
  "city": "Yalova",
  "code": 77,
- "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T13:36:24.209Z",
+ "dutyDay": "2026-12-26",
+ "updatedAt": "2026-12-26T12:54:10.639Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Altınova",
-   "name": "Büşra Eczanesi",
-   "address": "HÜRRİYET MAH. BAĞDAT CAD. NO:42/8-9",
-   "phone": "0226 461 3323",
-   "dutyStart": "2026-12-25T19:00:00+03:00",
-   "dutyEnd": "2026-12-26T09:00:00+03:00",
+   "name": "Duru Eczanesi",
+   "address": "CUMHURİYET MAH. AHMET TAMER CAD. NO:2/1",
+   "phone": "0545 481 9372",
+   "dutyStart": "2026-12-26T09:00:00+03:00",
+   "dutyEnd": "2026-12-27T09:00:00+03:00",
    "approved": true,
-   "lat": 40.689671,
-   "lng": 29.504175
+   "lat": 40.699055,
+   "lng": 29.511776
   },
   {
    "district": "Armutlu",
    "name": "Arda Eczanesi",
    "address": "KARŞIYAKA MAH. OKUL CAD. NO:3/A",
    "phone": "0226 531 2896",
-   "dutyStart": "2026-12-25T19:00:00+03:00",
-   "dutyEnd": "2026-12-26T09:00:00+03:00",
+   "dutyStart": "2026-12-26T09:00:00+03:00",
+   "dutyEnd": "2026-12-27T09:00:00+03:00",
    "approved": true,
    "lat": 40.519695,
    "lng": 28.827698
   },
   {
    "district": "Çınarcık",
-   "name": "Liman Eczanesi",
-   "address": "TAŞLİMAN MAH. TURGUT KURT CAD. YONCA APT. NO:26/A",
-   "phone": "0226 245 6805",
-   "dutyStart": "2026-12-25T19:00:00+03:00",
-   "dutyEnd": "2026-12-26T09:00:00+03:00",
+   "name": "Banu Eczanesi",
+   "address": "HARMANLAR MAH. VALİ AKI CAD.. NO:3/A",
+   "phone": "0226 246 0889",
+   "dutyStart": "2026-12-26T09:00:00+03:00",
+   "dutyEnd": "2026-12-27T09:00:00+03:00",
    "approved": true,
-   "lat": 40.646946,
-   "lng": 29.125561
+   "lat": 40.645473,
+   "lng": 29.118547
   },
   {
    "district": "Çiftlikköy",
-   "name": "Pembe Mavi Eczanesi",
-   "address": "SAHİL MAH. ÇİÇEKÇİ SOK.NO:17/1",
-   "phone": "0226 504 0244",
-   "dutyStart": "2026-12-25T19:00:00+03:00",
-   "dutyEnd": "2026-12-26T09:00:00+03:00",
+   "name": "Deniz Eczanesi",
+   "address": "SAHİL MAH. YALI CAD. NO:22/7",
+   "phone": "0226 352 8017",
+   "dutyStart": "2026-12-26T09:00:00+03:00",
+   "dutyEnd": "2026-12-27T09:00:00+03:00",
    "approved": true,
-   "lat": 40.66597,
-   "lng": 29.320066
+   "lat": 40.664959,
+   "lng": 29.312466
   },
   {
    "district": "Merkez",
-   "name": "Aksoy Eczanesi",
-   "address": "SÜLEYMAN BEY MAH. MİMAR SİNAN CAD. NO:131/A",
-   "phone": "0226 814 7887",
-   "dutyStart": "2026-12-25T19:00:00+03:00",
-   "dutyEnd": "2026-12-26T09:00:00+03:00",
+   "name": "Ayhan Eczanesi",
+   "address": "İSMET PAŞA MAH. ÇAĞATAY SOK. NO:4/1",
+   "phone": "0226 800 0400",
+   "dutyStart": "2026-12-26T09:00:00+03:00",
+   "dutyEnd": "2026-12-27T09:00:00+03:00",
    "approved": true,
-   "lat": 40.658436,
-   "lng": 29.27879
+   "lat": 40.656815,
+   "lng": 29.301407
   },
   {
    "district": "Merkez",
-   "name": "Deva Eczanesi",
-   "address": "RÜSTEMPAŞA MAH. CUMHURİYET CAD. NO:60/B",
-   "phone": "0226 812 9751",
-   "dutyStart": "2026-12-25T19:00:00+03:00",
-   "dutyEnd": "2026-12-26T09:00:00+03:00",
+   "name": "Emre Eczanesi",
+   "address": "BAHÇELİEVLER MAH TURHAN KOÇAL CAD. NO:20/A",
+   "phone": "0226 813 5857",
+   "dutyStart": "2026-12-26T09:00:00+03:00",
+   "dutyEnd": "2026-12-27T09:00:00+03:00",
    "approved": true,
-   "lat": 40.655567,
-   "lng": 29.270706
+   "lat": 40.654461,
+   "lng": 29.26288
   }
  ]
 }

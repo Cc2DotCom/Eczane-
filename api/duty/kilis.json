@@ -1,15 +1,26 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T21:21:52.694Z",
+ "dutyDay": "2026-12-26",
+ "updatedAt": "2026-12-26T12:54:15.947Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Sipahi Eczanesi",
-   "address": "CUMHURIYET CAD.BAYTAZZADE ISHANI BITISIGI NO:46",
-   "phone": "03488133458",
+   "name": "Öndeş Eczanesi",
+   "address": "Atatürk Mahallesi Atasoy Sokağı No:4/3 (ÇENGEL 112 CİVARI)",
+   "phone": "03488139962",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Zeynel Polat Eczanesi",
+   "address": "Tekye Mahallesi Mevlevihane Sokak No:2 (CUMHURİYET MEY. CİVARI)",
+   "phone": "03488020607",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

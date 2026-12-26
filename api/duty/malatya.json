@@ -1,15 +1,26 @@
 {
  "city": "Malatya",
  "code": 44,
- "dutyDay": "2026-12-25",
- "updatedAt": "2026-12-25T21:21:42.604Z",
+ "dutyDay": "2026-12-26",
+ "updatedAt": "2026-12-26T12:53:00.285Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Akademi Eczanesi",
-   "address": "FIRAT MAH HASTANE CAD NO:60 BATTALGAZİ DEVLET HASTANESİ KARŞISI",
-   "phone": "05443256121",
+   "name": "Firat Eczanesi",
+   "address": "B.GAZİ DEVLET HAST. ACİL YOKUŞUNUN ALT CADDESİ[ ESKİ KAPALI YÜZME HAVUZU KARŞISI]GÜNDOĞDU CAD.ZAFER MAH. NO 37\\B",
+   "phone": "04223252200",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3505957,
+   "lng": 38.3305271
+  },
+  {
+   "district": "Merkez",
+   "name": "Çevre Eczanesi",
+   "address": "İSTASYON CAD. EMNİYET MÜDÜRLÜĞÜ KARŞISI",
+   "phone": "5376579860",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
@@ -18,47 +29,36 @@
   },
   {
    "district": "Merkez",
-   "name": "Bakan Eczanesi",
-   "address": "Doğa cadde avm karşısı gözde hastanesi yanı",
-   "phone": "05010599454",
+   "name": "Selçuk Eczanesi",
+   "address": "FAHRİ KAYAHAN - MIHLIDUT CAD. NO: 3/C - ŞAMPİYON KOKOREÇ KARŞISI -",
+   "phone": "04225038245",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.333591,
+   "lng": 38.2800727
+  },
+  {
+   "district": "Merkez",
+   "name": "Melis Eczanesi",
+   "address": "ÇAVUŞOĞLU MH BOZTEPE CD. NO:79 ÇAVUŞOĞLU ASM KARŞISI",
+   "phone": "04223231601",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
    "lat": null,
    "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "İlayda Eczanesi",
-   "address": "ÖZALPER MAH YENİBAHAR CAD. KONGRE KÜLTÜR MERKEZİ ARKASI",
-   "phone": "05055275244",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Kuyuönü Eczanesi",
-   "address": "AŞAĞIBAĞLAR MAH.7. NOTERLİK KARŞISI KUYUÖNÜ MALET'DEN 100MT AŞAĞI",
-   "phone": "04225041616",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3301608,
-   "lng": 38.2939033
   },
   {
    "district": "Battalgazi",
-   "name": "Atalan Eczanesi",
-   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. NO 15/A ESKİMALATYA SEMT POLK. KARŞISI BATTALGAZİ/MALATYA",
-   "phone": "05343370444",
+   "name": "Aksu Eczanesi",
+   "address": "ALACAKAPI MAH. KIRKGÖZ CAD. 15/B ESKİMALATYA SEMT POLİKLİNİĞİ KARŞISI",
+   "phone": "05064433444",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 38.4267751,
-   "lng": 38.3668196
+   "lat": 38.4265267,
+   "lng": 38.3666997
   }
  ],
  "sourceUrl": "https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler"
