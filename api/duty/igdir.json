@@ -1,8 +1,8 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2026-12-26",
- "updatedAt": "2026-12-26T12:54:08.847Z",
+ "dutyDay": "2026-12-27",
+ "updatedAt": "2026-12-27T13:03:52.216Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
@@ -10,44 +10,55 @@
    "name": "Can Eczanesi",
    "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
    "phone": "0551 230 5253",
-   "dutyStart": "2026-12-26T13:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
    "approved": true,
    "lat": 39.871346,
    "lng": 44.514355
   },
   {
    "district": "Aralık",
-   "name": "Yavuz Eczanesi",
-   "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
-   "phone": "0476 227 7475",
-   "dutyStart": "2026-12-26T13:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "name": "Özlem Eczanesi",
+   "address": "Köprüler Mahallesi, Atatürk Caddesi, No: 29/A",
+   "phone": "0476 411 2244",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
    "approved": true,
-   "lat": 39.873154,
-   "lng": 44.515427
+   "lat": 39.874458,
+   "lng": 44.515343
   },
   {
    "district": "Merkez",
-   "name": "Reyhan Eczanesi",
-   "address": "14 Kasım Mahallesi İlham Aliyev Caddesi No 136/A",
-   "phone": "0542 731 4902",
-   "dutyStart": "2026-12-26T13:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "name": "Iğdır Eczanesi",
+   "address": "Cumhuriyet Mahallesi Millet Caddesi No:26/A Merkez/IĞDIR",
+   "phone": "0553 930 1357",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
    "approved": true,
-   "lat": 39.936527,
-   "lng": 44.071953
+   "lat": 39.91861,
+   "lng": 44.046013
+  },
+  {
+   "district": "Merkez",
+   "name": "Yusufoğlu Eczanesi",
+   "address": "Emek Mah.Fatih CAD.14/D Merkez",
+   "phone": "0535 831 3604",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
+   "approved": true,
+   "lat": 39.919003,
+   "lng": 44.039597
   },
   {
    "district": "Tuzluca",
-   "name": "İrem Eczanesi",
-   "address": "Yukarı Mahallesi Iğdır Caddesi No 74/B",
-   "phone": "0507 714 4357",
-   "dutyStart": "2026-12-26T13:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "name": "Aydin Eczanesi",
+   "address": "Cumhuriyet mahallesi , sağlık ocağı yolu sokak No: 14",
+   "phone": "0538 983 0845",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
    "approved": true,
-   "lat": 40.040417,
-   "lng": 43.662785
+   "lat": 40.040909,
+   "lng": 43.663303
   }
  ]
 }

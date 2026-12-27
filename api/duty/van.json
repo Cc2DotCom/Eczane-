@@ -1,53 +1,42 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-26",
- "updatedAt": "2026-12-26T12:53:48.148Z",
+ "dutyDay": "2026-12-27",
+ "updatedAt": "2026-12-27T13:03:31.508Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Akilli Eczanesi",
-   "address": "KIŞLA MAHALLESİ İNÖNÜ CADDESİ DIŞ KAPI NO:1 B BLOK İÇ KAPI NO:8",
-   "phone": "0432 354 3192",
-   "dutyStart": "2026-12-26T13:00:00+03:00",
-   "dutyEnd": "2026-12-27T10:00:00+03:00",
+   "name": "Lavanta Eczanesi",
+   "address": "Latifiye Mah. İnönü Cad. Dış Kapı No:20",
+   "phone": "0532 281 1265",
+   "dutyStart": "2026-12-27T10:00:00+03:00",
+   "dutyEnd": "2026-12-28T10:00:00+03:00",
    "approved": true,
-   "lat": 39.02861,
-   "lng": 43.359108
+   "lat": 39.028362,
+   "lng": 43.358398
   },
   {
    "district": "Erciş",
-   "name": "Gürbüz Eczanesi",
-   "address": "KIŞLA MAH. ÇINARLI CAD. NO: 95 /2",
-   "phone": "0531 469 4668",
-   "dutyStart": "2026-12-26T13:00:00+03:00",
-   "dutyEnd": "2026-12-27T10:00:00+03:00",
+   "name": "Mervan Eczanesi",
+   "address": "Kışla Mah. Şehitler Cad. Dış Kapı No: 43AD",
+   "phone": "0541 624 1269",
+   "dutyStart": "2026-12-27T10:00:00+03:00",
+   "dutyEnd": "2026-12-28T10:00:00+03:00",
    "approved": true,
-   "lat": 39.01717,
-   "lng": 43.352261
-  },
-  {
-   "district": "Gürpınar",
-   "name": "Güleşce Eczanesi",
-   "address": "Cumhuriyet Mah. Cumhuriyet Cad. No:12B",
-   "phone": "0552 932 6392",
-   "dutyStart": "2026-12-26T08:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.323879,
-   "lng": 43.405628
+   "lat": 39.023251,
+   "lng": 43.355724
   },
   {
    "district": "Muradiye",
-   "name": "Ebrar Eczanesi",
-   "address": "Yenişehir Mah. Hastane Cad. No:10E Muradiye/VAN",
-   "phone": "0546 403 3469",
-   "dutyStart": "2026-12-26T08:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "name": "Yildiz Eczanesi",
+   "address": "Van İli Muradiye İlçe Yenişehir Mah. 117. Sok. Kapı No:5A",
+   "phone": "0541 882 2102",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T17:00:00+03:00",
    "approved": true,
-   "lat": 38.99007,
-   "lng": 43.760475
+   "lat": 38.989029,
+   "lng": 43.759991
   }
  ]
 }

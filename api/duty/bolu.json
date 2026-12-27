@@ -1,86 +1,97 @@
 {
  "city": "Bolu",
  "code": 14,
- "dutyDay": "2026-12-26",
- "updatedAt": "2026-12-26T12:51:35.277Z",
+ "dutyDay": "2026-12-27",
+ "updatedAt": "2026-12-27T13:01:20.492Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Gerede",
-   "name": "Ayperi Eczanesi",
-   "address": "Dayıoğlu Mh. Cihangir Sk. No: 6/A",
-   "phone": "0507 033 7314",
-   "dutyStart": "2026-12-26T18:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "name": "Taner Eczanesi",
+   "address": "YENİ MAH. NECİP FAZIL CAD.NO.7 GEREDE",
+   "phone": "0374 311 771_",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
    "approved": true,
-   "lat": 40.795017,
-   "lng": 32.188721
+   "lat": 40.79451,
+   "lng": 32.207851
   },
   {
    "district": "Göynük",
-   "name": "Çalık Eczanesi",
-   "address": "Yenice Mh. Selim Çapar Cd. No: 17/C",
-   "phone": "0374 451 2030",
-   "dutyStart": "2026-12-26T18:30:00+03:00",
-   "dutyEnd": "2026-12-27T08:30:00+03:00",
+   "name": "Göynük Eczanesi",
+   "address": "YENİCE MH. PROF.DR.NECMETTİN ERBAKAN CAD. NO:36/A",
+   "phone": "0374 451 6181",
+   "dutyStart": "2026-12-27T08:30:00+03:00",
+   "dutyEnd": "2026-12-28T08:30:00+03:00",
    "approved": true,
-   "lat": 40.397404,
-   "lng": 30.783382
+   "lat": 40.398647,
+   "lng": 30.78463
   },
   {
    "district": "Mengen",
-   "name": "Mengen Eczanesi",
-   "address": "TÜRKBEYLİ MAH.ATATÜRK CAD.NO:24/A",
-   "phone": "0374 356 1205",
-   "dutyStart": "2026-12-26T18:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "name": "Emir Eczanesi",
+   "address": "TÜRKBEYLİ MAHALLESİ, MUSTAFA KÖRPEOĞLU CADDESİ NO:29-MENGEN",
+   "phone": "0374 356 3536",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
    "approved": true,
-   "lat": 40.938965,
-   "lng": 32.075443
+   "lat": 40.946377,
+   "lng": 32.075371
   },
   {
    "district": "Merkez",
-   "name": "İpek Çeken Eczanesi",
-   "address": "Karaçayır Mah. Necip Fazıl Kısakürek Bulvarı Paşazade Konutları A Blok No:94/A",
-   "phone": "0374 202 2179",
-   "dutyStart": "2026-12-26T18:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:30:00+03:00",
+   "name": "Güneş Eczanesi",
+   "address": "SAĞLIK MAH.ŞEHİTLER CAD.HEKİM.SK.NO.5A/5",
+   "phone": "0537 738 1733",
+   "dutyStart": "2026-12-27T08:30:00+03:00",
+   "dutyEnd": "2026-12-28T08:30:00+03:00",
    "approved": true,
-   "lat": 40.724518,
-   "lng": 31.598253
+   "lat": 40.743465,
+   "lng": 31.608721
   },
   {
    "district": "Merkez",
-   "name": "Kiziltan Eczanesi",
-   "address": "KÜLTÜR MAH. YAVUZ SK. NO:39/10",
-   "phone": "0374 270 3914",
-   "dutyStart": "2026-12-26T18:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:30:00+03:00",
+   "name": "Mina Eczanesi",
+   "address": "SEMERKANT MAH. ERBAYRAM SOK. ÖZGÜNAYDIN APT. NO:A/5",
+   "phone": "0374 217 9566",
+   "dutyStart": "2026-12-27T08:30:00+03:00",
+   "dutyEnd": "2026-12-28T08:30:00+03:00",
    "approved": true,
-   "lat": 40.74184,
-   "lng": 31.605551
+   "lat": 40.731022,
+   "lng": 31.612886
+  },
+  {
+   "district": "Merkez",
+   "name": "Yasemin Eczanesi",
+   "address": "Sümer Mh. Cumhuriyet Cd. No: 94A/12",
+   "phone": "0374 202 2828",
+   "dutyStart": "2026-12-27T08:30:00+03:00",
+   "dutyEnd": "2026-12-28T08:30:00+03:00",
+   "approved": true,
+   "lat": 40.726711,
+   "lng": 31.593992
   },
   {
    "district": "Mudurnu",
-   "name": "Ecem Eczanesi",
-   "address": "KAYGANA MH. BOLU CD. NO:67/A",
-   "phone": "0501 054 4045",
-   "dutyStart": "2026-12-26T18:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "name": "Beyza Eczanesi",
+   "address": "Seyrancık Mah. Belediye Cd. No:1/C",
+   "phone": "0374 421 3270",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
    "approved": true,
-   "lat": 40.469223,
-   "lng": 31.209642
+   "lat": 40.465969,
+   "lng": 31.212126
   },
   {
    "district": "Yeniçağa",
-   "name": "Ayçiçeği Eczanesi",
-   "address": "ASİLBEY MAH.SULTAN REŞAT CAD.NO:82/D",
-   "phone": "0374 341 3341",
-   "dutyStart": "2026-12-26T18:00:00+03:00",
-   "dutyEnd": "2026-12-27T08:00:00+03:00",
+   "name": "Ebrar Eczanesi",
+   "address": "ASİLBEY MAH.SULTAN REŞAT CAD.NO.90",
+   "phone": "0374 356 3536",
+   "dutyStart": "2026-12-27T08:00:00+03:00",
+   "dutyEnd": "2026-12-28T08:00:00+03:00",
    "approved": true,
-   "lat": 40.770962,
-   "lng": 32.032867
+   "lat": 40.770836,
+   "lng": 32.032257
   }
  ]
 }
