@@ -2,20 +2,9 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-27",
- "updatedAt": "2026-12-27T13:02:47.101Z",
+ "updatedAt": "2026-12-27T13:56:46.515Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Dönmez Eczanesi",
-   "address": "CEVHERİZADE MAH. EMEKSİZ CD. ÖZDEN SOK. NO:45/B KÖK MOBİLYA YANI",
-   "phone": "05386190870",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 38.3438671,
-   "lng": 38.3126019
-  },
   {
    "district": "Merkez",
    "name": "Duygu Eczanesi",
@@ -26,6 +15,17 @@
    "approved": true,
    "lat": null,
    "lng": null
+  },
+  {
+   "district": "Merkez",
+   "name": "Dönmez Eczanesi",
+   "address": "CEVHERİZADE MAH. EMEKSİZ CD. ÖZDEN SOK. NO:45/B KÖK MOBİLYA YANI",
+   "phone": "05386190870",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 38.3438671,
+   "lng": 38.3126019
   },
   {
    "district": "Merkez",
