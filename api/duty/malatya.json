@@ -2,20 +2,9 @@
  "city": "Malatya",
  "code": 44,
  "dutyDay": "2026-12-27",
- "updatedAt": "2026-12-27T18:29:33.803Z",
+ "updatedAt": "2026-12-27T20:43:15.003Z",
  "source": "Malatya Eczacı Odası",
  "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Duygu Eczanesi",
-   "address": "ÇÖŞNÜK MAHALLESİ ATABEY SOKAK NO 8/2B BATTALGAZİ İLÇE SAĞLIK MÜDÜRLÜĞÜ YANI",
-   "phone": "04223711268",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
   {
    "district": "Merkez",
    "name": "Dönmez Eczanesi",
@@ -26,6 +15,17 @@
    "approved": true,
    "lat": 38.3438671,
    "lng": 38.3126019
+  },
+  {
+   "district": "Merkez",
+   "name": "Duygu Eczanesi",
+   "address": "ÇÖŞNÜK MAHALLESİ ATABEY SOKAK NO 8/2B BATTALGAZİ İLÇE SAĞLIK MÜDÜRLÜĞÜ YANI",
+   "phone": "04223711268",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": null,
+   "lng": null
   },
   {
    "district": "Merkez",
