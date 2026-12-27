@@ -2,64 +2,9 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-27",
- "updatedAt": "2026-12-27T15:16:01.561Z",
- "source": "Van Eczacı Odası",
- "pharmacies": [
-  {
-   "district": "Merkez",
-   "name": "Zagros Eczanesi",
-   "address": "PEHLİVAN MAH.ÇEVREYOLU CAD. SALİHOĞULLARI APT. 14/C",
-   "phone": "04382114000",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.573397,
-   "lng": 43.731741
-  },
-  {
-   "district": "Yüksekova",
-   "name": "Yavuz Eczanesi",
-   "address": "MEZARLIK MAH.610.SK.NO:1A ÇEVİK KUVVET KARŞISI,MEZARLIK YANI",
-   "phone": "05307334730",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.568646,
-   "lng": 44.294576
-  },
-  {
-   "district": "Çukurca",
-   "name": "Çukurca Eczanesi",
-   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
-   "phone": "4385112666",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.247182,
-   "lng": 43.613637
-  },
-  {
-   "district": "Şemdinli",
-   "name": "Nehr-i Eczanesi",
-   "address": "KARŞIYAKA MAH. CUMHURİYET CADDESİ NO:153/B",
-   "phone": "04384113041",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.309234,
-   "lng": 44.569724
-  },
-  {
-   "district": "Şemdinli",
-   "name": "Derecik Eczanesi",
-   "address": "MERKEZ MAH.VATAN CAD.NO:19/A",
-   "phone": "05380443717",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.080721,
-   "lng": 44.310393
-  }
- ],
- "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"
+ "updatedAt": "2026-12-27T16:05:36.176Z",
+ "source": "e-Devlet TİTCK",
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }
