@@ -2,9 +2,64 @@
  "city": "Hakkari",
  "code": 30,
  "dutyDay": "2026-12-28",
- "updatedAt": "2026-12-28T18:54:28.004Z",
- "source": "e-Devlet TİTCK",
- "pharmacies": [],
- "unavailable": true,
- "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
+ "updatedAt": "2026-12-28T19:58:53.916Z",
+ "source": "Van Eczacı Odası",
+ "pharmacies": [
+  {
+   "district": "Merkez",
+   "name": "Taha Eczanesi",
+   "address": "BULAK MAH.ALTAY CAD.NO:6/B",
+   "phone": "04382113034",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.576461,
+   "lng": 43.737388
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Dilan Eczanesi",
+   "address": "GÜNGÖR MAH.ANAFARTALAR CAD.NO:12",
+   "phone": "04383330669",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.570471,
+   "lng": 44.282629
+  },
+  {
+   "district": "Yüksekova",
+   "name": "Zerdali Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:314/1B HASTANE KARŞISI",
+   "phone": "05433510787",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.56775,
+   "lng": 44.229582
+  },
+  {
+   "district": "Şemdinli",
+   "name": "Şemdinli Eczanesi",
+   "address": "Karşıyaka Mah. Çevreyolu Cad.No:5/C",
+   "phone": "05461501130",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.308407,
+   "lng": 44.570159
+  },
+  {
+   "district": "Şemdinli",
+   "name": "Bahar Eczanesi",
+   "address": "MERKEZ MAH. VATAN CAD.NO:17/A",
+   "phone": "04384613122",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.306194,
+   "lng": 44.573294
+  }
+ ],
+ "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"
 }

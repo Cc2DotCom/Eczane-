@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T18:55:11.615Z",
+ "generatedAt": "2026-12-28T19:59:10.646Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,16 +63,16 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:53:13.914Z",
-   "count": 0
+   "updatedAt": "2026-12-28T19:58:17.575Z",
+   "count": 9
   },
   {
    "city": "Aydın",
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:53:28.223Z",
-   "count": 0
+   "updatedAt": "2026-12-28T19:58:22.644Z",
+   "count": 32
   },
   {
    "city": "Balıkesir",
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:53:50.104Z",
+   "updatedAt": "2026-12-28T19:58:35.988Z",
    "count": 0
   },
   {
@@ -175,8 +175,8 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:53:53.608Z",
-   "count": 0
+   "updatedAt": "2026-12-28T19:58:39.826Z",
+   "count": 11
   },
   {
    "city": "Elazığ",
@@ -207,15 +207,15 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:54:10.232Z",
-   "count": 0
+   "updatedAt": "2026-12-28T19:58:44.972Z",
+   "count": 14
   },
   {
    "city": "Gaziantep",
    "slug": "gaziantep",
    "code": 27,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:54:24.484Z",
+   "updatedAt": "2026-12-28T19:58:50.091Z",
    "count": 0
   },
   {
@@ -239,8 +239,8 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:54:28.004Z",
-   "count": 0
+   "updatedAt": "2026-12-28T19:58:53.916Z",
+   "count": 5
   },
   {
    "city": "Hatay",
@@ -351,8 +351,8 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:54:42.276Z",
-   "count": 0
+   "updatedAt": "2026-12-28T19:58:59.063Z",
+   "count": 5
   },
   {
    "city": "Manisa",
@@ -391,8 +391,8 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:54:56.551Z",
-   "count": 0
+   "updatedAt": "2026-12-28T19:59:04.268Z",
+   "count": 6
   },
   {
    "city": "Nevşehir",
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T18:55:10.895Z",
+   "updatedAt": "2026-12-28T19:59:09.367Z",
    "count": 1
   },
   {
