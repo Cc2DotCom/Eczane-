@@ -1,26 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-27",
- "updatedAt": "2026-12-27T20:43:24.150Z",
+ "dutyDay": "2026-12-28",
+ "updatedAt": "2026-12-28T17:16:31.718Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Candemir Eczanesi",
-   "address": "Mehmet Rıfat Kazancıoğlu Mahallesi Sabit Erentürk Caddesi No:24/C",
-   "phone": "03488039091",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": null,
-   "lng": null
-  },
-  {
-   "district": "Merkez",
-   "name": "Pazar Eczanesi",
-   "address": "CANPOLAT PASA MAHALLESI SABAH PAZARI CADDESI NO:2 KİLİS",
-   "phone": "03488133460",
+   "name": "Şekeroğlu Eczanesi",
+   "address": "KARA ALİ MAH. TÜRBEDAR SOK. NO:1/A (AKCURUN CİVARI)",
+   "phone": "03488138383",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

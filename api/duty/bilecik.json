@@ -1,75 +1,75 @@
 {
  "city": "Bilecik",
  "code": 11,
- "dutyDay": "2026-12-27",
- "updatedAt": "2026-12-27T13:01:15.070Z",
+ "dutyDay": "2026-12-28",
+ "updatedAt": "2026-12-28T17:13:42.600Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Bozüyük",
-   "name": "Gül Eczanesi",
-   "address": "Yeni Mahalle Dr. İsmail Bakkalcıoğlu Cad. No: 23/A BİLECİK/BOZÜYÜK",
-   "phone": "0228 315 4436",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T08:30:00+03:00",
+   "name": "Melek Eczanesi",
+   "address": "KASIMPAŞA MAH. İSMET İNÖNÜ CAD. NO.17/A",
+   "phone": "0228 314 9091",
+   "dutyStart": "2026-12-28T18:00:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
-   "lat": 39.904987,
-   "lng": 30.038195
+   "lat": 39.906361,
+   "lng": 30.038805
   },
   {
    "district": "Gölpazarı",
-   "name": "Cebeci Eczanesi",
-   "address": "İSTİKLAL MAH. FEVZİ ÇAKMAK CAD. ÇİĞDEM SOKAK NO:1",
-   "phone": "0228 411 3393",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T08:30:00+03:00",
+   "name": "Gölpazarı Eczanesi",
+   "address": "İSTİKLAL MAH. GAZİPAŞA MEYDANI NO:3/B",
+   "phone": "0228 411 3078",
+   "dutyStart": "2026-12-28T18:30:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
-   "lat": 40.282291,
-   "lng": 30.314161
+   "lat": 40.282585,
+   "lng": 30.314306
   },
   {
    "district": "Merkez",
-   "name": "İkbal Eczanesi",
-   "address": "Gazipaşa Mah. Tevfikbey Cad. No:48 BİLECİK/MERKEZ",
-   "phone": "0228 212 7117",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T08:30:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "İSTİKLAL MAH.ATATÜRK BULVARI N0:1",
+   "phone": "0228 212 2055",
+   "dutyStart": "2026-12-28T18:30:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
-   "lat": 40.142128,
-   "lng": 29.980839
+   "lat": 40.13887,
+   "lng": 29.979523
   },
   {
    "district": "Osmaneli",
-   "name": "Hayat Eczanesi",
-   "address": "HACELOĞLU MAH. HÜRRİYET CAD.NO:13/A",
-   "phone": "0228 461 2993",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T08:30:00+03:00",
+   "name": "Çınar Eczanesi",
+   "address": "CAMİKEBİR MAH. PROF DR YUNUS SÖYLET CAD. NO:31/C",
+   "phone": "0228 461 5890",
+   "dutyStart": "2026-12-28T18:30:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
-   "lat": 40.359875,
-   "lng": 30.017424
+   "lat": 40.358814,
+   "lng": 30.016235
   },
   {
    "district": "Pazaryeri",
-   "name": "Pazaryeri Çiğdem Eczanesi",
-   "address": "DEREBOĞAZ MAH. ÇARŞI MEYDANI NO:8/A",
-   "phone": "0228 381 2139",
-   "dutyStart": "2026-12-27T08:00:00+03:00",
-   "dutyEnd": "2026-12-28T08:00:00+03:00",
+   "name": "Hayat Eczanesi",
+   "address": "ÇARŞI MAH. BAHATTİN ŞEKER CAD. NO:25/A",
+   "phone": "0228 381 2044",
+   "dutyStart": "2026-12-28T18:00:00+03:00",
+   "dutyEnd": "2026-12-29T08:00:00+03:00",
    "approved": true,
-   "lat": 39.995235,
-   "lng": 29.902828
+   "lat": 39.995583,
+   "lng": 29.90451
   },
   {
    "district": "Söğüt",
-   "name": "Fatih Eczanesi",
-   "address": "KAYHAN MAH.ERTUĞRULGAZİ CAD. NO:56/1",
-   "phone": "0228 361 4544",
-   "dutyStart": "2026-12-27T08:00:00+03:00",
-   "dutyEnd": "2026-12-28T08:00:00+03:00",
+   "name": "Söğüt Eczanesi",
+   "address": "ORTA MAH.OSMANGAZİ CAD.NO:4/B",
+   "phone": "0228 361 3081",
+   "dutyStart": "2026-12-28T18:00:00+03:00",
+   "dutyEnd": "2026-12-29T08:00:00+03:00",
    "approved": true,
-   "lat": 40.019924,
-   "lng": 30.180559
+   "lat": 40.013836,
+   "lng": 30.18281
   }
  ]
 }

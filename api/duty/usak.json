@@ -1,64 +1,64 @@
 {
  "city": "Uşak",
  "code": 64,
- "dutyDay": "2026-12-27",
- "updatedAt": "2026-12-27T13:03:29.731Z",
+ "dutyDay": "2026-12-28",
+ "updatedAt": "2026-12-28T17:16:00.977Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Banaz",
-   "name": "Altındağ Eczanesi",
-   "address": "CUMHURİYET MH. FEVZİ ÇAKMAK CD. NO:10/A BANAZ",
-   "phone": "0276 315 6313",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T08:00:00+03:00",
+   "name": "Peker Eczanesi",
+   "address": "31 Ağustos mah. İbrahim Yıldız cad. No:4/C",
+   "phone": "0276 315 1539",
+   "dutyStart": "2026-12-28T18:30:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.738243,
-   "lng": 29.75489
+   "lat": 38.742516,
+   "lng": 29.750299
   },
   {
    "district": "Eşme",
    "name": "Deniz Eczanesi",
    "address": "ŞEHİTALİBEY MH. HÜKÜMET CD. NO:32/A EŞME",
    "phone": "0276 414 1842",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T18:30:00+03:00",
+   "dutyStart": "2026-12-28T18:30:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
    "lat": 38.399696,
    "lng": 28.96822
   },
   {
    "district": "Karahallı",
-   "name": "Barış Eczanesi",
-   "address": "KONAK MH. AÇIK PAZAR MEYDANI NO:33",
-   "phone": "0276 517 1770",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T18:30:00+03:00",
+   "name": "Hayat Eczanesi",
+   "address": "YENİ MH. İNÖNÜ CD. KADİFE SK. NO: 2/A",
+   "phone": "0276 517 1347",
+   "dutyStart": "2026-12-28T18:30:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.320847,
-   "lng": 29.531631
+   "lat": 38.32111,
+   "lng": 29.5329
   },
   {
    "district": "Sivaslı",
-   "name": "Keskin Eczanesi",
-   "address": "GÖLBAHÇE MH. GAZİ BULVARI NO:194 SİVASLI",
-   "phone": "0276 618 2214",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T08:30:00+03:00",
+   "name": "Türkmen Eczanesi",
+   "address": "AKINCILAR MH. UĞUR MUMCU CD.NO:46 SİVASLI",
+   "phone": "0276 618 3433",
+   "dutyStart": "2026-12-28T18:30:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.49942,
-   "lng": 29.679186
+   "lat": 38.502541,
+   "lng": 29.684546
   },
   {
    "district": "Ulubey",
-   "name": "Buket Eczanesi",
-   "address": "AŞAĞI MH. ARIKAN BEDÜK CD. NO:71/A",
-   "phone": "0276 502 3648",
-   "dutyStart": "2026-12-27T08:30:00+03:00",
-   "dutyEnd": "2026-12-28T18:30:00+03:00",
+   "name": "Toklu Eczanesi",
+   "address": "GÖLBAŞI MH. HÜRRİYET CD.NO:61/A ULUBEY",
+   "phone": "0276 716 2808",
+   "dutyStart": "2026-12-28T18:30:00+03:00",
+   "dutyEnd": "2026-12-29T08:30:00+03:00",
    "approved": true,
-   "lat": 38.41777,
-   "lng": 29.282158
+   "lat": 38.419922,
+   "lng": 29.290365
   }
  ]
 }

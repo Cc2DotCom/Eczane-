@@ -1,64 +1,64 @@
 {
  "city": "Hakkari",
  "code": 30,
- "dutyDay": "2026-12-27",
- "updatedAt": "2026-12-27T20:43:10.346Z",
+ "dutyDay": "2026-12-28",
+ "updatedAt": "2026-12-28T17:14:30.997Z",
  "source": "Van Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Zagros Eczanesi",
-   "address": "PEHLİVAN MAH.ÇEVREYOLU CAD. SALİHOĞULLARI APT. 14/C",
-   "phone": "04382114000",
+   "name": "Taha Eczanesi",
+   "address": "BULAK MAH.ALTAY CAD.NO:6/B",
+   "phone": "04382113034",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.573397,
-   "lng": 43.731741
+   "lat": 37.576461,
+   "lng": 43.737388
   },
   {
    "district": "Yüksekova",
-   "name": "Yavuz Eczanesi",
-   "address": "MEZARLIK MAH.610.SK.NO:1A ÇEVİK KUVVET KARŞISI,MEZARLIK YANI",
-   "phone": "05307334730",
+   "name": "Dilan Eczanesi",
+   "address": "GÜNGÖR MAH.ANAFARTALAR CAD.NO:12",
+   "phone": "04383330669",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.568646,
-   "lng": 44.294576
+   "lat": 37.570471,
+   "lng": 44.282629
   },
   {
-   "district": "Çukurca",
-   "name": "Çukurca Eczanesi",
-   "address": "EMIR SABAN MAH. CUMHURIYET CAD. NO:12",
-   "phone": "4385112666",
+   "district": "Yüksekova",
+   "name": "Zerdali Eczanesi",
+   "address": "İNANLI MAH.İNANLI CAD.NO:314/1B HASTANE KARŞISI",
+   "phone": "05433510787",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.247182,
-   "lng": 43.613637
-  },
-  {
-   "district": "Şemdinli",
-   "name": "Nehr-i Eczanesi",
-   "address": "KARŞIYAKA MAH. CUMHURİYET CADDESİ NO:153/B",
-   "phone": "04384113041",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 37.309234,
-   "lng": 44.569724
+   "lat": 37.56775,
+   "lng": 44.229582
   },
   {
    "district": "Şemdinli",
-   "name": "Derecik Eczanesi",
-   "address": "MERKEZ MAH.VATAN CAD.NO:19/A",
-   "phone": "05380443717",
+   "name": "Şemdinli Eczanesi",
+   "address": "Karşıyaka Mah. Çevreyolu Cad.No:5/C",
+   "phone": "05461501130",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,
-   "lat": 37.080721,
-   "lng": 44.310393
+   "lat": 37.308407,
+   "lng": 44.570159
+  },
+  {
+   "district": "Şemdinli",
+   "name": "Bahar Eczanesi",
+   "address": "MERKEZ MAH. VATAN CAD.NO:17/A",
+   "phone": "04384613122",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 37.306194,
+   "lng": 44.573294
   }
  ],
  "sourceUrl": "https://www.vaneczaciodasi.org.tr/nobetci-eczaneler"
