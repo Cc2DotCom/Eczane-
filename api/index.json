@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:16:36.398Z",
+ "generatedAt": "2026-12-28T17:41:22.501Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:13:25.330Z",
+   "updatedAt": "2026-12-28T17:40:30.057Z",
    "count": 9
   },
   {
@@ -71,7 +71,7 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:13:30.047Z",
+   "updatedAt": "2026-12-28T17:40:35.023Z",
    "count": 32
   },
   {
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:13:51.633Z",
+   "updatedAt": "2026-12-28T17:40:49.228Z",
    "count": 0
   },
   {
@@ -175,7 +175,7 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:14:07.901Z",
+   "updatedAt": "2026-12-28T17:40:53.106Z",
    "count": 11
   },
   {
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:14:19.045Z",
+   "updatedAt": "2026-12-28T17:40:57.895Z",
    "count": 14
   },
   {
@@ -215,7 +215,7 @@
    "slug": "gaziantep",
    "code": 27,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:14:23.763Z",
+   "updatedAt": "2026-12-28T17:41:02.853Z",
    "count": 0
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:14:30.997Z",
+   "updatedAt": "2026-12-28T17:41:06.768Z",
    "count": 5
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:15:17.222Z",
+   "updatedAt": "2026-12-28T17:41:11.399Z",
    "count": 5
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:15:29.843Z",
+   "updatedAt": "2026-12-28T17:41:16.352Z",
    "count": 6
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-28",
-   "updatedAt": "2026-12-28T17:16:31.718Z",
+   "updatedAt": "2026-12-28T17:41:21.263Z",
    "count": 1
   },
   {
