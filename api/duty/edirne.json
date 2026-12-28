@@ -2,7 +2,7 @@
  "city": "Edirne",
  "code": 22,
  "dutyDay": "2026-12-28",
- "updatedAt": "2026-12-28T19:58:39.826Z",
+ "updatedAt": "2026-12-28T23:23:32.968Z",
  "source": "Edirne Eczacı Odası",
  "pharmacies": [
   {
@@ -15,17 +15,6 @@
    "approved": true,
    "lat": 41.652773,
    "lng": 26.605238
-  },
-  {
-   "district": "Merkez",
-   "name": "Trakya Eczanesi",
-   "address": "SARICAPAŞA MAH. KADİRHANE CAD.NO:15 ÖZEL TRAKYA HAST. ACİL KARŞISI EDİRNE",
-   "phone": "02842121328",
-   "dutyStart": null,
-   "dutyEnd": null,
-   "approved": true,
-   "lat": 41.675618,
-   "lng": 26.558463
   },
   {
    "district": "Merkez",
