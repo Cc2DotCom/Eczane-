@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T15:25:56.080Z",
+ "generatedAt": "2026-12-29T15:44:42.524Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:17.516Z",
+   "updatedAt": "2026-12-29T15:44:00.492Z",
    "count": 0
   },
   {
@@ -71,7 +71,7 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:22.264Z",
+   "updatedAt": "2026-12-29T15:44:05.198Z",
    "count": 0
   },
   {
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:26.645Z",
+   "updatedAt": "2026-12-29T15:44:09.884Z",
    "count": 0
   },
   {
@@ -175,7 +175,7 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:30.100Z",
+   "updatedAt": "2026-12-29T15:44:13.460Z",
    "count": 0
   },
   {
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:34.419Z",
+   "updatedAt": "2026-12-29T15:44:18.535Z",
    "count": 0
   },
   {
@@ -215,7 +215,7 @@
    "slug": "gaziantep",
    "code": 27,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:38.717Z",
+   "updatedAt": "2026-12-29T15:44:23.265Z",
    "count": 0
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:42.159Z",
+   "updatedAt": "2026-12-29T15:44:26.866Z",
    "count": 0
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:46.523Z",
+   "updatedAt": "2026-12-29T15:44:32.212Z",
    "count": 0
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:50.736Z",
+   "updatedAt": "2026-12-29T15:44:36.907Z",
    "count": 0
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2026-12-29",
-   "updatedAt": "2026-12-29T15:25:55.116Z",
+   "updatedAt": "2026-12-29T15:44:41.405Z",
    "count": 1
   },
   {
