@@ -1,53 +1,53 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-28",
- "updatedAt": "2026-12-28T17:15:07.203Z",
+ "dutyDay": "2026-12-29",
+ "updatedAt": "2026-12-29T14:55:52.897Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Kaman",
-   "name": "Erdem Eczanesi",
-   "address": "YENİ MAH.25 ARALIK CAD. NO :2 KAMAN / KIRŞEHİR",
-   "phone": "0386 712 2173",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Eren Eczanesi",
+   "address": "YENİ MAH.25 ARALIK CAD.NO:5 /A KAMAN / KIRŞEHİR",
+   "phone": "0386 712 7988",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 39.359566,
-   "lng": 33.723221
+   "lat": 39.35984,
+   "lng": 33.723076
   },
   {
    "district": "Merkez",
-   "name": "Aşıkpaşa Eczanesi",
-   "address": "AŞIKPAŞA MAH. 1. SOK. KELEBEK APT NO:16/A MERKEZ KIRŞEHİR",
-   "phone": "0386 213 1522",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Kırşehir Eczanesi",
+   "address": "AHİ EVRAN MAH.729.SOKAK NO:1/A",
+   "phone": "0386 213 5157",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 39.156715,
-   "lng": 34.161839
+   "lat": 39.148758,
+   "lng": 34.159431
   },
   {
    "district": "Merkez",
-   "name": "Gökbayrak Eczanesi",
-   "address": "Aşıkpaşa Mah. 1. Sokak. Paşa Konağı Apt. No: 22/B Merkez / Kırşehir",
-   "phone": "0505 226 9785",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Şifa Eczanesi",
+   "address": "AHİ EVRAN MAH. AHİ EVRAN CAD. AGAH APT. NO:2B KIRŞEHİR UAVT:5051710340",
+   "phone": "0386 213 3918",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 39.157043,
-   "lng": 34.162411
+   "lat": 39.148857,
+   "lng": 34.15976
   },
   {
    "district": "Mucur",
-   "name": "Emin Eczanesi",
-   "address": "HAMİDİYE MAH. İNÖNÜ.CAD. NO:18 MUCUR/KIRŞEHİR",
-   "phone": "0386 812 6027",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Hendek Eczanesi",
+   "address": "YENİCE MAH. ENVER PAŞA CAD.NO:29 MUCUR / KIRŞEHİR",
+   "phone": "3 868 122 223_",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 39.062737,
-   "lng": 34.376232
+   "lat": 39.064625,
+   "lng": 34.376816
   }
  ]
 }

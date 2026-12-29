@@ -1,42 +1,42 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-28",
- "updatedAt": "2026-12-28T17:16:02.759Z",
+ "dutyDay": "2026-12-29",
+ "updatedAt": "2026-12-29T14:56:47.718Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Erciş",
-   "name": "Tekbir Eczanesi",
-   "address": "Van Yolu Mah. Kara Yusuf Bey Bulvarı Dış Kapı No:105A",
-   "phone": "0507 164 4676",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T10:00:00+03:00",
+   "name": "Vitamin Eczanesi",
+   "address": "Vanyolu Mah. Karayusuf Bey Bulvarı No: 99-B",
+   "phone": "0543 244 7572",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T10:00:00+03:00",
    "approved": true,
-   "lat": 39.023926,
-   "lng": 43.370445
+   "lat": 39.023823,
+   "lng": 43.370651
   },
   {
    "district": "Gürpınar",
-   "name": "Koç Eczanesi",
-   "address": "Cumhuriyet Mah. Konak Sok. No:6",
-   "phone": "0530 941 6293",
-   "dutyStart": "2026-12-28T16:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Nesli Eczanesi",
+   "address": "Cumhuriyet Mah. Cumhuriyet Cad. No:15A",
+   "phone": "0538 525 7289",
+   "dutyStart": "2026-12-29T16:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 38.323612,
-   "lng": 43.408501
+   "lat": 38.323776,
+   "lng": 43.407684
   },
   {
    "district": "Muradiye",
-   "name": "Muradiye Eczanesi",
-   "address": "HASTANE CAD. NO:51/A",
-   "phone": "0432 451 2798",
-   "dutyStart": "2026-12-28T17:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Şelale Eczanesi",
+   "address": "Yenişehir Mah. Vanyolu Cad. Dış Kapı No:80A",
+   "phone": "0505 091 2640",
+   "dutyStart": "2026-12-29T17:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 38.989254,
-   "lng": 43.759796
+   "lat": 38.988628,
+   "lng": 43.763264
   }
  ]
 }

@@ -1,75 +1,75 @@
 {
  "city": "Bartın",
  "code": 74,
- "dutyDay": "2026-12-28",
- "updatedAt": "2026-12-28T17:16:20.297Z",
+ "dutyDay": "2026-12-29",
+ "updatedAt": "2026-12-29T14:57:04.430Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Amasra",
-   "name": "Amasra Eczanesi",
-   "address": "HÜKÜMET CAD. KUM MAH. NO: 42A",
-   "phone": "0378 315 1080",
-   "dutyStart": "2026-12-28T18:30:00+03:00",
-   "dutyEnd": "2026-12-29T08:30:00+03:00",
+   "name": "Egemen Eczanesi",
+   "address": "KUM MAH. CUMHURİYET CAD. KUMSAL APT. NO: 42/A AMASRA",
+   "phone": "0378 315 2323",
+   "dutyStart": "2026-12-29T18:30:00+03:00",
+   "dutyEnd": "2026-12-30T08:30:00+03:00",
    "approved": true,
-   "lat": 41.746567,
-   "lng": 32.385437
+   "lat": 41.746635,
+   "lng": 32.385426
   },
   {
    "district": "Merkez",
-   "name": "Bartin Eczanesi",
-   "address": "TUNA MAH. 848. SOK. NO: 6B",
-   "phone": "0378 228 2112",
-   "dutyStart": "2026-12-28T18:30:00+03:00",
-   "dutyEnd": "2026-12-29T08:30:00+03:00",
+   "name": "Elif Eczanesi",
+   "address": "KEMERKÖPRÜ MAH. 871.SOK.NO:12B",
+   "phone": "0378 227 0919",
+   "dutyStart": "2026-12-29T18:30:00+03:00",
+   "dutyEnd": "2026-12-30T08:30:00+03:00",
    "approved": true,
-   "lat": 41.630962,
-   "lng": 32.347832
+   "lat": 41.62677,
+   "lng": 32.323437
   },
   {
    "district": "Merkez",
-   "name": "Büyük Eczanesi",
-   "address": "KEMERKÖPRÜ MAH.DAVUT FIRINCIOĞLU CAD. NO:44",
-   "phone": "0378 228 0036",
-   "dutyStart": "2026-12-28T18:30:00+03:00",
-   "dutyEnd": "2026-12-29T08:30:00+03:00",
+   "name": "Kozcağız Eczanesi",
+   "address": "Kozcağız Beldesi Merkez Mah. Şehit Hasan Aydın Sokak 19/1",
+   "phone": "0378 233 2030",
+   "dutyStart": "2026-12-29T18:30:00+03:00",
+   "dutyEnd": "2026-12-30T08:30:00+03:00",
    "approved": true,
-   "lat": 41.630264,
-   "lng": 32.336781
+   "lat": 41.475754,
+   "lng": 32.338089
   },
   {
    "district": "Merkez",
-   "name": "Çalışkan Eczanesi",
-   "address": "KOZCAĞIZ BELDESİ CUMHURİYET CAD.NO:11",
-   "phone": "0378 233 2648",
-   "dutyStart": "2026-12-28T18:30:00+03:00",
-   "dutyEnd": "2026-12-29T08:30:00+03:00",
+   "name": "Ünal Eczanesi",
+   "address": "KEMERKÖPRÜ MAH.ŞADIRVAN CAD.NO:42/A",
+   "phone": "0378 228 5814",
+   "dutyStart": "2026-12-29T18:30:00+03:00",
+   "dutyEnd": "2026-12-30T08:30:00+03:00",
    "approved": true,
-   "lat": 41.475758,
-   "lng": 32.340981
+   "lat": 41.630676,
+   "lng": 32.337311
   },
   {
    "district": "Ulus",
-   "name": "Burak Çelik Eczanesi",
-   "address": "MEZGELLER MAH.ZÜBEYDE HANIM CAD. NO:31/C",
-   "phone": "0378 416 2121",
-   "dutyStart": "2026-12-28T18:30:00+03:00",
-   "dutyEnd": "2026-12-29T08:30:00+03:00",
+   "name": "Arif Eczanesi",
+   "address": "HÜRRİYET CAD.NO:18/A",
+   "phone": "0378 416 2106",
+   "dutyStart": "2026-12-29T18:30:00+03:00",
+   "dutyEnd": "2026-12-30T08:30:00+03:00",
    "approved": true,
-   "lat": 41.580742,
-   "lng": 32.634666
+   "lat": 41.584568,
+   "lng": 32.641533
   },
   {
    "district": "Ulus",
-   "name": "Tümer Eczanesi",
-   "address": "ABDİPAŞA BELDESİ AHMET ÖZSOY 1 SOK.NO:1-A",
-   "phone": "0378 426 5003",
-   "dutyStart": "2026-12-28T18:30:00+03:00",
-   "dutyEnd": "2026-12-29T08:30:00+03:00",
+   "name": "Soner Eczanesi",
+   "address": "ABDİPAŞA BELDESİ YEŞİLPAZAR MAH.AHMET ÖZSOY 1 SOK. NO:1/B",
+   "phone": "0545 258 9193",
+   "dutyStart": "2026-12-29T18:30:00+03:00",
+   "dutyEnd": "2026-12-30T08:30:00+03:00",
    "approved": true,
-   "lat": 41.516602,
-   "lng": 32.55983
+   "lat": 41.516563,
+   "lng": 32.559868
   }
  ]
 }

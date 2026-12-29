@@ -1,75 +1,75 @@
 {
  "city": "Şırnak",
  "code": 73,
- "dutyDay": "2026-12-28",
- "updatedAt": "2026-12-28T17:16:18.491Z",
+ "dutyDay": "2026-12-29",
+ "updatedAt": "2026-12-29T14:57:02.630Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Beytüşşebap",
-   "name": "Foria Eczanesi",
-   "address": "ELKİ MAHALLE, 5.CADDE NO:11/B",
-   "phone": "0539 430 9956",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Semih Eczanesi",
+   "address": "Elki Mahallesi 5. Cadde No:41/B",
+   "phone": "0486 311 2145",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.570683,
-   "lng": 43.164711
+   "lat": 37.570911,
+   "lng": 43.167679
   },
   {
    "district": "Cizre",
-   "name": "Helin Eczanesi",
-   "address": "SUR MAHALLE PINARLI SOKAK NO 6/A",
-   "phone": "0541 297 7010",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Bahar Eczanesi",
+   "address": "NUR MAHALLE AŞUT SOKAK NO:2/BB",
+   "phone": "0505 040 6597",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.321758,
-   "lng": 42.185341
+   "lat": 37.333725,
+   "lng": 42.185085
   },
   {
    "district": "İdil",
-   "name": "Şifa Eczanesi",
-   "address": "Yeni Mahalle Alanya Bulvarı 148. Sokak No:215/A",
-   "phone": "0541 485 4932",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Demir Eczanesi",
+   "address": "YENİ MAHALLE ALANYA CADDE NO: 159/A",
+   "phone": "0486 551 2617",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.341808,
-   "lng": 41.900738
+   "lat": 37.34148,
+   "lng": 41.900276
   },
   {
    "district": "Merkez",
-   "name": "Sacide Yilmaz Eczanesi",
-   "address": "Aydınlıkevler Mahallesi Şht. Jan. Üst. Mehmet Esin Caddesi No:27/B",
-   "phone": "0545 973 3073",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Onar Eczanesi",
+   "address": "Vakıfkent Mahallesi Sevgi Caddesi No:9/B",
+   "phone": "0534 731 2843",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.519695,
-   "lng": 42.457169
+   "lat": 37.517056,
+   "lng": 42.456825
   },
   {
    "district": "Silopi",
-   "name": "Ülker Eczanesi",
-   "address": "Yeşiltepe Mahallesi 1. Cadde No:10/C",
-   "phone": "0543 937 9667",
-   "dutyStart": "2026-12-28T17:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Kenan Eczanesi",
+   "address": "Yeşiltepe Mahallesi İpekyolu Bulvarı No:46/B-4",
+   "phone": "0486 518 1248",
+   "dutyStart": "2026-12-29T17:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.247463,
-   "lng": 42.470547
+   "lat": 37.24728,
+   "lng": 42.469257
   },
   {
    "district": "Uludere",
-   "name": "Firat Eczanesi",
-   "address": "Uludere ilçesi Yeşilyova Mahallesi Vatan Caddesi No:7/C",
-   "phone": "0544 328 4198",
-   "dutyStart": "2026-12-28T18:00:00+03:00",
-   "dutyEnd": "2026-12-29T08:00:00+03:00",
+   "name": "Deniz Eczanesi",
+   "address": "Yeşilyuva Mah. Vatan Cad. No:13/A",
+   "phone": "0486 351 2122",
+   "dutyStart": "2026-12-29T18:00:00+03:00",
+   "dutyEnd": "2026-12-30T08:00:00+03:00",
    "approved": true,
-   "lat": 37.446758,
-   "lng": 42.844795
+   "lat": 37.446743,
+   "lng": 42.844856
   }
  ]
 }
