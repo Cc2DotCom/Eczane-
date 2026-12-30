@@ -1,64 +1,64 @@
 {
  "city": "Bingöl",
  "code": 12,
- "dutyDay": "2026-12-29",
- "updatedAt": "2026-12-29T14:54:24.861Z",
+ "dutyDay": "2026-12-30",
+ "updatedAt": "2026-12-30T14:05:35.542Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Genç",
-   "name": "Nur Eczanesi",
-   "address": "CUMHURİYET MAH. CUMHURİYET CAD. NO:166/A GENÇ/BİNGÖL",
-   "phone": "0426 411 2880",
-   "dutyStart": "2026-12-29T18:00:00+03:00",
-   "dutyEnd": "2026-12-30T08:00:00+03:00",
+   "name": "Genç Murat Eczanesi",
+   "address": "CUMHURİYET MAH CUMHURİYET CAD NO 14/B GENÇ/BİNGÖL",
+   "phone": "0426 411 3223",
+   "dutyStart": "2026-12-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-31T08:00:00+03:00",
    "approved": true,
-   "lat": 38.750484,
-   "lng": 40.558929
+   "lat": 38.750912,
+   "lng": 40.559952
   },
   {
    "district": "Karlıova",
-   "name": "Hayat Eczanesi",
-   "address": "FATİH CD. NO: 3 KARLIOVA/BİNGÖL",
-   "phone": "0426 511 2765",
-   "dutyStart": "2026-12-29T18:00:00+03:00",
-   "dutyEnd": "2026-12-30T08:00:00+03:00",
+   "name": "Karliova Eczanesi",
+   "address": "Kanireş Mahallesi Hastanesi Caddesi No:18/A",
+   "phone": "0426 511 2499",
+   "dutyStart": "2026-12-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-31T08:00:00+03:00",
    "approved": true,
-   "lat": 39.296757,
-   "lng": 41.013351
+   "lat": 39.297707,
+   "lng": 41.012314
   },
   {
    "district": "Merkez",
-   "name": "Gülektorun Eczanesi",
-   "address": "BAHÇELİEVLER MAH. HÜRRİYET CAD. KADİR APT. ALTI NO.1",
-   "phone": "0426 213 8998",
-   "dutyStart": "2026-12-29T18:00:00+03:00",
-   "dutyEnd": "2026-12-30T08:00:00+03:00",
+   "name": "Baran Eczanesi",
+   "address": "İNÖNÜ MAH. GENÇ CAD. NO:40 MERKEZ/BİNGÖL",
+   "phone": "0426 213 5052",
+   "dutyStart": "2026-12-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-31T08:00:00+03:00",
    "approved": true,
-   "lat": 38.885235,
-   "lng": 40.489899
+   "lat": 38.884846,
+   "lng": 40.497814
   },
   {
    "district": "Merkez",
-   "name": "Güneş Eczanesi",
-   "address": "Recep Tayyip Erdoğan mah. Çağla Arın Cad. No26/A",
-   "phone": "0426 502 7325",
-   "dutyStart": "2026-12-29T18:00:00+03:00",
-   "dutyEnd": "2026-12-30T08:30:00+03:00",
+   "name": "Mavi Eczanesi",
+   "address": "ŞEHİT MUSTAFA GÜNDOĞDU MAH. ŞEHİT MUSTAFA GÜNDOĞDU CAD. NO:41 BİNGÖL/MERKEZ",
+   "phone": "0426 232 7648",
+   "dutyStart": "2026-12-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-31T08:30:00+03:00",
    "approved": true,
-   "lat": 38.902836,
-   "lng": 40.493816
+   "lat": 38.903839,
+   "lng": 40.49958
   },
   {
    "district": "Solhan",
-   "name": "Yildiz Eczanesi",
-   "address": "Yeni Mahalle 345.Sokak No:6/B",
-   "phone": "0426 711 3737",
-   "dutyStart": "2026-12-29T18:00:00+03:00",
-   "dutyEnd": "2026-12-30T08:00:00+03:00",
+   "name": "Çalışan Eczanesi",
+   "address": "Yeni mahalle Şehit Mehmet Türkseven Blv.No:1/H",
+   "phone": "0538 823 1450",
+   "dutyStart": "2026-12-30T18:00:00+03:00",
+   "dutyEnd": "2026-12-31T08:00:00+03:00",
    "approved": true,
-   "lat": 38.959042,
-   "lng": 41.039303
+   "lat": 38.967663,
+   "lng": 41.056751
   }
  ]
 }
