@@ -1,20 +1,20 @@
 {
  "city": "Gaziantep",
  "code": 27,
- "dutyDay": "2026-12-30",
- "updatedAt": "2026-12-30T14:06:12.894Z",
+ "dutyDay": "2026-12-31",
+ "updatedAt": "2026-12-31T14:20:58.720Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "İslahiye",
-   "name": "Nur Eczanesi",
-   "address": "DERVİŞPAŞA MAHALLESİ ŞEHİT ZAFER YILMAZ CADDESİ NO:4A",
-   "phone": "0536 687 0145",
-   "dutyStart": "2026-12-30T08:30:00+03:00",
-   "dutyEnd": "2026-12-31T08:30:00+03:00",
+   "name": "Zeliş Eczanesi",
+   "address": "ERENLER MAHALLESİ GAZİANTEP BULVARI NO:139B",
+   "phone": "0546 803 9060",
+   "dutyStart": "2026-12-31T08:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
    "approved": true,
-   "lat": 37.023285,
-   "lng": 36.632931
+   "lat": 37.044174,
+   "lng": 36.629784
   }
  ]
 }

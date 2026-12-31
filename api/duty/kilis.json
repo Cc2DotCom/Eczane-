@@ -1,15 +1,15 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-30",
- "updatedAt": "2026-12-30T22:11:58.374Z",
+ "dutyDay": "2026-12-31",
+ "updatedAt": "2026-12-31T14:23:09.191Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Şiltelioğlu Eczanesi",
-   "address": "NEDIM ÖKMEN MAHALLESI İSLAHİYE CADDESI NO:23/B (1 NOLU SAĞLIK OCAĞI YANI)",
-   "phone": "03488223855",
+   "name": "Tevhide Eczanesi",
+   "address": "Şörhabil Mahallesi Yaşar Çakmak Sokak No:2/2 /KİLİS",
+   "phone": "03488136166",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

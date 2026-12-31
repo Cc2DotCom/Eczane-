@@ -1,64 +1,97 @@
 {
  "city": "Uşak",
  "code": 64,
- "dutyDay": "2026-12-30",
- "updatedAt": "2026-12-30T14:07:47.750Z",
+ "dutyDay": "2026-12-31",
+ "updatedAt": "2026-12-31T14:22:37.473Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Banaz",
-   "name": "Okyay Eczanesi",
-   "address": "Cumhuriyet Mah.Başaran Cd. No:47/A",
-   "phone": "0276 315 3418",
-   "dutyStart": "2026-12-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-31T08:30:00+03:00",
+   "name": "Derya Eczanesi",
+   "address": "CUMHURİYET MH. İNÖNÜ CD. NO: 18/A",
+   "phone": "0276 315 5070",
+   "dutyStart": "2026-12-31T18:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
    "approved": true,
-   "lat": 38.737465,
-   "lng": 29.754185
+   "lat": 38.740173,
+   "lng": 29.751202
   },
   {
    "district": "Eşme",
-   "name": "Leyla Eczanesi",
-   "address": "İSTASYON MAH.SANAT OKULU CADDESİ NO:2/C EŞME",
-   "phone": "0534 524 6679",
-   "dutyStart": "2026-12-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-31T08:30:00+03:00",
+   "name": "Ersan Eczanesi",
+   "address": "ŞEHİT ALİBEY MH. DUMLUPINAR CD. NO:41 EŞME",
+   "phone": "0276 414 2625",
+   "dutyStart": "2026-12-31T18:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
    "approved": true,
-   "lat": 38.399895,
-   "lng": 28.971617
+   "lat": 38.400352,
+   "lng": 28.968784
   },
   {
    "district": "Karahallı",
-   "name": "Hayat Eczanesi",
-   "address": "YENİ MH. İNÖNÜ CD. KADİFE SK. NO: 2/A",
-   "phone": "0276 517 1347",
-   "dutyStart": "2026-12-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-31T08:30:00+03:00",
+   "name": "Barış Eczanesi",
+   "address": "KONAK MH. AÇIK PAZAR MEYDANI NO:33",
+   "phone": "0276 517 1770",
+   "dutyStart": "2026-12-31T18:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
    "approved": true,
-   "lat": 38.32111,
-   "lng": 29.5329
+   "lat": 38.320847,
+   "lng": 29.531631
+  },
+  {
+   "district": "Merkez",
+   "name": "Başer Eczanesi",
+   "address": "Kurtuluş Mh. 1. Doğan Sk. No:8/A UŞAK",
+   "phone": "0553 717 1764",
+   "dutyStart": "2026-12-31T18:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.674381,
+   "lng": 29.403496
+  },
+  {
+   "district": "Merkez",
+   "name": "Yaşam Eczanesi",
+   "address": "KEMALÖZ MH.ATATÜRK BULVARI NO:137/B",
+   "phone": "0276 216 4992",
+   "dutyStart": "2026-12-31T18:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.675915,
+   "lng": 29.388594
+  },
+  {
+   "district": "Merkez",
+   "name": "Yeni Şifa Eczanesi",
+   "address": "CUMHURİYET MH. YÜCE SK. NO: 19/A",
+   "phone": "0276 227 6555",
+   "dutyStart": "2026-12-31T18:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "approved": true,
+   "lat": 38.668564,
+   "lng": 29.405104
   },
   {
    "district": "Sivaslı",
-   "name": "Azatçam Eczanesi",
-   "address": "ATATÜRK MH. OLGUN SK.NO:6 SİVASLI",
-   "phone": "0276 618 1313",
-   "dutyStart": "2026-12-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-31T08:30:00+03:00",
+   "name": "Sivaslı Eczanesi",
+   "address": "AKINCILAR MH. UĞUR MUMCU CD. N:48/A SİVASLI",
+   "phone": "0276 618 1062",
+   "dutyStart": "2026-12-31T18:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
    "approved": true,
-   "lat": 38.500072,
-   "lng": 29.679026
+   "lat": 38.502575,
+   "lng": 29.684912
   },
   {
    "district": "Ulubey",
-   "name": "Gamze Eczanesi",
-   "address": "Gölbaşı Mh. Atatürk Cd. No:6/A",
-   "phone": "0276 716 1039",
-   "dutyStart": "2026-12-30T18:30:00+03:00",
-   "dutyEnd": "2026-12-31T08:30:00+03:00",
+   "name": "Buket Eczanesi",
+   "address": "AŞAĞI MH. ARIKAN BEDÜK CD. NO:71/A",
+   "phone": "0276 502 3648",
+   "dutyStart": "2026-12-31T18:30:00+03:00",
+   "dutyEnd": "2027-01-01T08:30:00+03:00",
    "approved": true,
-   "lat": 38.419746,
-   "lng": 29.289986
+   "lat": 38.41777,
+   "lng": 29.282158
   }
  ]
 }
