@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:54:22.803Z",
+ "generatedAt": "2027-01-01T22:19:52.748Z",
  "source": "e-Devlet TİTCK",
  "cities": [
   {
@@ -63,7 +63,7 @@
    "slug": "artvin",
    "code": 8,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:52:39.072Z",
+   "updatedAt": "2027-01-01T22:18:08.333Z",
    "count": 0
   },
   {
@@ -71,7 +71,7 @@
    "slug": "aydin",
    "code": 9,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:52:43.782Z",
+   "updatedAt": "2027-01-01T22:18:13.034Z",
    "count": 0
   },
   {
@@ -103,7 +103,7 @@
    "slug": "bitlis",
    "code": 13,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:52:48.445Z",
+   "updatedAt": "2027-01-01T22:18:17.698Z",
    "count": 0
   },
   {
@@ -119,7 +119,7 @@
    "slug": "burdur",
    "code": 15,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:52:52.012Z",
+   "updatedAt": "2027-01-01T22:18:21.262Z",
    "count": 0
   },
   {
@@ -127,7 +127,7 @@
    "slug": "bursa",
    "code": 16,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:52:55.581Z",
+   "updatedAt": "2027-01-01T22:18:24.805Z",
    "count": 0
   },
   {
@@ -159,7 +159,7 @@
    "slug": "denizli",
    "code": 20,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:52:59.136Z",
+   "updatedAt": "2027-01-01T22:18:28.713Z",
    "count": 0
   },
   {
@@ -175,7 +175,7 @@
    "slug": "edirne",
    "code": 22,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:02.705Z",
+   "updatedAt": "2027-01-01T22:18:32.303Z",
    "count": 0
   },
   {
@@ -207,7 +207,7 @@
    "slug": "eskisehir",
    "code": 26,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:07.443Z",
+   "updatedAt": "2027-01-01T22:18:36.965Z",
    "count": 0
   },
   {
@@ -239,7 +239,7 @@
    "slug": "hakkari",
    "code": 30,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:12.204Z",
+   "updatedAt": "2027-01-01T22:18:41.970Z",
    "count": 0
   },
   {
@@ -271,7 +271,7 @@
    "slug": "istanbul",
    "code": 34,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:16.879Z",
+   "updatedAt": "2027-01-01T22:18:46.770Z",
    "count": 0
   },
   {
@@ -279,7 +279,7 @@
    "slug": "izmir",
    "code": 35,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:20.453Z",
+   "updatedAt": "2027-01-01T22:18:50.340Z",
    "count": 0
   },
   {
@@ -303,7 +303,7 @@
    "slug": "kayseri",
    "code": 38,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:24.029Z",
+   "updatedAt": "2027-01-01T22:18:53.909Z",
    "count": 0
   },
   {
@@ -319,7 +319,7 @@
    "slug": "kirsehir",
    "code": 40,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:28.722Z",
+   "updatedAt": "2027-01-01T22:18:58.494Z",
    "count": 0
   },
   {
@@ -335,7 +335,7 @@
    "slug": "konya",
    "code": 42,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:33.280Z",
+   "updatedAt": "2027-01-01T22:19:03.137Z",
    "count": 0
   },
   {
@@ -351,7 +351,7 @@
    "slug": "malatya",
    "code": 44,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:36.902Z",
+   "updatedAt": "2027-01-01T22:19:06.688Z",
    "count": 0
   },
   {
@@ -391,7 +391,7 @@
    "slug": "mus",
    "code": 49,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:41.509Z",
+   "updatedAt": "2027-01-01T22:19:11.234Z",
    "count": 0
   },
   {
@@ -415,7 +415,7 @@
    "slug": "ordu",
    "code": 52,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:45.953Z",
+   "updatedAt": "2027-01-01T22:19:15.998Z",
    "count": 0
   },
   {
@@ -423,7 +423,7 @@
    "slug": "rize",
    "code": 53,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:49.531Z",
+   "updatedAt": "2027-01-01T22:19:19.560Z",
    "count": 0
   },
   {
@@ -487,7 +487,7 @@
    "slug": "trabzon",
    "code": 61,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:53.112Z",
+   "updatedAt": "2027-01-01T22:19:23.118Z",
    "count": 0
   },
   {
@@ -503,7 +503,7 @@
    "slug": "sanliurfa",
    "code": 63,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:53:56.692Z",
+   "updatedAt": "2027-01-01T22:19:26.678Z",
    "count": 0
   },
   {
@@ -519,7 +519,7 @@
    "slug": "van",
    "code": 65,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:54:00.252Z",
+   "updatedAt": "2027-01-01T22:19:30.193Z",
    "count": 0
   },
   {
@@ -535,7 +535,7 @@
    "slug": "zonguldak",
    "code": 67,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:54:03.818Z",
+   "updatedAt": "2027-01-01T22:19:33.723Z",
    "count": 0
   },
   {
@@ -575,7 +575,7 @@
    "slug": "batman",
    "code": 72,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:54:07.376Z",
+   "updatedAt": "2027-01-01T22:19:37.304Z",
    "count": 0
   },
   {
@@ -583,7 +583,7 @@
    "slug": "sirnak",
    "code": 73,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:54:10.945Z",
+   "updatedAt": "2027-01-01T22:19:40.933Z",
    "count": 0
   },
   {
@@ -591,7 +591,7 @@
    "slug": "bartin",
    "code": 74,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:54:14.538Z",
+   "updatedAt": "2027-01-01T22:19:44.483Z",
    "count": 0
   },
   {
@@ -615,7 +615,7 @@
    "slug": "yalova",
    "code": 77,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:54:18.098Z",
+   "updatedAt": "2027-01-01T22:19:48.049Z",
    "count": 0
   },
   {
@@ -631,7 +631,7 @@
    "slug": "kilis",
    "code": 79,
    "dutyDay": "2027-01-01",
-   "updatedAt": "2027-01-01T20:54:21.683Z",
+   "updatedAt": "2027-01-01T22:19:51.597Z",
    "count": 2
   },
   {
