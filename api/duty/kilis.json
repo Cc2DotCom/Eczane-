@@ -1,15 +1,26 @@
 {
  "city": "Kilis",
  "code": 79,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T21:54:17.694Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:54:45.778Z",
  "source": "Gaziantep Eczacı Odası",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Tevhide Eczanesi",
-   "address": "Şörhabil Mahallesi Yaşar Çakmak Sokak No:2/2 /KİLİS",
-   "phone": "03488136166",
+   "name": "Köksal Eczanesi",
+   "address": "Doğan Güreşpaşa Mh.Kazımkarabekir Cd.N:25/C (ESKİ BEŞEVLER)",
+   "phone": "03488141488",
+   "dutyStart": null,
+   "dutyEnd": null,
+   "approved": true,
+   "lat": 36.7126932,
+   "lng": 37.136546
+  },
+  {
+   "district": "Merkez",
+   "name": "Abide Eczanesi",
+   "address": "CUMHURIYET CAD. NO:3/A (İŞ BANKASI BİTİŞİĞİ)",
+   "phone": "03488132049",
    "dutyStart": null,
    "dutyEnd": null,
    "approved": true,

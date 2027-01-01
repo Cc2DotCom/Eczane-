@@ -1,64 +1,64 @@
 {
  "city": "Bingöl",
  "code": 12,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:20:20.327Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:51:50.162Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Genç",
-   "name": "Yaşam Eczanesi",
-   "address": "CUMHURİYET MAH.CUMHURİYET CAD. NO:132 GENÇ/BİNGÖL",
-   "phone": "0426 411 2526",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
+   "name": "Nur Eczanesi",
+   "address": "CUMHURİYET MAH. CUMHURİYET CAD. NO:166/A GENÇ/BİNGÖL",
+   "phone": "0426 411 2880",
+   "dutyStart": "2027-01-01T18:00:00+03:00",
+   "dutyEnd": "2027-01-02T08:00:00+03:00",
    "approved": true,
-   "lat": 38.751152,
-   "lng": 40.560444
+   "lat": 38.750484,
+   "lng": 40.558929
   },
   {
    "district": "Karlıova",
-   "name": "Nadiroğlu Eczanesi",
-   "address": "Yeşilyurt Mahallesi Fatih Caddesi No:52/B",
-   "phone": "0426 511 2595",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
+   "name": "Karliova Eczanesi",
+   "address": "Kanireş Mahallesi Hastanesi Caddesi No:18/A",
+   "phone": "0426 511 2499",
+   "dutyStart": "2027-01-01T18:00:00+03:00",
+   "dutyEnd": "2027-01-02T08:00:00+03:00",
    "approved": true,
-   "lat": 39.296528,
-   "lng": 41.012615
+   "lat": 39.297707,
+   "lng": 41.012314
   },
   {
    "district": "Merkez",
-   "name": "Güven Eczanesi",
-   "address": "Saray Mah. Hasan Basri Caddesi Vadikent Evleri No:60/17",
-   "phone": "0426 213 5054",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "name": "Burkay Eczanesi",
+   "address": "Bahçelievler Mahallesi Selahattin Kaya Caddesi 36/A",
+   "phone": "0426 215 6560",
+   "dutyStart": "2027-01-01T18:00:00+03:00",
+   "dutyEnd": "2027-01-02T08:00:00+03:00",
    "approved": true,
-   "lat": 38.893082,
-   "lng": 40.51165
+   "lat": 38.887367,
+   "lng": 40.493446
   },
   {
    "district": "Merkez",
-   "name": "Özgür Firat Eczanesi",
-   "address": "Bahçelievler Mahallesi Selahattin Kaya Caddesi Aybek Apartman No: 47",
-   "phone": "0426 213 1220",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
+   "name": "Namet Eczanesi",
+   "address": "Karşıyaka Mahallesi Hikmet Tekin Bulvarı No:35",
+   "phone": "0426 212 6676",
+   "dutyStart": "2027-01-01T18:00:00+03:00",
+   "dutyEnd": "2027-01-02T08:30:00+03:00",
    "approved": true,
-   "lat": 38.887218,
-   "lng": 40.493103
+   "lat": 38.893467,
+   "lng": 40.492725
   },
   {
    "district": "Solhan",
-   "name": "Solhan Eczanesi",
-   "address": "YENİ MAH.345.SOK. NO:2/A",
-   "phone": "0426 711 2066",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
+   "name": "Yildiz Eczanesi",
+   "address": "Yeni Mahalle 345.Sokak No:6/B",
+   "phone": "0426 711 3737",
+   "dutyStart": "2027-01-01T18:00:00+03:00",
+   "dutyEnd": "2027-01-02T08:00:00+03:00",
    "approved": true,
-   "lat": 38.959194,
-   "lng": 41.039173
+   "lat": 38.959042,
+   "lng": 41.039303
   }
  ]
 }

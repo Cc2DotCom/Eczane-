@@ -1,53 +1,10 @@
 {
  "city": "Kırşehir",
  "code": 40,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:21:38.362Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:53:05.651Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Kaman",
-   "name": "Emrah Eczanesi",
-   "address": "CUMA MAH.İSTİKLAL CAD.CUMHURİYET MEYDANI NO:17 KAMAN / KIRŞEHİR",
-   "phone": "0386 712 6002",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 39.358452,
-   "lng": 33.724499
-  },
-  {
-   "district": "Merkez",
-   "name": "Büyük Eczane Eczanesi",
-   "address": "Ahi Evran Mahallesi Mehmet Ali Yapıcı Bulvarı Sülükçüler Apt. No:20/C Merkez/KIRŞEHİR",
-   "phone": "0386 213 1038",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 39.147549,
-   "lng": 34.160454
-  },
-  {
-   "district": "Merkez",
-   "name": "İbni Sina Eczanesi",
-   "address": "ANKARA CAD.TAN İŞHANI 9/B",
-   "phone": "0386 213 5060",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 39.14748,
-   "lng": 34.160076
-  },
-  {
-   "district": "Mucur",
-   "name": "Sağlık Eczanesi",
-   "address": "YENİCE MAH. ENVERPAŞA CAD. NO:5/A MUCUR / KIRŞEHİR",
-   "phone": "0386 812 4769",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 39.063313,
-   "lng": 34.376217
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

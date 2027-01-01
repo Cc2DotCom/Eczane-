@@ -1,75 +1,10 @@
 {
  "city": "Bartın",
  "code": 74,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:22:57.428Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:54:31.633Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Amasra",
-   "name": "Kaan Eczanesi",
-   "address": "AMASRA İLÇESİ KUM MAH. CUMHURİYET CAD. NO:19/A",
-   "phone": "0378 315 1999",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.746284,
-   "lng": 32.385647
-  },
-  {
-   "district": "Merkez",
-   "name": "Cadde Eczanesi",
-   "address": "Tuna Mahallesi Hendekyanı Caddesi No:190 C",
-   "phone": "0506 121 0207",
-   "dutyStart": "2026-12-31T08:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.626247,
-   "lng": 32.354721
-  },
-  {
-   "district": "Merkez",
-   "name": "Tosyali Eczanesi",
-   "address": "Kemerköprü Mahallesi Şadırvan Caddesi No:27A",
-   "phone": "0530 820 2299",
-   "dutyStart": "2026-12-31T08:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.631702,
-   "lng": 32.337936
-  },
-  {
-   "district": "Merkez",
-   "name": "Oya Eczanesi",
-   "address": "KOZCAĞIZ BELDESİ MERKEZ MAH. MUSTAFA KEMAL PAŞA CAD.NO:3A",
-   "phone": "0378 233 2984",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.477879,
-   "lng": 32.339985
-  },
-  {
-   "district": "Ulus",
-   "name": "Burak Çelik Eczanesi",
-   "address": "MEZGELLER MAH.ZÜBEYDE HANIM CAD. NO:31/C",
-   "phone": "0378 416 2121",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.580742,
-   "lng": 32.634666
-  },
-  {
-   "district": "Ulus",
-   "name": "Soner Eczanesi",
-   "address": "ABDİPAŞA BELDESİ YEŞİLPAZAR MAH.AHMET ÖZSOY 1 SOK. NO:1/B",
-   "phone": "0545 258 9193",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 41.516563,
-   "lng": 32.559868
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hakk"
 }

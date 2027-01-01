@@ -1,108 +1,42 @@
 {
  "city": "Isparta",
  "code": 32,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:21:11.832Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:52:42.717Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Eğirdir",
-   "name": "Mavigöl Eczanesi",
-   "address": "DEMİRKAPI MAH. İSA KÖKLÜ CAD. NO:18/A",
-   "phone": "0246 311 6005",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T18:00:00+03:00",
+   "district": "Merkez",
+   "name": "İrem Eczanesi",
+   "address": "DAVRAZ MAHALLESİ 104 CADDE NO:46/5 ISPARTA",
+   "phone": "0246 270 2777",
+   "dutyStart": "2027-01-01T18:00:00+03:00",
+   "dutyEnd": "2027-01-02T08:00:00+03:00",
    "approved": true,
-   "lat": 37.873718,
-   "lng": 30.850307
-  },
-  {
-   "district": "Gelendost",
-   "name": "İhsan Eczanesi",
-   "address": "MUHARREM MAH. CUMHURİYET MEYDANI NO:21/A",
-   "phone": "0246 381 2625",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.120911,
-   "lng": 31.01495
-  },
-  {
-   "district": "Keçiborlu",
-   "name": "Erturan Eczanesi",
-   "address": "ORTA MAH. ATATÜRK CAD. NO:57/A",
-   "phone": "0246 541 3207",
-   "dutyStart": "2026-12-31T08:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.944279,
-   "lng": 30.3027
+   "lat": 37.77557,
+   "lng": 30.562138
   },
   {
    "district": "Merkez",
-   "name": "Gökyüzü Eczanesi",
-   "address": "AYAZMANA MAHALLESİ ŞEVKET SAVLU CADDESİ NO:30/3",
-   "phone": "0554 356 1562",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
+   "name": "Kardelen Eczanesi",
+   "address": "ÇÜNÜR MAHALLESİ 5502.SOKAK NO:3",
+   "phone": "0246 232 4350",
+   "dutyStart": "2027-01-01T18:00:00+03:00",
+   "dutyEnd": "2027-01-02T08:00:00+03:00",
    "approved": true,
-   "lat": 37.756516,
-   "lng": 30.579197
+   "lat": 37.800915,
+   "lng": 30.536839
   },
   {
    "district": "Merkez",
-   "name": "Mehtap Eczanesi",
-   "address": "BAHÇELİEVLER MAH. 107.CAD. NO:58/B",
-   "phone": "0246 218 5368",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
+   "name": "Şifa Eczanesi",
+   "address": "PİRİMEHMET MAH. 112.CADDE NO:8/1",
+   "phone": "0246 218 1587",
+   "dutyStart": "2027-01-01T18:00:00+03:00",
+   "dutyEnd": "2027-01-02T08:00:00+03:00",
    "approved": true,
-   "lat": 37.771332,
-   "lng": 30.546991
-  },
-  {
-   "district": "Merkez",
-   "name": "Yedişehitler Eczanesi",
-   "address": "YEDİŞEHİTLER MAHALLESİ 108.CADDE NO:44",
-   "phone": "0246 228 3782",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.776726,
-   "lng": 30.539814
-  },
-  {
-   "district": "Senirkent",
-   "name": "Tola Eczanesi",
-   "address": "KIBRIS MAH. PİYADE ASTSUBAY MUHARREM TUTUCU SOK. NO:4",
-   "phone": "0246 511 2110",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.108261,
-   "lng": 30.551741
-  },
-  {
-   "district": "Şarkikaraağaç",
-   "name": "İsmet Tosun Eczanesi",
-   "address": "ULVİKALE MAH. 115 2. HASTANE CADDESİ NO:22/C ŞARKİKARAAĞAÇ / ISPARTA",
-   "phone": "0538 554 4476",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.084042,
-   "lng": 31.370802
-  },
-  {
-   "district": "Yalvaç",
-   "name": "Altınbaş Eczanesi",
-   "address": "Çarşı Mahallesi Hastane Caddesi No:41/D",
-   "phone": "0546 809 0588",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.295395,
-   "lng": 31.178293
+   "lat": 37.763222,
+   "lng": 30.553787
   }
  ]
 }

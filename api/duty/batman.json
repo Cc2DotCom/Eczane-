@@ -1,97 +1,10 @@
 {
  "city": "Batman",
  "code": 72,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:22:53.639Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:54:24.612Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Beşiri",
-   "name": "Soylu Eczanesi",
-   "address": "BAĞDU MAH.YAŞAR KEMAL BULV.NO:13/A",
-   "phone": "0488 311 3303",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.922363,
-   "lng": 41.290009
-  },
-  {
-   "district": "Gercüş",
-   "name": "Saniye Eczanesi",
-   "address": "Bağlarbaşı Mah. Kazım Koyuncu Bulv. No:22/AG",
-   "phone": "0553 502 7284",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.565483,
-   "lng": 41.38736
-  },
-  {
-   "district": "Kozluk",
-   "name": "Merkez Eczanesi",
-   "address": "TEPECİK MAH. 2404 SOK. NO:26/Z3 KOZLUK/BATMAN",
-   "phone": "0488 411 2724",
-   "dutyStart": "2026-12-31T17:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.163471,
-   "lng": 41.498989
-  },
-  {
-   "district": "Merkez",
-   "name": "İstanbul Eczanesi",
-   "address": "KÜLTÜR MAH.MAHATMA GANDİ CAD. NO:30/E MERKEZ BATMAN",
-   "phone": "0488 213 3737",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.897045,
-   "lng": 41.12645
-  },
-  {
-   "district": "Merkez",
-   "name": "Öztürk Eczanesi",
-   "address": "RAMAN MAH.EDİP SOLMAZ BULV. NO.67/A",
-   "phone": "0488 221 4856",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.888302,
-   "lng": 41.125313
-  },
-  {
-   "district": "Merkez",
-   "name": "Rezan Eczanesi",
-   "address": "ÇAMLITEPE MAH. T.P.A.O.BULVARI NO:263 BATMAN/MERKEZ",
-   "phone": "0488 221 2273",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.902271,
-   "lng": 41.142647
-  },
-  {
-   "district": "Merkez",
-   "name": "Yunus Eczanesi",
-   "address": "BELDE MAH.3246 SOK.,NO:28-AB",
-   "phone": "0488 221 1737",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 37.911976,
-   "lng": 41.140255
-  },
-  {
-   "district": "Sason",
-   "name": "Özen Eczanesi",
-   "address": "Emek Mah. Haluk İmga Cad.No:31/E",
-   "phone": "0488 461 2884",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.332558,
-   "lng": 41.420036
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

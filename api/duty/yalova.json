@@ -1,75 +1,10 @@
 {
  "city": "Yalova",
  "code": 77,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:23:03.568Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:54:40.478Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Altınova",
-   "name": "Büşra Eczanesi",
-   "address": "HÜRRİYET MAH. BAĞDAT CAD. NO:42/8-9",
-   "phone": "0226 461 3323",
-   "dutyStart": "2026-12-31T19:00:00+03:00",
-   "dutyEnd": "2027-01-01T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.689671,
-   "lng": 29.504175
-  },
-  {
-   "district": "Armutlu",
-   "name": "Arda Eczanesi",
-   "address": "KARŞIYAKA MAH. OKUL CAD. NO:3/A",
-   "phone": "0226 531 2896",
-   "dutyStart": "2026-12-31T19:00:00+03:00",
-   "dutyEnd": "2027-01-01T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.519695,
-   "lng": 28.827698
-  },
-  {
-   "district": "Çınarcık",
-   "name": "Kerem Eczanesi",
-   "address": "HARMANLAR MAH.BELEDİYE SOK.NO:6/A/13",
-   "phone": "0226 245 0090",
-   "dutyStart": "2026-12-31T19:00:00+03:00",
-   "dutyEnd": "2027-01-01T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.643513,
-   "lng": 29.119488
-  },
-  {
-   "district": "Çınarcık",
-   "name": "Liman Eczanesi",
-   "address": "TAŞLİMAN MAH. TURGUT KURT CAD. YONCA APT. NO:26/A",
-   "phone": "0226 245 6805",
-   "dutyStart": "2026-12-31T19:00:00+03:00",
-   "dutyEnd": "2027-01-01T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.646946,
-   "lng": 29.125561
-  },
-  {
-   "district": "Merkez",
-   "name": "Gökçe Eczanesi",
-   "address": "BAHÇELİEVLER MAH. FATİH CAD. NO:50 C-D",
-   "phone": "0226 811 1357",
-   "dutyStart": "2026-12-31T19:00:00+03:00",
-   "dutyEnd": "2027-01-01T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.656452,
-   "lng": 29.265356
-  },
-  {
-   "district": "Merkez",
-   "name": "Kent Eczanesi",
-   "address": "FEVZİ ÇAKMAK MAH. FIRIN SOK. NO:23/A",
-   "phone": "0226 812 7556",
-   "dutyStart": "2026-12-31T19:00:00+03:00",
-   "dutyEnd": "2027-01-01T09:00:00+03:00",
-   "approved": true,
-   "lat": 40.654675,
-   "lng": 29.27486
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

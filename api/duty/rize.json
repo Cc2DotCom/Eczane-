@@ -1,75 +1,10 @@
 {
  "city": "Rize",
  "code": 53,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:22:11.376Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:53:39.803Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Ardeşen",
-   "name": "Yücel Eczanesi",
-   "address": "Merkez Mahallesi Atatürk Caddesi No:104/B",
-   "phone": "0464 715 2459",
-   "dutyStart": "2026-12-31T17:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.193157,
-   "lng": 40.994724
-  },
-  {
-   "district": "Çayeli",
-   "name": "Öztürk Eczanesi",
-   "address": "YENİ PAZAR MAH. CUMHURİYET CAD. MEHMET AKİF MEYDANI NO:3/A",
-   "phone": "0464 532 3845",
-   "dutyStart": "2026-12-31T17:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.088081,
-   "lng": 40.72419
-  },
-  {
-   "district": "Fındıklı",
-   "name": "Findikli Eczanesi",
-   "address": "MERKEZ MAH. 2. CAD. NO: 56/A",
-   "phone": "4 645 113 189_",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.271553,
-   "lng": 41.141197
-  },
-  {
-   "district": "Merkez",
-   "name": "Haşimoğlu Eczanesi",
-   "address": "İSLAMPAŞA MAHALLESİ ŞEHİTLER CADDESİ TOPÇU APARTMANI NO:16 RİZE",
-   "phone": "0464 217 4860",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.038635,
-   "lng": 40.573135
-  },
-  {
-   "district": "Merkez",
-   "name": "Önce Sağlık Eczanesi",
-   "address": "PİRİÇELEBİ MAH. ATATÜRK CADDESİ NO:272",
-   "phone": "0464 223 4749",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.025841,
-   "lng": 40.51564
-  },
-  {
-   "district": "Pazar",
-   "name": "Okumuş Eczanesi",
-   "address": "PAZAR MAHALLESİ PROF. DR. MEHMET HABERAL CADDESİ NO:34A",
-   "phone": "0464 612 1441",
-   "dutyStart": "2026-12-31T17:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 41.180717,
-   "lng": 40.886368
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

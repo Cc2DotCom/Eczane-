@@ -1,108 +1,75 @@
 {
  "city": "Elazığ",
  "code": 23,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:20:46.629Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:52:19.591Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Baskil",
-   "name": "Baskil Eczanesi",
-   "address": "Canbeyler Mah. Elazığ Cad. No:21/A",
-   "phone": "0424 511 2233",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.56749,
-   "lng": 38.823189
-  },
-  {
    "district": "Karakoçan",
-   "name": "Sağlık Eczanesi",
-   "address": "Kırkpınar Mahallesi, Hastane Caddesi No:12 Karakoçan /Elazığ",
-   "phone": "0424 711 2525",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "name": "Sara Eczanesi",
+   "address": "Yeni Mahalle Kalecik Caddesi 9E",
+   "phone": "0531 953 5005",
+   "dutyStart": "2027-01-01T18:30:00+03:00",
+   "dutyEnd": "2027-01-02T08:30:00+03:00",
    "approved": true,
-   "lat": 38.946632,
-   "lng": 40.048618
-  },
-  {
-   "district": "Keban",
-   "name": "Taşkın Eczanesi",
-   "address": "Değirmenbaşı Mahallesi, Elazığ Yolu Caddesi, No:10 Keban/Elazığ",
-   "phone": "0424 571 2525",
-   "dutyStart": "2026-12-31T19:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.793133,
-   "lng": 38.745628
-  },
-  {
-   "district": "Kovancılar",
-   "name": "Esra Eczanesi",
-   "address": "Çaybaşı Mahallesi Değirmen Caddesi No:58",
-   "phone": "0424 611 4445",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.721336,
-   "lng": 39.856621
+   "lat": 38.955383,
+   "lng": 40.039574
   },
   {
    "district": "Merkez",
-   "name": "Defne Eczanesi",
-   "address": "DOĞUKENT MAH.,AHMET YESEVİ CAD,NO:25CB",
-   "phone": "0531 497 3756",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "name": "Abdullahpaşa Eczanesi",
+   "address": "Abdullahpaşa mah. Saray Bosna Cad. No:8/N",
+   "phone": "0424 247 1777",
+   "dutyStart": "2027-01-01T08:30:00+03:00",
+   "dutyEnd": "2027-01-02T08:30:00+03:00",
    "approved": true,
-   "lat": 38.687134,
-   "lng": 39.271648
+   "lat": 38.661861,
+   "lng": 39.157108
   },
   {
    "district": "Merkez",
-   "name": "Kübra Eczanesi",
-   "address": "Nailbey Mahallesi, Akın Sokak No:20A",
-   "phone": "0424 234 0504",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "name": "Duygu Eczanesi",
+   "address": "Nailbey Mahallesi Akın Sokak No:2022A MERKEZ/ELAZIĞ",
+   "phone": "0545 130 6623",
+   "dutyStart": "2027-01-01T08:30:00+03:00",
+   "dutyEnd": "2027-01-02T08:30:00+03:00",
    "approved": true,
-   "lat": 38.673729,
-   "lng": 39.219364
+   "lat": 38.673866,
+   "lng": 39.219322
   },
   {
    "district": "Merkez",
-   "name": "Merkez Eczanesi",
-   "address": "ÜNİVERSİTE MAH. YUNUS EMRE BULVARI NO:2/A",
-   "phone": "4 242 385 953_",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "name": "Elif Eczanesi",
+   "address": "ÜNİVERSİTE MAH. YAHYA KEMAL CAD. NO:34/B",
+   "phone": "4 242 382 058_",
+   "dutyStart": "2027-01-01T08:30:00+03:00",
+   "dutyEnd": "2027-01-02T08:30:00+03:00",
    "approved": true,
-   "lat": 38.679626,
-   "lng": 39.207439
+   "lat": 38.678722,
+   "lng": 39.207497
   },
   {
    "district": "Merkez",
-   "name": "Papatya Eczanesi",
-   "address": "Ataşehir Mahallesi Zahitler Sokak 4A",
-   "phone": "0543 335 9791",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "name": "Okubay Eczanesi",
+   "address": "ULUKENT MAHALLESİ 17200. SOKAK NO:3B/A",
+   "phone": "0424 236 8383",
+   "dutyStart": "2027-01-01T08:30:00+03:00",
+   "dutyEnd": "2027-01-02T08:30:00+03:00",
    "approved": true,
-   "lat": 38.656754,
-   "lng": 39.157616
+   "lat": 38.689579,
+   "lng": 39.268379
   },
   {
    "district": "Palu",
-   "name": "Yaşam Eczanesi",
-   "address": "Kalekent Mah. Şeyhşamil Bulvarı No:3/D",
-   "phone": "0561 617 4358",
-   "dutyStart": "2026-12-31T18:30:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "name": "Palu Eczanesi",
+   "address": "NUMUNE MAH. CUMHURİYET BULVARI NO:16",
+   "phone": "0553 156 6724",
+   "dutyStart": "2027-01-01T18:30:00+03:00",
+   "dutyEnd": "2027-01-02T08:30:00+03:00",
    "approved": true,
-   "lat": 38.69379,
-   "lng": 39.914234
+   "lat": 38.693169,
+   "lng": 39.927803
   }
  ]
 }

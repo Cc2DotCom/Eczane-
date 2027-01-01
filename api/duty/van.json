@@ -1,42 +1,10 @@
 {
  "city": "Van",
  "code": 65,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:22:39.337Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:54:08.491Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Erciş",
-   "name": "Yeni Kışla Eczanesi",
-   "address": "Latifiye Mahallesi İnönü Caddesi No:38/A",
-   "phone": "0432 351 2320",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T10:00:00+03:00",
-   "approved": true,
-   "lat": 39.027969,
-   "lng": 43.357567
-  },
-  {
-   "district": "Gürpınar",
-   "name": "Güleşce Eczanesi",
-   "address": "Cumhuriyet Mah. Cumhuriyet Cad. No:12B",
-   "phone": "0552 932 6392",
-   "dutyStart": "2026-12-31T16:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.323879,
-   "lng": 43.405628
-  },
-  {
-   "district": "Muradiye",
-   "name": "Yildiz Eczanesi",
-   "address": "Van İli Muradiye İlçe Yenişehir Mah. 117. Sok. Kapı No:5A",
-   "phone": "0541 882 2102",
-   "dutyStart": "2026-12-31T17:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.989029,
-   "lng": 43.759991
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hak"
 }

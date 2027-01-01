@@ -1,75 +1,10 @@
 {
  "city": "Şırnak",
  "code": 73,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:22:55.547Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:54:28.122Z",
  "source": "e-Devlet TİTCK",
- "pharmacies": [
-  {
-   "district": "Beytüşşebap",
-   "name": "Foria Eczanesi",
-   "address": "ELKİ MAHALLE, 5.CADDE NO:11/B",
-   "phone": "0539 430 9956",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.570683,
-   "lng": 43.164711
-  },
-  {
-   "district": "Cizre",
-   "name": "Medya Eczanesi",
-   "address": "Dağ Kapı Mahallesi Mir Abdal Caddesi No:7/1A",
-   "phone": "0486 616 3570",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.322136,
-   "lng": 42.186935
-  },
-  {
-   "district": "İdil",
-   "name": "Tekçe Eczanesi",
-   "address": "YUKARI MAH İSTİKLAL CAD NO:1/A",
-   "phone": "0546 894 2130",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.341427,
-   "lng": 41.892029
-  },
-  {
-   "district": "Merkez",
-   "name": "Bayram Eczanesi",
-   "address": "Bahçelievler Mahallesi Nucan Caddesi No:1/E",
-   "phone": "0543 474 4841",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.51823,
-   "lng": 42.444427
-  },
-  {
-   "district": "Silopi",
-   "name": "Özen Eczanesi",
-   "address": "DİCLE MAHALLESİ 25.CADDE NO:44/B",
-   "phone": "0486 518 1011",
-   "dutyStart": "2026-12-31T17:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.244144,
-   "lng": 42.465729
-  },
-  {
-   "district": "Uludere",
-   "name": "Harun Eczanesi",
-   "address": "Yeşilyova Mahallesi Vatan Caddesi No:7/B",
-   "phone": "0546 675 6748",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 37.447117,
-   "lng": 42.844513
-  }
- ]
+ "pharmacies": [],
+ "unavailable": true,
+ "note": "class=\"warningContainer\">Seçilen zaman aralığı için nöbetçi eczane bulunamadı. Sayfa Sonu Bağlantıları e-Devlet Kapısı English Hakk"
 }

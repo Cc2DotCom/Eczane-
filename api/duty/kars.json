@@ -1,86 +1,20 @@
 {
  "city": "Kars",
  "code": 36,
- "dutyDay": "2026-12-31",
- "updatedAt": "2026-12-31T14:21:24.394Z",
+ "dutyDay": "2027-01-01",
+ "updatedAt": "2027-01-01T14:52:54.316Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
-   "district": "Arpaçay",
-   "name": "Esra Eczanesi",
-   "address": "ORTA MAH. İBRAHİM GÖKÇE CAD. NO:26/A",
-   "phone": "0474 281 2281",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 40.849125,
-   "lng": 43.328697
-  },
-  {
-   "district": "Digor",
-   "name": "Baran Eczanesi",
-   "address": "Musa Anter Cad. No:10",
-   "phone": "0474 311 2233",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 40.376495,
-   "lng": 43.412502
-  },
-  {
-   "district": "Digor",
-   "name": "Dağpınar Eczanesi",
-   "address": "Merkez Mah. 1. Küme Evler Muzafferoğulları Apt. No:45/A Dağpınar",
-   "phone": "0537 767 7202",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 40.463486,
-   "lng": 43.326115
-  },
-  {
-   "district": "Kağızman",
-   "name": "Mehtap Eczanesi",
-   "address": "Şahindere Mahallesi Milli Egemenlik Caddesi No: 30/A",
-   "phone": "0474 351 8138",
-   "dutyStart": "2026-12-31T17:00:00+03:00",
-   "dutyEnd": "2027-01-01T07:30:00+03:00",
-   "approved": true,
-   "lat": 40.141716,
-   "lng": 43.120594
-  },
-  {
    "district": "Merkez",
-   "name": "Kars Eczanesi",
-   "address": "Yusufpaşa Mah. Kazımpaşa Cad. No:129/E Merkez/Kars",
-   "phone": "0474 223 2400",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
+   "name": "Yalçın Eczanesi",
+   "address": "Yenişehir Mah. İsmail Aytemiz Bulvarı No:58/F",
+   "phone": "0474 212 7954",
+   "dutyStart": "2027-01-01T08:30:00+03:00",
+   "dutyEnd": "2027-01-02T08:30:00+03:00",
    "approved": true,
-   "lat": 40.608929,
-   "lng": 43.094425
-  },
-  {
-   "district": "Sarıkamış",
-   "name": "Eren Eczanesi",
-   "address": "Tepe Mahallesi Kemal Mutlu Cadde No:173/A",
-   "phone": "0474 413 4436",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:30:00+03:00",
-   "approved": true,
-   "lat": 40.333347,
-   "lng": 42.593136
-  },
-  {
-   "district": "Selim",
-   "name": "Sema Eczanesi",
-   "address": "Çarşı Mahallesi Halitpaşa Caddesi No:67/B",
-   "phone": "0536 499 3162",
-   "dutyStart": "2026-12-31T18:00:00+03:00",
-   "dutyEnd": "2027-01-01T08:00:00+03:00",
-   "approved": true,
-   "lat": 40.467079,
-   "lng": 42.788391
+   "lat": 40.573265,
+   "lng": 43.08881
   }
  ]
 }
