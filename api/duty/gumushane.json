@@ -1,75 +1,75 @@
 {
  "city": "Gümüşhane",
  "code": 29,
- "dutyDay": "2027-01-01",
- "updatedAt": "2027-01-01T14:52:34.909Z",
+ "dutyDay": "2027-01-02",
+ "updatedAt": "2027-01-02T13:30:34.741Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Kelkit",
-   "name": "Soydaş Eczanesi",
-   "address": "Büyük Cami Mahallesi, Büyük Cami Sokak, No: 8 KELKİT/ GÜMÜŞHANE",
-   "phone": "0506 056 4896",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Güven Eczanesi",
+   "address": "Büyük Cami Mahallesi, Aydın Doğan Caddesi, No: 77/ A KELKİT/GÜMÜŞHANE",
+   "phone": "0456 317 1215",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.129154,
-   "lng": 39.436737
+   "lat": 40.128384,
+   "lng": 39.435776
   },
   {
    "district": "Köse",
-   "name": "Huzur Eczanesi",
-   "address": "Oltan Sungurlu Caddesi, No:45 KÖSE/GÜMÜŞHANE",
-   "phone": "0456 411 5202",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Nur Eczanesi",
+   "address": "Yeni Mahalle, Hilal Sokak, No: 6/A",
+   "phone": "0545 403 5180",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.20927,
-   "lng": 39.653568
+   "lat": 40.20871,
+   "lng": 39.657932
   },
   {
    "district": "Kürtün",
-   "name": "Karadeniz Eczanesi",
-   "address": "Belediye Caddesi, No:1/A KÜRTÜN/GÜMÜŞHANE",
-   "phone": "0456 711 6367",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Kürtün Simge Eczanesi",
+   "address": "Aşağı Uluköy Mahallesi, Belediye Caddesi, No:5/A KÜRTÜN/GÜMÜŞHANE",
+   "phone": "0456 711 6393",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.700687,
-   "lng": 39.088238
+   "lat": 40.70071,
+   "lng": 39.087944
   },
   {
    "district": "Merkez",
-   "name": "Gümüşhane Eczanesi",
-   "address": "Daltaban Caddesi, Çiçek Apartmanı No:71/Z5 GÜMÜŞHANE",
-   "phone": "0456 213 3767",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Çınar Eczanesi",
+   "address": "Hasanbey Mahallesi, Cumhuriyet Caddesi, No:9/B",
+   "phone": "0553 494 7743",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.461983,
-   "lng": 39.466606
+   "lat": 40.459503,
+   "lng": 39.477047
   },
   {
    "district": "Şiran",
-   "name": "Yaşam Eczanesi",
-   "address": "Tekke Mahallesi, Şehit Teğmen Tuna Kara Caddesi No: 18/A ŞİRAN",
-   "phone": "0506 027 6058",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Yağmur Eczanesi",
+   "address": "Tekke Mahallesi, 19 Mayıs Caddesi, No:36/A ŞİRAN/ GÜMÜŞHANE",
+   "phone": "0530 476 922_",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.188904,
-   "lng": 39.123901
+   "lat": 40.188805,
+   "lng": 39.122616
   },
   {
    "district": "Torul",
-   "name": "Öztürk Eczanesi",
-   "address": "Atatürk Caddesi NO:66 TORUL/GÜMÜŞHANE",
-   "phone": "0456 611 2275",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Torul Eczanesi",
+   "address": "Merkez Mahallesi, Atatürk Caddesi, No: 55/A TORUL GÜMÜŞHANE",
+   "phone": "_ 456 611 2222",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.558449,
-   "lng": 39.294491
+   "lat": 40.557739,
+   "lng": 39.292831
   }
  ]
 }

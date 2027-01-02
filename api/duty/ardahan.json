@@ -1,42 +1,42 @@
 {
  "city": "Ardahan",
  "code": 75,
- "dutyDay": "2027-01-01",
- "updatedAt": "2027-01-01T14:54:33.381Z",
+ "dutyDay": "2027-01-02",
+ "updatedAt": "2027-01-02T13:32:33.981Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Göle",
-   "name": "Budak Eczanesi",
-   "address": "Kubilaybey Mahallesi Kars Caddesi 3. Sokak No:11",
-   "phone": "0478 411 3167",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Can Eczanesi",
+   "address": "Kazım Karabekir Mah. Kars Cad No:13 Göle/ARDAHAN",
+   "phone": "0478 411 2323",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.792747,
-   "lng": 42.610119
+   "lat": 40.793186,
+   "lng": 42.610809
   },
   {
    "district": "Hanak",
    "name": "Hanak Eczanesi",
    "address": "Hürriyet Mahallesi, Atatürk Caddesi No:82 Hanak/Ardahan",
    "phone": "0531 694 9725",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
    "lat": 41.236973,
    "lng": 42.844879
   },
   {
    "district": "Merkez",
-   "name": "Merkez Eczanesi",
-   "address": "KARAGÖL MAHALLESİ KONGRE CADDESİ NO: 76/2",
-   "phone": "0544 585 1985",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Yildirim Eczanesi",
+   "address": "Kaptanpaşa Mahallesi Kongre Caddesi No:5/A",
+   "phone": "0478 211 0505",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 41.112228,
-   "lng": 42.700024
+   "lat": 41.112705,
+   "lng": 42.702023
   }
  ]
 }

@@ -1,53 +1,53 @@
 {
  "city": "Iğdır",
  "code": 76,
- "dutyDay": "2027-01-01",
- "updatedAt": "2027-01-01T14:54:36.906Z",
+ "dutyDay": "2027-01-02",
+ "updatedAt": "2027-01-02T13:32:37.046Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Aralık",
-   "name": "Yavuz Eczanesi",
-   "address": "Karşıyaka Mahallesi, Milli Egemenlik Caddesi No:4",
-   "phone": "0476 227 7475",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Can Eczanesi",
+   "address": "Karşıyaka Mh. Milli Egemenlik Cd. No:37/C",
+   "phone": "0551 230 5253",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 39.873154,
-   "lng": 44.515427
+   "lat": 39.871346,
+   "lng": 44.514355
   },
   {
    "district": "Merkez",
-   "name": "Hayat Eczanesi",
-   "address": "Söğütlü Mahallesi Atatürk Caddesi No 38/B",
-   "phone": "0476 227 4664",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Büyük Eczanesi",
+   "address": "Cumhuriyet Mahallesi Millet Caddesi No 1",
+   "phone": "0476 227 5540",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 39.924801,
-   "lng": 44.046009
+   "lat": 39.919617,
+   "lng": 44.044369
   },
   {
    "district": "Merkez",
-   "name": "Zülaloğlu Eczanesi",
-   "address": "Bağlar Mahallesi Atatürk Caddesi No 27",
-   "phone": "0476 226 1576",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Işıl Eczanesi",
+   "address": "Cumhuriyet Mahallesi İbrahim Bozyel Caddesi No 65",
+   "phone": "0476 227 4222",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 39.924416,
-   "lng": 44.0457
+   "lat": 39.918713,
+   "lng": 44.043694
   },
   {
    "district": "Tuzluca",
-   "name": "Aydin Eczanesi",
-   "address": "Cumhuriyet Mahallesi Yakup Ulutaş Caddesi No 4/C",
-   "phone": "0538 983 0845",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Tuzluca Sağlık Eczanesi",
+   "address": "Cumhuriyet Mahallesi Yakup Ulutaş Caddesi No 3/C",
+   "phone": "0476 311 2323",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 40.040909,
-   "lng": 43.663303
+   "lat": 40.041077,
+   "lng": 43.663776
   }
  ]
 }

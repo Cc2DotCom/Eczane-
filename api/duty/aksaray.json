@@ -1,97 +1,86 @@
 {
  "city": "Aksaray",
  "code": 68,
- "dutyDay": "2027-01-01",
- "updatedAt": "2027-01-01T14:54:15.854Z",
+ "dutyDay": "2027-01-02",
+ "updatedAt": "2027-01-02T13:32:15.586Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Eskil",
-   "name": "Eskil Eczanesi",
-   "address": "Merkez Mah. Şehit Recep Bozdağ Cad. No:8/A",
-   "phone": "0553 334 4267",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Selma Eczanesi",
+   "address": "MERKEZ MAH. ŞEHİT ÖMER HALİS DEMİR CAD. NO:30",
+   "phone": "0545 270 9827",
+   "dutyStart": "2027-01-02T18:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.401844,
-   "lng": 33.412067
-  },
-  {
-   "district": "Gülağaç",
-   "name": "Toprak Eczanesi",
-   "address": "MEYDAN MAH. HÜRRİYET CAD. NO:11/C",
-   "phone": "0382 431 2155",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
-   "approved": true,
-   "lat": 38.393166,
-   "lng": 34.345863
+   "lat": 38.396996,
+   "lng": 33.413418
   },
   {
    "district": "Güzelyurt",
-   "name": "Güzelyurt Eczanesi",
-   "address": "YENİ MAH. VALİ SEBATİ BUYURAN CAD. NO.36",
-   "phone": "0382 451 2676",
-   "dutyStart": "2027-01-01T17:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Kara Eczanesi",
+   "address": "Yukarı Mah. Prof. Dr. Necdet Sağlam Cad. No:28/B",
+   "phone": "0552 812 0973",
+   "dutyStart": "2027-01-02T17:30:00+03:00",
+   "dutyEnd": "2027-01-03T08:30:00+03:00",
    "approved": true,
-   "lat": 38.271786,
-   "lng": 34.373882
+   "lat": 38.27792,
+   "lng": 34.369583
   },
   {
    "district": "Merkez",
-   "name": "Kaymak Eczanesi",
-   "address": "TAŞPAZAR MAH. 805 SOK. NO:1/A1",
-   "phone": "0382 213 1355",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Emniyet Eczanesi",
+   "address": "BÜYÜK BÖLCEK MAH. 2421 SOK. NO:1/A",
+   "phone": "0382 215 8586",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.369568,
-   "lng": 34.02697
+   "lat": 38.372086,
+   "lng": 34.012062
   },
   {
    "district": "Merkez",
-   "name": "Sevindiler Eczanesi",
-   "address": "FATİH MAH. 11/BEDİÜZZAMAN BULVARI 56/E 16",
-   "phone": "0530 856 2371",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Hasandağı Eczanesi",
+   "address": "Tacin Mah. 1816 Sok. No:24/A",
+   "phone": "0536 998 0278",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.363319,
-   "lng": 34.035103
+   "lat": 38.369263,
+   "lng": 33.996693
   },
   {
    "district": "Merkez",
-   "name": "Vatan Eczanesi",
-   "address": "TACİN MAH. 92. CAD NO:10/D",
-   "phone": "0382 214 4595",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Öztürk Eczanesi",
+   "address": "ÇERDİĞİN MAH. 44/NECİP FAZIL KISAKÜREK CAD. NO:14/A",
+   "phone": "0382 213 7872",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.370831,
-   "lng": 33.98209
+   "lat": 38.37709,
+   "lng": 34.025688
   },
   {
    "district": "Merkez",
-   "name": "Yalçın Eczanesi",
-   "address": "HACILAR HARMANI MAH. 5/KONYA BULVARI NO:65/C",
-   "phone": "0382 212 5025",
-   "dutyStart": "2027-01-01T08:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Yümer Eczanesi",
+   "address": "ÇERDİĞİN MAH. CUMHURİYET BULVARI CUMHURİYET APT. NO:154/A",
+   "phone": "0382 212 5568",
+   "dutyStart": "2027-01-02T08:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.35796,
-   "lng": 33.97945
+   "lat": 38.380436,
+   "lng": 34.028065
   },
   {
    "district": "Ortaköy",
-   "name": "Sağlık Eczanesi",
-   "address": "Zafer Mahallesi 4005. Sokak No:3",
-   "phone": "0534 856 8898",
-   "dutyStart": "2027-01-01T17:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Yildirim Eczanesi",
+   "address": "YENİ MAH. ŞEHİT ERSOY IRMAK CAD. 5010 SOKAK NO:38/AB",
+   "phone": "0382 351 5352",
+   "dutyStart": "2027-01-02T17:30:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 38.737007,
-   "lng": 34.039677
+   "lat": 38.737049,
+   "lng": 34.039616
   }
  ]
 }

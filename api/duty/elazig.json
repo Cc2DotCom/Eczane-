@@ -1,75 +1,64 @@
 {
  "city": "Elazığ",
  "code": 23,
- "dutyDay": "2027-01-01",
- "updatedAt": "2027-01-01T14:52:19.591Z",
+ "dutyDay": "2027-01-02",
+ "updatedAt": "2027-01-02T13:30:18.354Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Karakoçan",
-   "name": "Sara Eczanesi",
-   "address": "Yeni Mahalle Kalecik Caddesi 9E",
-   "phone": "0531 953 5005",
-   "dutyStart": "2027-01-01T18:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Hayat Eczanesi",
+   "address": "Yeni mah. Kalecik cad. No:9/C",
+   "phone": "0553 075 1605",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:30:00+03:00",
    "approved": true,
-   "lat": 38.955383,
-   "lng": 40.039574
+   "lat": 38.955376,
+   "lng": 40.039555
   },
   {
    "district": "Merkez",
-   "name": "Abdullahpaşa Eczanesi",
-   "address": "Abdullahpaşa mah. Saray Bosna Cad. No:8/N",
-   "phone": "0424 247 1777",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Bihter Eczanesi",
+   "address": "İzzetpaşa Mahallesi Şehit İlhanlar Cad. No:16/C",
+   "phone": "0424 236 8686",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:30:00+03:00",
    "approved": true,
-   "lat": 38.661861,
-   "lng": 39.157108
+   "lat": 38.676777,
+   "lng": 39.221596
   },
   {
    "district": "Merkez",
-   "name": "Duygu Eczanesi",
-   "address": "Nailbey Mahallesi Akın Sokak No:2022A MERKEZ/ELAZIĞ",
-   "phone": "0545 130 6623",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "İrmak Eczanesi",
+   "address": "Sürsürü Mahallesi Şehit Mimar F. Mehmet Bakar Sokak No:41",
+   "phone": "0424 247 7189",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:30:00+03:00",
    "approved": true,
-   "lat": 38.673866,
-   "lng": 39.219322
+   "lat": 38.666924,
+   "lng": 39.186459
   },
   {
    "district": "Merkez",
-   "name": "Elif Eczanesi",
-   "address": "ÜNİVERSİTE MAH. YAHYA KEMAL CAD. NO:34/B",
-   "phone": "4 242 382 058_",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Kilimci Eczanesi",
+   "address": "Rızaiye Mah. Pertek Cad. 64/B",
+   "phone": "0531 612 1159",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:30:00+03:00",
    "approved": true,
-   "lat": 38.678722,
-   "lng": 39.207497
-  },
-  {
-   "district": "Merkez",
-   "name": "Okubay Eczanesi",
-   "address": "ULUKENT MAHALLESİ 17200. SOKAK NO:3B/A",
-   "phone": "0424 236 8383",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
-   "approved": true,
-   "lat": 38.689579,
-   "lng": 39.268379
+   "lat": 38.681019,
+   "lng": 39.225437
   },
   {
    "district": "Palu",
-   "name": "Palu Eczanesi",
-   "address": "NUMUNE MAH. CUMHURİYET BULVARI NO:16",
-   "phone": "0553 156 6724",
-   "dutyStart": "2027-01-01T18:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Şifa Eczanesi",
+   "address": "Kalekent mah. 58. cadde no:5/A",
+   "phone": "0553 682 3820",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:30:00+03:00",
    "approved": true,
-   "lat": 38.693169,
-   "lng": 39.927803
+   "lat": 38.692535,
+   "lng": 39.912762
   }
  ]
 }

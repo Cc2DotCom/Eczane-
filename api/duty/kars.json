@@ -1,20 +1,20 @@
 {
  "city": "Kars",
  "code": 36,
- "dutyDay": "2027-01-01",
- "updatedAt": "2027-01-01T14:52:54.316Z",
+ "dutyDay": "2027-01-02",
+ "updatedAt": "2027-01-02T13:30:54.823Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "Yalçın Eczanesi",
-   "address": "Yenişehir Mah. İsmail Aytemiz Bulvarı No:58/F",
-   "phone": "0474 212 7954",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Beste İdil Eczanesi",
+   "address": "YUSUFPAŞA MH. KARADAĞ CD. NO:47/A",
+   "phone": "0474 223 2324",
+   "dutyStart": "2027-01-02T13:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:30:00+03:00",
    "approved": true,
-   "lat": 40.573265,
-   "lng": 43.08881
+   "lat": 40.608116,
+   "lng": 43.096149
   }
  ]
 }

@@ -1,42 +1,42 @@
 {
  "city": "Isparta",
  "code": 32,
- "dutyDay": "2027-01-01",
- "updatedAt": "2027-01-01T14:52:42.717Z",
+ "dutyDay": "2027-01-02",
+ "updatedAt": "2027-01-02T13:30:42.719Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Merkez",
-   "name": "İrem Eczanesi",
-   "address": "DAVRAZ MAHALLESİ 104 CADDE NO:46/5 ISPARTA",
-   "phone": "0246 270 2777",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Aytaç Eczanesi",
+   "address": "Pirimehmet Mahallesi 1724.Sokak No:6",
+   "phone": "0246 223 8125",
+   "dutyStart": "2027-01-02T14:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 37.77557,
-   "lng": 30.562138
+   "lat": 37.767914,
+   "lng": 30.552116
   },
   {
    "district": "Merkez",
-   "name": "Kardelen Eczanesi",
-   "address": "ÇÜNÜR MAHALLESİ 5502.SOKAK NO:3",
-   "phone": "0246 232 4350",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "YAYLA MAHALLESİ HASTANE CADDESİ NO:48",
+   "phone": "0246 233 0400",
+   "dutyStart": "2027-01-02T14:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 37.800915,
-   "lng": 30.536839
+   "lat": 37.761429,
+   "lng": 30.552088
   },
   {
    "district": "Merkez",
-   "name": "Şifa Eczanesi",
-   "address": "PİRİMEHMET MAH. 112.CADDE NO:8/1",
-   "phone": "0246 218 1587",
-   "dutyStart": "2027-01-01T18:00:00+03:00",
-   "dutyEnd": "2027-01-02T08:00:00+03:00",
+   "name": "Yildiz Eczanesi",
+   "address": "SANAYİ MAH. 3207 SOK. NO:8-10",
+   "phone": "0246 326 4242",
+   "dutyStart": "2027-01-02T14:00:00+03:00",
+   "dutyEnd": "2027-01-03T08:00:00+03:00",
    "approved": true,
-   "lat": 37.763222,
-   "lng": 30.553787
+   "lat": 37.772827,
+   "lng": 30.551464
   }
  ]
 }

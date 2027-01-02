@@ -1,86 +1,86 @@
 {
  "city": "Uşak",
  "code": 64,
- "dutyDay": "2027-01-01",
- "updatedAt": "2027-01-01T14:54:04.940Z",
+ "dutyDay": "2027-01-02",
+ "updatedAt": "2027-01-02T13:32:04.057Z",
  "source": "e-Devlet TİTCK",
  "pharmacies": [
   {
    "district": "Banaz",
-   "name": "Peker Eczanesi",
-   "address": "31 Ağustos mah. İbrahim Yıldız cad. No:4/C",
-   "phone": "0276 315 1539",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T18:00:00+03:00",
+   "name": "Taylan Eczanesi",
+   "address": "CUMHURİYET MH. İNÖNÜ CD. NO :20/B",
+   "phone": "0276 315 6400",
+   "dutyStart": "2027-01-02T08:30:00+03:00",
+   "dutyEnd": "2027-01-03T18:00:00+03:00",
    "approved": true,
-   "lat": 38.742516,
-   "lng": 29.750299
+   "lat": 38.740032,
+   "lng": 29.751368
   },
   {
    "district": "Eşme",
-   "name": "Deniz Eczanesi",
-   "address": "ŞEHİTALİBEY MH. HÜKÜMET CD. NO:32/A EŞME",
-   "phone": "0276 414 1842",
-   "dutyStart": "2027-01-01T18:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Doruk Eczanesi",
+   "address": "ŞEHİT ALİBEY MH. VAKKAS FERİT CD. NO:36/A",
+   "phone": "0276 414 1694",
+   "dutyStart": "2027-01-02T08:30:00+03:00",
+   "dutyEnd": "2027-01-03T18:30:00+03:00",
    "approved": true,
-   "lat": 38.399696,
-   "lng": 28.96822
+   "lat": 38.399788,
+   "lng": 28.969885
   },
   {
    "district": "Merkez",
-   "name": "Özsezer Eczanesi",
-   "address": "FATİH MH.2.SAVAŞ SK.NO:3/A",
-   "phone": "0276 216 6111",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T18:30:00+03:00",
+   "name": "Damla Eczanesi",
+   "address": "Mehmet Akif Ersoy mah. Şehit İsmail Çetin cad. No:48/A",
+   "phone": "0505 803 6262",
+   "dutyStart": "2027-01-02T08:30:00+03:00",
+   "dutyEnd": "2027-01-03T18:30:00+03:00",
    "approved": true,
-   "lat": 38.662914,
-   "lng": 29.411142
+   "lat": 38.680859,
+   "lng": 29.421947
   },
   {
    "district": "Merkez",
-   "name": "Yeşim Eczanesi",
-   "address": "DİKİLİTAŞ MH.BARBAROS CD.NO:230/E",
-   "phone": "0276 215 9987",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T18:30:00+03:00",
+   "name": "Mendepazari Eczanesi",
+   "address": "ÖZDEMİR MH. MİMAR SİNAN CD.NO:48",
+   "phone": "0276 227 6677",
+   "dutyStart": "2027-01-02T08:30:00+03:00",
+   "dutyEnd": "2027-01-03T18:30:00+03:00",
    "approved": true,
-   "lat": 38.6782,
-   "lng": 29.388391
+   "lat": 38.679245,
+   "lng": 29.403219
   },
   {
    "district": "Merkez",
-   "name": "Serap Eczanesi",
-   "address": "ATATÜRK MH.2.SAÇMA SK.NO:5/A",
-   "phone": "0276 231 0034",
-   "dutyStart": "2027-01-01T18:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "CUMHURİYET MH. UĞUR MUMCU CD. NO:122/A",
+   "phone": "0276 216 1693",
+   "dutyStart": "2027-01-02T08:30:00+03:00",
+   "dutyEnd": "2027-01-03T18:30:00+03:00",
    "approved": true,
-   "lat": 38.666466,
-   "lng": 29.420509
+   "lat": 38.655273,
+   "lng": 29.395332
   },
   {
    "district": "Sivaslı",
-   "name": "Sivaslı Eczanesi",
-   "address": "AKINCILAR MH. UĞUR MUMCU CD. N:48/A SİVASLI",
-   "phone": "0276 618 1062",
-   "dutyStart": "2027-01-01T08:30:00+03:00",
-   "dutyEnd": "2027-01-02T18:30:00+03:00",
+   "name": "Türkmen Eczanesi",
+   "address": "AKINCILAR MH. UĞUR MUMCU CD.NO:46 SİVASLI",
+   "phone": "0276 618 3433",
+   "dutyStart": "2027-01-02T08:30:00+03:00",
+   "dutyEnd": "2027-01-03T18:30:00+03:00",
    "approved": true,
-   "lat": 38.502575,
-   "lng": 29.684912
+   "lat": 38.502541,
+   "lng": 29.684546
   },
   {
    "district": "Ulubey",
-   "name": "Toklu Eczanesi",
-   "address": "GÖLBAŞI MH. HÜRRİYET CD.NO:61/A ULUBEY",
-   "phone": "0276 716 2808",
-   "dutyStart": "2027-01-01T18:30:00+03:00",
-   "dutyEnd": "2027-01-02T08:30:00+03:00",
+   "name": "Sağlık Eczanesi",
+   "address": "GÖLBAŞI MH. HÜRRİYET CD. NO:47/A ULUBEY",
+   "phone": "0276 716 1402",
+   "dutyStart": "2027-01-02T18:30:00+03:00",
+   "dutyEnd": "2027-01-03T08:30:00+03:00",
    "approved": true,
-   "lat": 38.419922,
-   "lng": 29.290365
+   "lat": 38.419388,
+   "lng": 29.290314
   }
  ]
 }
